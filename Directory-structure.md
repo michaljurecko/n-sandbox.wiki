@@ -1,6 +1,6 @@
 <pre>
 <b>n-sandbox</b>/
-├── <b>app</b>/                         ← třídy presenterů
+├── <b>app</b>/                         ← directory with PHP application
 │   ├── <b>config</b>/                  ← třídy presenterů
 │   │   ├── <b>extensions</b>/          ← třídy presenterů
 │   │   |   ├── <b>nittro.neon</b>
