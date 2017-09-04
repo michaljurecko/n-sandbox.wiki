@@ -9,13 +9,13 @@
 │   │   ├── <b>config.neon</b>          ← třídy presenterů
 │   │   └── <b>menu.neon</b>            ← třídy presenterů
 │   │
-│   ├── <b>forms</b>/         ← třídy presenterů
+│   ├── <b>forms</b>/      ← třídy presenterů
 │   │
-│   ├── <b>model</b>/         ← třídy presenterů
+│   ├── <b>model</b>/      ← třídy presenterů
 │   │
 │   ├── <b>modules</b>/
-│   │   ├── <b>Base</b>/      ← třídy presenterů
-│   │   └── <b>Front</b>/     ← třídy presenterů
+│   │   ├── <b>Base</b>/   ← třídy presenterů
+│   │   └── <b>Front</b>/  ← třídy presenterů
 │   │   │   ├── <b>presenters</b>/                ← třídy presenterů
 │   │   │   │   ├── <b>HomepagePresenter.php</b>  ← třída presenteru Homepage
 │   │   │   │   └── <b>templates</b>/             ← adresář se šablonami
