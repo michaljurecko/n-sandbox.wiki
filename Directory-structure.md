@@ -16,12 +16,12 @@
 │   ├── <b>modules</b>/
 │   │   ├── <b>Base</b>/   ← třídy presenterů
 │   │   └── <b>Front</b>/  ← třídy presenterů
-│   │   │   ├── <b>presenters</b>/                ← třídy presenterů
-│   │   │   │   ├── <b>HomepagePresenter.php</b>  ← třída presenteru Homepage
-│   │   │   │   └── <b>templates</b>/             ← adresář se šablonami
-│   │   │   │       ├── <b>@layout.latte</b>      ← šablona společného layoutu
-│   │   │   │       └── <b>Homepage</b>/          ← šablony presenteru Homepage
-│   │   │   │           └── <b>default.latte</b>  ← šablona akce default
+│   │       └── <b>presenters</b>/                ← třídy presenterů
+│   │          ├── <b>HomepagePresenter.php</b>  ← třída presenteru Homepage
+│   │          └── <b>templates</b>/             ← adresář se šablonami
+│   │               ├── <b>@layout.latte</b>      ← šablona společného layoutu
+│   │               └── <b>Homepage</b>/          ← šablony presenteru Homepage
+│   │                   └── <b>default.latte</b>  ← šablona akce default
 │   │
 │   ├── <b>router</b>/           ← třídy presenterů
 │   │
