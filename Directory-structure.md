@@ -27,7 +27,7 @@
 │   └── <b>bootstrap.php</b>      ← application boot file
 |
 ├── <b>resources</b>/
-│   ├── <b>graphic</b>/           ← třídy presenterů
+│   ├── <b>graphic</b>/           ← graphic files
 │   │   └── <b>favicon.svg</b>
 │   ├── <b>locales</b>/           ← třídy presenterů
 │   │   ├── <b>cs</b>
