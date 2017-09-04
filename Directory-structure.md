@@ -1,43 +1,43 @@
 ```pre
 n-sandbox/
-├── app/
-│   ├── config/
-│   │   ├── extensions/
+├── app/                         ← třídy presenterů
+│   ├── config/                  ← třídy presenterů
+│   │   ├── extensions/          ← třídy presenterů
 │   │   |   ├── nittro.neon
 │   │   |   └── ...
-│   │   ├── config.local.neon
-│   │   ├── config.neon
-│   │   └── menu.neon
+│   │   ├── config.local.neon    ← třídy presenterů
+│   │   ├── config.neon          ← třídy presenterů
+│   │   └── menu.neon            ← třídy presenterů
 │   │
-│   ├── forms/
+│   ├── forms/         ← třídy presenterů
 │   │
-│   ├── model/
+│   ├── model/         ← třídy presenterů
 │   │
 │   ├── modules/
-│   │   ├── Base/
-│   │   └── Front/
-│   │   │   ├── presenters/       ← třídy presenterů
+│   │   ├── Base/      ← třídy presenterů
+│   │   └── Front/     ← třídy presenterů
+│   │   │   ├── presenters/                ← třídy presenterů
 │   │   │   │   ├── HomepagePresenter.php  ← třída presenteru Homepage
-│   │   │   │   └── templates/    ← adresář se šablonami
-│   │   │   │       ├── @layout.latte ← šablona společného layoutu
-│   │   │   │       └── Homepage/     ← šablony presenteru Homepage
+│   │   │   │   └── templates/             ← adresář se šablonami
+│   │   │   │       ├── @layout.latte      ← šablona společného layoutu
+│   │   │   │       └── Homepage/          ← šablony presenteru Homepage
 │   │   │   │           └── default.latte  ← šablona akce default
 │   │
-│   ├── router/
+│   ├── router/           ← třídy presenterů
 │   │
-│   └── bootstrap.php
+│   └── bootstrap.php     ← třídy presenterů
 |
 ├── resources/
-│   ├── graphic/
+│   ├── graphic/          ← třídy presenterů
 │   │   └── favicon.svg
-│   ├── locales/
+│   ├── locales/          ← třídy presenterů
 │   │   ├── cs
 │   │   ├── en
 │   │   └── sk
-│   ├── scripts/
-│   │   ├── bootstrap.js
+│   ├── scripts/          ← třídy presenterů
+│   │   ├── bootstrap.js  ← třídy presenterů
 │   │   └── ...
-│   └── styles/
+│   └── styles/           ← třídy presenterů
 │       ├── abstracts/
 │       ├── base/
 │       ├── components/
@@ -45,27 +45,27 @@ n-sandbox/
 │       ├── pages/
 │       ├── themes/
 │       ├── vendor/
-│       ├── main.scss
+│       ├── main.scss     ← třídy presenterů
 │       └── README.md
 |
-├── tests/
+├── tests/                ← třídy presenterů
 |
-├── log/
-├── temp/
+├── log/                  ← třídy presenterů
+├── temp/                 ← třídy presenterů
 |
-├── vendor/
-├── node_modules/
+├── vendor/               ← třídy presenterů
+├── node_modules/         ← třídy presenterů
 |
-├── www/
-│   ├── build/
-│   │   ├── css/
-│   │   ├── js/
+├── www/                  ← třídy presenterů
+│   ├── build/            ← třídy presenterů
+│   │   ├── css/          ← třídy presenterů
+│   │   ├── js/           ← třídy presenterů
 │   │   ├── ...
-│   │   └── manifest.json
+│   │   └── manifest.json ← třídy presenterů
 │   └── index.php
-├── coding-standard.neon
-├── composer.json
-├── gulpfile.babel.js
-├── package.json
-└── php.ini
+├── php.ini               ← třídy presenterů
+├── coding-standard.neon  ← třídy presenterů
+├── composer.json         ← třídy presenterů
+├── package.json          ← třídy presenterů
+└── gulpfile.babel.js     ← třídy presenterů
 ```
