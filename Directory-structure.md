@@ -1,31 +1,30 @@
 <pre>
 <b>n-sandbox</b>/
 ├── <b>app</b>/                         ← directory with PHP application
-│   ├── <b>config</b>/                  ← třídy presenterů
-│   │   ├── <b>extensions</b>/          ← třídy presenterů
+│   ├── <b>config</b>/                  ← configuration files
+│   │   ├── <b>extensions</b>/          ← extensions config files
 │   │   |   ├── <b>nittro.neon</b>
 │   │   |   └── ...
-│   │   ├── <b>config.local.neon</b>    ← třídy presenterů
-│   │   ├── <b>config.neon</b>          ← třídy presenterů
-│   │   └── <b>menu.neon</b>            ← třídy presenterů
+│   │   ├── <b>config.local.neon</b>
+│   │   ├── <b>config.neon</b>          ← main config file
+│   │   └── <b>menu.neon</b>            ← menu config
 │   │
-│   ├── <b>forms</b>/      ← třídy presenterů
-│   │
-│   ├── <b>model</b>/      ← třídy presenterů
+│   ├── <b>forms</b>/      ← form classes
+│   ├── <b>model</b>/      ← model layer and its classes
 │   │
 │   ├── <b>modules</b>/
 │   │   ├── <b>Base</b>/   ← třídy presenterů
 │   │   └── <b>Front</b>/  ← třídy presenterů
-│   │       └── <b>presenters</b>/                ← třídy presenterů
-│   │          ├── <b>HomepagePresenter.php</b>   ← třída presenteru Homepage
-│   │          └── <b>templates</b>/              ← adresář se šablonami
-│   │               ├── <b>@layout.latte</b>      ← šablona společného layoutu
-│   │               └── <b>Homepage</b>/          ← šablony presenteru Homepage
-│   │                   └── <b>default.latte</b>  ← šablona akce default
+│   │       └── <b>presenters</b>/                ← front module presenter classes
+│   │          ├── <b>HomepagePresenter.php</b>   ← Front:Homepage presenter class
+│   │          └── <b>templates</b>/              ← templates directory
+│   │               ├── <b>@layout.latte</b>      ← template of shared layout
+│   │               └── <b>Homepage</b>/          ← templates for Homepage presenter
+│   │                   └── <b>default.latte</b>  ← template for default action
 │   │
-│   ├── <b>router</b>/            ← třídy presenterů
+│   ├── <b>router</b>/            ← router classes
 │   │
-│   └── <b>bootstrap.php</b>      ← třídy presenterů
+│   └── <b>bootstrap.php</b>      ← application boot file
 |
 ├── <b>resources</b>/
 │   ├── <b>graphic</b>/           ← třídy presenterů
@@ -51,19 +50,19 @@
 |
 ├── <b>tests</b>/                 ← třídy presenterů
 |
-├── <b>log</b>/                   ← třídy presenterů
-├── <b>temp</b>/                  ← třídy presenterů
+├── <b>log</b>/                   ← contains logs, errors, ...
+├── <b>temp</b>/                  ← for temporary files, cache, sessions, ...
 |
-├── <b>vendor</b>/                ← třídy presenterů
-├── <b>node_modules</b>/          ← třídy presenterů
+├── <b>vendor</b>/                ← PHP libraries (composer)
+├── <b>node_modules</b>/          ← JS libraries (npm)
 |
-├── <b>www</b>/                   ← třídy presenterů
-│   ├── <b>build</b>/             ← třídy presenterů
-│   │   ├── <b>css</b>/           ← třídy presenterů
-│   │   ├── <b>js</b>/            ← třídy presenterů
+├── <b>www</b>/                   ← public directory, document root of project
+│   ├── <b>build</b>/             ← compiled assets
+│   │   ├── <b>css</b>/           ← compiled styles
+│   │   ├── <b>js</b>/            ← compiled scripts
 │   │   ├── ...
-│   │   └── <b>manifest.json</b>  ← třídy presenterů
-│   └── <b>index.php</b>
+│   │   └── <b>manifest.json</b>  ← assets versions for cache busting
+│   └── <b>index.php</b>          ← triggers the application
 |
 ├── <b>php.ini</b>                ← třídy presenterů
 ├── <b>coding-standard.neon</b>   ← třídy presenterů
