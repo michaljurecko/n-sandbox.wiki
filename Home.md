@@ -1,7 +1,6 @@
 Welcome to the n-sandbox wiki!
 
 * [Directory structure](https://github.com/webrouse/n-sandbox/wiki/Directory-structure)
-* [Why Node.js tools?](https://github.com/webrouse/n-sandbox/wiki/Why-Node.js-tools%3F)
 * [Gulp](https://github.com/webrouse/n-sandbox/wiki/Gulp)
 * [Assets cache busting](https://github.com/webrouse/n-sandbox/wiki/Assets-cache-busting)
 * [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts)
