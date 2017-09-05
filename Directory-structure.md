@@ -5,9 +5,9 @@
 │   │   ├── <b>extensions</b>/          ← extensions config files
 │   │   |   ├── <b>nittro.neon</b>
 │   │   |   └── ...
-│   │   ├── <b>config.local.neon</b>
+│   │   ├── <b>config.local.neon</b>    ← config for local environment
 │   │   ├── <b>config.neon</b>          ← main config file
-│   │   └── <b>menu.neon</b>            ← menu config
+│   │   └── <b>menu.neon</b>            ← menu config file
 │   │
 │   ├── <b>forms</b>/      ← form classes
 │   ├── <b>model</b>/      ← model layer and its classes
@@ -29,15 +29,15 @@
 ├── <b>resources</b>/
 │   ├── <b>graphic</b>/           ← graphic files
 │   │   └── <b>favicon.svg</b>
-│   ├── <b>locales</b>/           ← třídy presenterů
+│   ├── <b>locales</b>/           ← translation locales
 │   │   ├── <b>cs</b>
 │   │   ├── <b>en</b>
 │   │   └── <b>sk</b>
-│   ├── <b>scripts</b>/           ← třídy presenterů
-│   │   ├── <b>bootstrap.js</b>   ← třídy presenterů
-│   │   ├── <b>.eslintrc.yml</b>  ← třídy presenterů
+│   ├── <b>scripts</b>/           ← scripts
+│   │   ├── <b>bootstrap.js</b>   ← main script (entrypoint)
+│   │   ├── <b>.eslintrc.yml</b>  ← scripts coding standards
 │   │   └── ...
-│   └── <b>styles</b>/            ← třídy presenterů
+│   └── <b>styles</b>/            ← styles using 7-1 directory pattern
 │       ├── <b>abstracts</b>/
 │       ├── <b>base</b>/
 │       ├── <b>components</b>/
@@ -45,10 +45,10 @@
 │       ├── <b>pages</b>/
 │       ├── <b>themes</b>/
 │       ├── <b>vendor</b>/
-│       ├── <b>main.scss</b>      ← třídy presenterů
-│       └── <b>.sass-lint.yml</b> ← třídy presenterů
+│       ├── <b>main.scss</b>      ← main stylesheet (entrypoint)
+│       └── <b>.sass-lint.yml</b> ← styles coding standards
 |
-├── <b>tests</b>/                 ← třídy presenterů
+├── <b>tests</b>/                 ← directory with tests
 |
 ├── <b>log</b>/                   ← contains logs, errors, ...
 ├── <b>temp</b>/                  ← for temporary files, cache, sessions, ...
