@@ -10,5 +10,5 @@ Welcome to the n-sandbox wiki!
 * [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font)
 * [Favicon and touch icons](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons)
 * [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync)
-* [Translations](https://github.com/webrouse/n-sandbox/wiki/Translations)
+* [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side))
 * [Flashes (Nittro)](https://github.com/webrouse/n-sandbox/wiki/Flashes)
