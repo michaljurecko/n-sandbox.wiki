@@ -18,7 +18,7 @@
 * Tasks are defined in `gulpfile.babel.js` ([see in the project](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js))  
 or in `gulpfile.js` when the ES6 syntax is not used.
 * [Code over configuration](https://stackoverflow.com/questions/39200309/what-is-code-over-configuration) approach is flexible for complex tasks.
-* Asynchronous [Node.js streams](https://www.sitepoint.com/basics-node-js-streams) bring high speed of build, but are initially [hard to understand](https://github.com/substack/stream-handbook).
+* Asynchronous [Node.js streams](https://www.sitepoint.com/basics-node-js-streams) bring high speed of build, but initially are [hard to understand](https://github.com/substack/stream-handbook).
 * The code is good readable and you can make adjustments without deep understanding.
 * A large number of [plugins](https://gulpjs.com/plugins).
 * If you need something special, it's easy to create a custom plugin using [through2](https://gulpjs.org/writing-a-plugin).
