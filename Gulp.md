@@ -12,6 +12,23 @@
 
 ## Introduction
 
+[Gulp](https://gulpjs.com) is tasks runner written in [Node.js](https://nodejs.org/en). 
+
+**Key features**
+* Tasks are defined in `gulpfile.babel.js` ([see in project](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js)) or in `gulpfile.js` when the ES6 syntax is not used.
+* [Code over configuration](https://stackoverflow.com/questions/39200309/what-is-code-over-configuration) approach is more flexible for complex tasks.
+* Using the power of asynchronous [Node.js streams](https://www.sitepoint.com/basics-node-js-streams) to speed up builds.
+* Streams are initially [hard to understand](https://github.com/substack/stream-handbook), but you can teach a new useful approaches.
+* The code is good readable and you can make adjustments without deep understanding of the used plugins.
+
+**Read more**
+* [Gulp API](https://github.com/gulpjs/gulp/blob/master/docs/API.md)
+* [Gulp for beginners](https://css-tricks.com/gulp-for-beginners/)
+* [Comparison of build tools](https://da-14.com/blog/gulp-vs-grunt-vs-webpack-comparison-build-tools-task-runners)
+
+### Why Node.js tools?
+
+
 ## Project tasks
 
 ### Coding standards
