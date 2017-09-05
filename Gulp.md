@@ -1,3 +1,15 @@
+* [Introduction](#introduction)
+* [Project tasks](#project-tasks)
+  * [Coding standards](#coding-standards)
+  * [Tests](#tests)
+  * [Assets compilation](#project-tasks)
+  * [Git hooks](#git-hooks)
+  * [Common](#common)
+  * [Server tasks](#server-tasks)
+* [Configuration](#configuration)
+* [Functions](#functions)
+* [Suggestions for other tasks](#suggestions-for-other-tasks)
+
 ## Introduction
 
 ## Project tasks
@@ -53,3 +65,5 @@
 ## Suggestions for other tasks
 
 ### Deploy
+
+### Tests
