@@ -64,9 +64,9 @@
 │   │   └── <b>manifest.json</b>  ← assets versions for cache busting
 │   └── <b>index.php</b>          ← triggers the application
 |
-├── <b>php.ini</b>                ← třídy presenterů
-├── <b>coding-standard.neon</b>   ← třídy presenterů
-├── <b>composer.json</b>          ← třídy presenterů
-├── <b>package.json</b>           ← třídy presenterů
-└── <b>gulpfile.babel.js</b>      ← třídy presenterů
+├── <b>php.ini</b>                ← php config for dev server and tests
+├── <b>coding-standard.neon</b>   ← php coding standards
+├── <b>composer.json</b>          ← php dependencies
+├── <b>package.json</b>           ← npm dependencies
+└── <b>gulpfile.babel.js</b>      ← gulp tasks
 </pre>
