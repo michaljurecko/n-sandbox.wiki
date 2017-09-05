@@ -21,7 +21,7 @@ or in `gulpfile.js` when the ES6 syntax is not used.
 * Asynchronous [Node.js streams](https://www.sitepoint.com/basics-node-js-streams) are used to speed up builds.
 * Streams are initially [hard to understand](https://github.com/substack/stream-handbook), but you can teach a new useful practices.
 * The code is good readable and you can make adjustments without deep understanding of the used plugins.
-* It is available a large number of [plugins](https://gulpjs.com/plugins).
+* A large number of [plugins](https://gulpjs.com/plugins).
 * If you need something special, it's easy to create a custom plugin using [through2](https://gulpjs.org/writing-a-plugin).
 
 **Read more**
