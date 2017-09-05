@@ -12,10 +12,10 @@
 │   ├── <b>forms</b>/      ← form classes
 │   ├── <b>model</b>/      ← model layer and its classes
 │   │
-│   ├── <b>modules</b>/
-│   │   ├── <b>Base</b>/   ← třídy presenterů
-│   │   └── <b>Front</b>/  ← třídy presenterů
-│   │       └── <b>presenters</b>/                ← front module presenter classes
+│   ├── <b>modules</b>/    ← application modules
+│   │   ├── <b>Base</b>/   ← common files
+│   │   └── <b>Front</b>/  ← Front module
+│   │       └── <b>presenters</b>/                ← Front module presenter classes
 │   │          ├── <b>HomepagePresenter.php</b>   ← Front:Homepage presenter class
 │   │          └── <b>templates</b>/              ← templates directory
 │   │               ├── <b>@layout.latte</b>      ← template of shared layout
