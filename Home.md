@@ -7,6 +7,8 @@ Welcome to the n-sandbox wiki!
 * [Scripts coding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards)
 * [Styles](https://github.com/webrouse/n-sandbox/wiki/Styles)
 * [Styles coding standards](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards)
+* [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font)
+* [Favicon and touch icons](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons)
 * [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync)
 * [Translations](https://github.com/webrouse/n-sandbox/wiki/Translations)
 * [Flashes (Nittro)](https://github.com/webrouse/n-sandbox/wiki/Flashes)
