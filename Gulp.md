@@ -40,10 +40,11 @@ There are some PHP tools:
 * [Assetic](https://github.com/kriswallsmith/assetic)
 
 **Reasons, why not to use them**
-* They are slower.
 * Using Node.js in the background cannot be often avoided.  
   They are unnecessary extra layer.
+* They are slower.
 * They are great for simple use, but they are failing in complex tasks.
+* They are less used and developed.
 
 **Read more**
 * [Why I Switched from Assetic to Gulp](https://knpuniversity.com/blog/gulp-assetic)
