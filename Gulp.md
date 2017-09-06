@@ -126,18 +126,6 @@ The task generate favicon and touch icons - [read more](https://github.com/webro
 
 ![output: gulp favicon](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/favicon.png)
 
-### Git hooks
-
-#### pre-commit
-
-The task is automatically run with `git commit` (it's configured in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json)).
-
-It includes `lint` and `test` tasks.
-
-![output: gulp pre-commit](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/pre-commit.png)
-
-To skip these checks, use: `git commit --no-verify`
-
 ### Common
 
 #### `gulp` or `gulp default`
@@ -164,6 +152,18 @@ The task works the same way as task `serve-php`, but also runs build-in [Browser
 on configured port (default `3000`).
 
 ![output: gulp serve](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/serve.png)
+
+### Git hooks
+
+#### pre-commit
+
+The task is [automatically](https://www.npmjs.com/package/husky) run with `git commit` (it's configured in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json)).
+
+It includes `lint` and `test` tasks.
+
+![output: gulp pre-commit](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/pre-commit.png)
+
+To skip these checks, use: `git commit --no-verify`
 
 ## Configuration
 
