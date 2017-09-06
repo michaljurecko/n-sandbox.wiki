@@ -144,7 +144,7 @@ The task remove all compiled assets.
 
 #### `gulp serve-php`
 
-The task works the same way as `watch`, but also runs build-in PHP server (default port is `8000`).
+The task works the same way as `watch`, but also runs [build-in PHP server](http://php.net/manual/en/features.commandline.webserver.php) (default port is `8000`).
 
 #### `gulp serve`
 
