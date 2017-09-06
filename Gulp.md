@@ -62,9 +62,19 @@ Here is their brief description with example output.
 
 #### lint-php
 
+![output: gulp lint-php](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php.png)
+
+![output: gulp lint-php --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php-fix.png)
+
 #### lint-scripts
 
+![output: gulp lint-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-scripts.png)
+
+![output: gulp lint-scripts --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-scripts-fix.png)
+
 #### lint-styles
+
+![output: gulp lint-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-styles.png)
 
 [not support --fix flag](https://github.com/sasstools/sass-lint/pull/1089)
 
@@ -72,21 +82,31 @@ Here is their brief description with example output.
 
 #### test
 
+![output: gulp test](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/test.png)
+
 ### Assets compilation
 
 #### compile-scripts
+
+![output: gulp compile-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-scripts.png)
 
 #### scripts
 
 #### compile-styles
 
+![output: gulp compile-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-styles.png)
+
 #### styles
 
 #### favicon
 
+![output: gulp favicon](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/favicon.png)
+
 ### Git hooks
 
 #### pre-commit
+
+![output: gulp pre-commit](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/pre-commit.png)
 
 ### Common
 
@@ -101,6 +121,8 @@ Here is their brief description with example output.
 #### serve-php
 
 #### serve
+
+![output: gulp serve](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/serve.png)
 
 ## Configuration
 
