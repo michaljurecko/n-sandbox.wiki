@@ -198,25 +198,31 @@ To skip these checks, use: `git commit --no-verify`
 
 <dl>
   <dt>publicDir</dt>
-  <dd>abc</dd>
+  <dd>Root of web accessible directories.</dd>
 
   <dt>buildDir</dt>
-  <dd>abc</dd>
+  <dd>
+     A directory in the <b><i>publicDir</i></b> that is the root for all generated assets.<br>
+     All other output paths are relative to this directory.
+  </dd>
 
   <dt>manifest</dt>
-  <dd>abc</dd>
+  <dd>
+      Target path to generated revision manifest.<br>
+      Manifest contains paths (including hash for [cache busting](https://www.keycdn.com/support/what-is-cache-busting)) to generated assets.
+  </dd>
 
   <dt>fix</dt>
-  <dd>abc</dd>
+  <dd>Boolean. Fix fixable issues in coding standards checks?</dd>
 
   <dt>compressJs</dt>
-  <dd>abc</dd>
+  <dd>Boolean. Compress output JavaScripts? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.compress</a> option.</dd>
 
   <dt>mangleJs</dt>
-  <dd>abc</dd>
+  <dd>Boolean. Mangle output JavaScripts? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.mangle</a> option.</dd>
 
   <dt>compressCss</dt>
-  <dd>abc</dd>
+  <dd>Boolean. Use <a href="https://www.npmjs.com/package/cssnano">cssnano</a> to compress output CSS styles?</dd>
 
   <dt>sourcemaps</dt>
   <dd>abc</dd>
