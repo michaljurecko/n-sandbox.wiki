@@ -94,23 +94,35 @@ Sass-lint currently [not support --fix flag](https://github.com/sasstools/sass-l
 
 #### `gulp test`
 
+The command run [Nette Tester](https://github.com/nette/tester).
+
 ![output: gulp test](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/test.png)
 
 ### Assets compilation
 
 #### `gulp compile-scripts`
 
+The command compiles and merge vendor and application scripts - [read more](https://github.com/webrouse/n-sandbox/wiki/Scripts).
+
 ![output: gulp compile-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-scripts.png)
 
 #### `gulp scripts`
 
+The command run `lint-scripts` and `compile-scripts`.
+
 #### `gulp compile-styles`
+
+The command compiles SCSS styles - [read more](https://github.com/webrouse/n-sandbox/wiki/Styles).
 
 ![output: gulp compile-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-styles.png)
 
 #### `gulp styles`
 
+The command run `lint-styles` and `compile-styles`.
+
 #### `gulp favicon`
+
+The command generate favicon and touch icons - [read more](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons).
 
 ![output: gulp favicon](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/favicon.png)
 
