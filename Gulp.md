@@ -157,7 +157,7 @@ on configured port (default `3000`).
 
 #### pre-commit
 
-The task is [automatically](https://www.npmjs.com/package/husky) run with `git commit` (it's configured in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json)).
+The task is [automatically run](https://www.npmjs.com/package/husky) with `git commit` (it's configured in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json)).
 
 It includes `lint` and `test` tasks.
 
