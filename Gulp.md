@@ -130,7 +130,9 @@ The task generate favicon and touch icons - [read more](https://github.com/webro
 
 #### pre-commit
 
-The task is automatically run with `git commit`. It includes `lint` and `test` tasks.
+The task is automatically run with `git commit` (it's configured in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json)).
+
+It includes `lint` and `test` tasks.
 
 ![output: gulp pre-commit](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/pre-commit.png)
 
