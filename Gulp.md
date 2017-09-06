@@ -73,6 +73,10 @@ If an error occurs, you will be notified by:
 * [node-notifier](https://www.npmjs.com/package/node-notifier) in your desktop 
 * [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) in the browsers
 
+### Production mode
+
+If you want to compile optimized assets for production, run `gulp --production`.
+
 ## List of all project tasks
 
 All tasks are defined in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
