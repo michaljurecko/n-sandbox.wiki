@@ -10,7 +10,7 @@
 * [Functions](#functions)
 * [Suggestions for other tasks](#suggestions-for-other-tasks)
 
-## Introduction
+# Introduction
 
 [Gulp](https://gulpjs.com) is tasks runner written in [Node.js](https://nodejs.org/en). 
 
@@ -29,7 +29,7 @@ or in `gulpfile.js` when the ES6 syntax is not used.
 * [Comparison of build tools](https://da-14.com/blog/gulp-vs-grunt-vs-webpack-comparison-build-tools-task-runners)
 * [NPMCompare: webpack,broccoli,grunt,gulp](https://npmcompare.com/compare/webpack,broccoli,grunt,gulp)
 
-### Why Node.js tools?
+## Why Node.js tools?
 
 Can you ask, is not enough PHP tools?
 
@@ -50,19 +50,19 @@ There are some PHP tools:
 * [Why I Switched from Assetic to Gulp](https://knpuniversity.com/blog/gulp-assetic)
 * [What use for assets in Symfony?](https://stackoverflow.com/a/36167113/8077303)
 
-## Project tasks
+# Project tasks
 
 All tasks are defined in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
 
 Here is their brief description with example output.
 
-### Coding standards
+## Coding standards
 
-#### `gulp lint`
+### `gulp lint`
 
 The task run all linters: `lint-php`, `lint-scripts`, `lint-styles`.
 
-#### `gulp lint-php`
+### `gulp lint-php`
 
 The task check PHP coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards).
 
@@ -72,7 +72,7 @@ Append `--fix` flag  to automatically fix issues.
 
 ![output: gulp lint-php --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php-fix.png)
 
-#### `gulp lint-scripts`
+### `gulp lint-scripts`
 
 The task check scripts coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
 
@@ -82,7 +82,7 @@ Append `--fix` flag  to automatically fix issues.
 
 ![output: gulp lint-scripts --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-scripts-fix.png)
 
-#### `gulp lint-styles`
+### `gulp lint-styles`
 
 The task check styles coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards).
 
@@ -90,45 +90,45 @@ The task check styles coding standards - [read more](https://github.com/webrouse
 
 Sass-lint currently [not support --fix flag](https://github.com/sasstools/sass-lint/pull/1089).
 
-### Tests
+## Tests
 
-#### `gulp test`
+### `gulp test`
 
 The task run [Nette Tester](https://github.com/nette/tester).
 
 ![output: gulp test](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/test.png)
 
-### Assets compilation
+## Assets compilation
 
-#### `gulp compile-scripts`
+### `gulp compile-scripts`
 
 The task compiles and merges vendor and application scripts - [read more](https://github.com/webrouse/n-sandbox/wiki/Scripts).
 
 ![output: gulp compile-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-scripts.png)
 
-#### `gulp scripts`
+### `gulp scripts`
 
 The task run `lint-scripts` and `compile-scripts`.
 
-#### `gulp compile-styles`
+### `gulp compile-styles`
 
 The task compiles SCSS styles - [read more](https://github.com/webrouse/n-sandbox/wiki/Styles).
 
 ![output: gulp compile-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-styles.png)
 
-#### `gulp styles`
+### `gulp styles`
 
 The task run `lint-styles` and `compile-styles`.
 
-#### `gulp favicon`
+### `gulp favicon`
 
 The task generate favicon and touch icons - [read more](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons).
 
 ![output: gulp favicon](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/favicon.png)
 
-### Git hooks
+## Git hooks
 
-#### pre-commit
+### pre-commit
 
 The task is automatically run with `git commit` (it's configured in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json)).
 
@@ -138,38 +138,38 @@ It includes `lint` and `test` tasks.
 
 To skip these checks, use: `git commit --no-verify`
 
-### Common
+## Common
 
-#### `gulp` or `gulp default`
+### `gulp` or `gulp default`
 
 The task lint and compile all assets. It includes `clean`, `lint-php`, `scripts`, `styles` and `favicon`.
 
-#### `gulp watch`
+### `gulp watch`
 
 The task runs `default` task. After it watches for file changes and then check and recompile 
 
-#### `gulp clean`
+### `gulp clean`
 
 The task remove all compiled assets.
 
-### Server tasks
+## Server tasks
 
-#### `gulp serve-php`
+### `gulp serve-php`
 
 The task works the same way as task `watch`, but also runs build-in PHP server on configured port (default `8000`).
 
-#### `gulp serve`
+### `gulp serve`
 
 The task works the same way as task `serve-php`, but also runs build-in [Browsersync](https://www.browsersync.io/) on configured port (default `3000`).
 
 ![output: gulp serve](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/serve.png)
 
-## Configuration
+# Configuration
 
-## Functions
+# Functions
 
-## Suggestions for other tasks
+# Suggestions for other tasks
 
-### Deploy
+## Deploy
 
-### Tests
+## Tests
