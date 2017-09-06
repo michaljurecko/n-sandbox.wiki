@@ -209,7 +209,7 @@ To skip these checks, use: `git commit --no-verify`
   <dt>manifest</dt>
   <dd>
       Target path to generated revision manifest.<br>
-      Manifest contains paths (including hash for [cache busting](https://www.keycdn.com/support/what-is-cache-busting)) to generated assets.
+      Manifest contains paths (including hash for <a href="https://www.keycdn.com/support/what-is-cache-busting">cache busting</a>) of generated assets.
   </dd>
 
   <dt>fix</dt>
@@ -225,7 +225,7 @@ To skip these checks, use: `git commit --no-verify`
   <dd>Boolean. Use <a href="https://www.npmjs.com/package/cssnano">cssnano</a> to compress output CSS styles?</dd>
 
   <dt>sourcemaps</dt>
-  <dd>abc</dd>
+  <dd>Boolean. Generate <a href="http://blog.teamtreehouse.com/introduction-source-maps">sourcemaps</a> for JS and CSS files?</dd>
 
   <dt>styles</dt>
   <dd>abc</dd>
