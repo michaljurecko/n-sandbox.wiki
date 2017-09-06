@@ -27,9 +27,26 @@ or in `gulpfile.js` when the ES6 syntax is not used.
 * [Gulp API](https://github.com/gulpjs/gulp/blob/master/docs/API.md)
 * [Gulp for beginners](https://css-tricks.com/gulp-for-beginners/)
 * [Comparison of build tools](https://da-14.com/blog/gulp-vs-grunt-vs-webpack-comparison-build-tools-task-runners)
+* [NPMCompare: webpack,broccoli,grunt,gulp](https://npmcompare.com/compare/webpack,broccoli,grunt,gulp)
 
 ### Why Node.js tools?
 
+Can you ask, is not enough PHP tools?
+
+There are some PHP tools:
+* [Phing](https://www.phing.info) tasks runner
+* [Robo](http://robo.li) tasks runner
+* [WebLoader](https://github.com/janmarek/WebLoader)
+* [Assetic](https://github.com/kriswallsmith/assetic)
+
+**Reasons, why not to use them**
+* They are slower.
+* Using Node.js in the background cannot be often avoided. They are unnecessary extra layer.
+* They are great for simple use, but they are failing in complex tasks.
+
+**Read more**
+* [Why I Switched from Assetic to Gulp](https://knpuniversity.com/blog/gulp-assetic)
+* [What use for assets in Symfony?](https://stackoverflow.com/a/36167113/8077303)
 
 ## Project tasks
 
