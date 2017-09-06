@@ -130,7 +130,9 @@ The task generate favicon and touch icons - [read more](https://github.com/webro
 
 #### `gulp` or `gulp default`
 
-The task lint and compile all assets. It includes `clean`, `lint-php`, `scripts`, `styles` and `favicon`.
+The task lint and compile all assets.
+
+It includes `clean`, `lint-php`, `scripts`, `styles` and `favicon`.
 
 #### `gulp watch`
 
