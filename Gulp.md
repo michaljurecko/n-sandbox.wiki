@@ -40,7 +40,7 @@ Can you ask, is not enough PHP tools?
 * [WebLoader](https://github.com/janmarek/WebLoader)
 * [Assetic](https://github.com/kriswallsmith/assetic)
 
-Reasons, why not to use them:
+**The reasons why not to use PHP tools**
 * Using Node.js in the background cannot be often avoided.  
   They are unnecessary extra layer.
 * They are slower.
@@ -52,6 +52,20 @@ Reasons, why not to use them:
 * [What use for assets in Symfony?](https://stackoverflow.com/a/36167113/8077303)
 
 ## Usage in the project
+
+**All you need to do while developing is to run `gulp serve`.**
+
+Optionally, you can add the `--fix` flag to automatically fix coding standard issues.
+
+[Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) lists the application URLs: 
+* on local machine, eg. `http://localhost:3000`
+* on the local network, eg. `http://192.168.1.12:3000`
+
+![output: gulp serve](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/serve.png)
+
+**Then visit the URL in your browsers on local machine and other devices (or simulators).**
+
+[Gulp watch](https://www.npmjs.com/package/gulp-watch) provides recompilation of assets on change and [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) then reload browsers.
 
 ## List of all project tasks
 
