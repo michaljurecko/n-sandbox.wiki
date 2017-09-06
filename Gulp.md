@@ -34,13 +34,13 @@ or in `gulpfile.js` when the ES6 syntax is not used.
 
 Can you ask, is not enough PHP tools?
 
-There are some PHP tools:
+**There are some PHP tools**
 * [Phing](https://www.phing.info) tasks runner
 * [Robo](http://robo.li) tasks runner
 * [WebLoader](https://github.com/janmarek/WebLoader)
 * [Assetic](https://github.com/kriswallsmith/assetic)
 
-**Reasons, why not to use them**
+Reasons, why not to use them:
 * Using Node.js in the background cannot be often avoided.  
   They are unnecessary extra layer.
 * They are slower.
