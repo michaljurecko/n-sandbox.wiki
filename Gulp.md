@@ -41,7 +41,7 @@ There are some PHP tools:
 
 **Reasons, why not to use them**
 * They are slower.
-* Using Node.js in the background cannot be often avoided. They are unnecessary extra layer.
+* Usege of Node.js in the background cannot be often avoided. They are unnecessary extra layer.
 * They are great for simple use, but they are failing in complex tasks.
 
 **Read more**
