@@ -65,6 +65,8 @@ Optionally, you can add the `--fix` flag to automatically fix coding standard is
 
 **Then visit the URL in your browsers on local machine and other devices (or simulators).**
 
+![Browsersync GIF](https://www.browsersync.io/img/ezgif.com-optimize.gif)
+
 On asset change, [gulp-watch](https://www.npmjs.com/package/gulp-watch) recompiles assets and [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) reloads browsers.
 
 If an error occurs, you will be notified by:
