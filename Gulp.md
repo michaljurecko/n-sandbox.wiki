@@ -196,6 +196,8 @@ To skip these checks, use: `git commit --no-verify`
 
 ## Configuration
 
+At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js) is configuration that allows you to make some changes without modifing the code.
+
 <dl>
   <dt>publicDir</dt>
   <dd>Root of web accessible directories.</dd>
