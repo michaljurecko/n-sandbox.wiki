@@ -134,7 +134,7 @@ The task lint and compile all assets. It includes `clean`, `lint-php`, `scripts`
 
 #### `gulp watch`
 
-The task runs `default` task. After it watches for file changes and then check and recompile 
+The task runs `default` task and watches for changes and then check and recompile assets.
 
 #### `gulp clean`
 
