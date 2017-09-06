@@ -1,5 +1,6 @@
 * [Introduction](#introduction)
-* [Project tasks](#project-tasks)
+* [Usage in the project](#usage-in-the-project)
+* [List of all project tasks](#list-of-all-project-tasks)
   * [Coding standards](#coding-standards)
   * [Tests](#tests)
   * [Assets compilation](#project-tasks)
