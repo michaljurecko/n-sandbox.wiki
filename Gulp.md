@@ -52,6 +52,10 @@ There are some PHP tools:
 
 ## Project tasks
 
+All tasks are defined in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
+
+Here is their brief description with example output.
+
 ### Coding standards
 
 #### lint
@@ -61,6 +65,8 @@ There are some PHP tools:
 #### lint-scripts
 
 #### lint-styles
+
+[not support --fix flag](https://github.com/sasstools/sass-lint/pull/1089)
 
 ### Tests
 
@@ -80,7 +86,7 @@ There are some PHP tools:
 
 ### Git hooks
 
-#### pre-push
+#### pre-commit
 
 ### Common
 
