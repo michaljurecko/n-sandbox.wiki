@@ -295,7 +295,7 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
   <dt>browsersyncPort</dt>
   <dd>Browsersync listen port.</dd>
 
-  <dt>browserSyncWatch</dt>
+  <dt>browsersyncWatch</dt>
   <dd>Files that change will cause reload of browsers connected via Browsersync.</dd>
 </dl>
 
