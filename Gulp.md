@@ -144,12 +144,11 @@ The task remove all compiled assets.
 
 #### `gulp serve-php`
 
-The task works the same way as task `watch`, but also runs build-in PHP server on configured port (default `8000`).
+The task works the same way as `watch`, but also runs build-in PHP server (default port is `8000`).
 
 #### `gulp serve`
 
-The task works the same way as task `serve-php`, but also runs build-in [Browsersync](https://www.browsersync.io/)  
-on configured port (default `3000`).
+The task works the same way as `serve-php`, but also runs [Browsersync](https://www.browsersync.io/) (default port is `3000`).
 
 ![output: gulp serve](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/serve.png)
 
