@@ -208,7 +208,7 @@ To skip these checks, use: `git commit --no-verify`
 
   <dt>manifest</dt>
   <dd>
-      Target path to generated revision manifest.<br>
+      Target path of generated revision manifest.<br>
       Manifest contains paths (including hash for <a href="https://www.keycdn.com/support/what-is-cache-busting">cache busting</a>) of generated assets.
   </dd>
 
@@ -228,76 +228,74 @@ To skip these checks, use: `git commit --no-verify`
   <dd>Boolean. Generate <a href="http://blog.teamtreehouse.com/introduction-source-maps">sourcemaps</a> for JS and CSS files?</dd>
 
   <dt>styles</dt>
-  <dd>abc</dd>
-
-  <dt>sassLintConfig</dt>
-  <dd>abc</dd>
+  <dd>Definition of styles for compilation. See <a href="https://github.com/webrouse/n-sandbox/wiki/Styles#configuration">Styles</a> for more information.</dd>
 
   <dt>sassGlobs</dt>
-  <dd>abc</dd>
+  <dd>Styles paths for watching changes and checking coding standards.</dd>
+
+  <dt>sassLintConfig</dt>
+  <dd>Path to <a href="https://www.npmjs.com/package/sass-lint">sass-lint</a> configuration file.</dd>
 
   <dt>scripts</dt>
-  <dd>abc</dd>
+  <dd>Definition of scripts for compilation. See <a href="https://github.com/webrouse/n-sandbox/wiki/Scripts#configuration">Scripts</a> for more information.</dd>
 
   <dt>scriptsGlobs</dt>
-  <dd>abc</dd>
+  <dd>Scripts paths for watching changes and checking coding standards.</dd>
 
   <dt>esLintConfig</dt>
-  <dd>abc</dd>
+  <dd>Path to <a href="https://www.npmjs.com/package/eslint">eslint</a> configuration file.</dd>
 
   <dt>iconsGlobs</dt>
-  <dd>abc</dd>
+  <dd>SVG icons paths for icon font generation.</dd>
 
   <dt>iconsFontName</dt>
-  <dd>abc</dd>
+  <dd>Name of generated icon font.</dd>
 
   <dt>iconsFontOutput</dt>
-  <dd>abc</dd>
+  <dd>Target path for icon font files.</dd>
 
   <dt>iconsFontStylesTemplate</dt>
-  <dd>abc</dd>
+  <dd>SCSS template of icon font stylesheets.</dd>
 
   <dt>iconsList</dt>
-  <dd>abc</dd>
+  <dd>List of icons included in icon font.</dd>
 
   <dt>faviconPath</dt>
-  <dd>abc</dd>
+  <dd>Path to source SVG icon.</dd>
 
   <dt>faviconOutput</dt>
-  <dd>abc</dd>
+  <dd>Target path for icon favicon files.</dd>
 
   <dt>localeGlobs</dt>
-  <dd>abc</dd>
+  <dd>Path to locales.</dd>
 
   <dt>localeOutput</dt>
-  <dd>abc</dd>
+  <dd>Target path for generated JavaScript locales.</dd>
 
   <dt>translatorVars</dt>
-  <dd>abc</dd>
+  <dd>Allowed names of translator variable in JavaScript.</dd>
 
   <dt>phpBin</dt>
-  <dd>abc</dd>
+  <dd>PHP binnary used for build-in server and tests.</dd>
 
   <dt>phpIni</dt>
-  <dd>abc</dd>
+  <dd>PHP configuration used for build-in server and tests.</dd>
 
   <dt>phpListen</dt>
-  <dd>abc</dd>
+  <dd>PHP listen address.</dd>
 
   <dt>phpGlobs</dt>
-  <dd>abc</dd>
+  <dd>PHP paths for watching changes.</dd>
 
   <dt>phpCodingStandards</dt>
-  <dd>abc</dd>
+  <dd>Path to <a href="https://github.com/Symplify/EasyCodingStandard">easy coding standard</a> config file.</dd>
 
-  <dt>browserSyncPort</dt>
-  <dd>abc</dd>
+  <dt>browsersyncPort</dt>
+  <dd>Browsersync listen port.</dd>
 
   <dt>browserSyncWatch</dt>
-  <dd>abc</dd>
+  <dd>Files that change will cause reload of browsers connected via Browsersync.</dd>
 </dl>
-
-## Functions
 
 ## Suggestions for other tasks
 
