@@ -196,6 +196,101 @@ To skip these checks, use: `git commit --no-verify`
 
 ## Configuration
 
+<dl>
+  <dt>publicDir</dt>
+  <dd>abc</dd>
+
+  <dt>buildDir</dt>
+  <dd>abc</dd>
+
+  <dt>manifest</dt>
+  <dd>abc</dd>
+
+  <dt>fix</dt>
+  <dd>abc</dd>
+
+  <dt>compressJs</dt>
+  <dd>abc</dd>
+
+  <dt>mangleJs</dt>
+  <dd>abc</dd>
+
+  <dt>compressCss</dt>
+  <dd>abc</dd>
+
+  <dt>sourcemaps</dt>
+  <dd>abc</dd>
+
+  <dt>styles</dt>
+  <dd>abc</dd>
+
+  <dt>sassLintConfig</dt>
+  <dd>abc</dd>
+
+  <dt>sassGlobs</dt>
+  <dd>abc</dd>
+
+  <dt>scripts</dt>
+  <dd>abc</dd>
+
+  <dt>scriptsGlobs</dt>
+  <dd>abc</dd>
+
+  <dt>esLintConfig</dt>
+  <dd>abc</dd>
+
+  <dt>iconsGlobs</dt>
+  <dd>abc</dd>
+
+  <dt>iconsFontName</dt>
+  <dd>abc</dd>
+
+  <dt>iconsFontOutput</dt>
+  <dd>abc</dd>
+
+  <dt>iconsFontStylesTemplate</dt>
+  <dd>abc</dd>
+
+  <dt>iconsList</dt>
+  <dd>abc</dd>
+
+  <dt>faviconPath</dt>
+  <dd>abc</dd>
+
+  <dt>faviconOutput</dt>
+  <dd>abc</dd>
+
+  <dt>localeGlobs</dt>
+  <dd>abc</dd>
+
+  <dt>localeOutput</dt>
+  <dd>abc</dd>
+
+  <dt>translatorVars</dt>
+  <dd>abc</dd>
+
+  <dt>phpBin</dt>
+  <dd>abc</dd>
+
+  <dt>phpIni</dt>
+  <dd>abc</dd>
+
+  <dt>phpListen</dt>
+  <dd>abc</dd>
+
+  <dt>phpGlobs</dt>
+  <dd>abc</dd>
+
+  <dt>phpCodingStandards</dt>
+  <dd>abc</dd>
+
+  <dt>browserSyncPort</dt>
+  <dd>abc</dd>
+
+  <dt>browserSyncWatch</dt>
+  <dd>abc</dd>
+</dl>
+
 ## Functions
 
 ## Suggestions for other tasks
