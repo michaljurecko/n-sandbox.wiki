@@ -60,11 +60,11 @@ Here is their brief description with example output.
 
 #### `gulp lint`
 
-The command run all linters: `lint-php`, `lint-scripts`, `lint-styles`.
+The task run all linters: `lint-php`, `lint-scripts`, `lint-styles`.
 
 #### `gulp lint-php`
 
-The command check PHP coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards).
+The task check PHP coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards).
 
 ![output: gulp lint-php](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php.png)
 
@@ -74,7 +74,7 @@ Append `--fix` flag  to automatically fix issues.
 
 #### `gulp lint-scripts`
 
-The command check scripts coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
+The task check scripts coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
 
 ![output: gulp lint-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-scripts.png)
 
@@ -84,7 +84,7 @@ Append `--fix` flag  to automatically fix issues.
 
 #### `gulp lint-styles`
 
-The command check styles coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards).
+The task check styles coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards).
 
 ![output: gulp lint-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-styles.png)
 
@@ -94,7 +94,7 @@ Sass-lint currently [not support --fix flag](https://github.com/sasstools/sass-l
 
 #### `gulp test`
 
-The command run [Nette Tester](https://github.com/nette/tester).
+The task run [Nette Tester](https://github.com/nette/tester).
 
 ![output: gulp test](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/test.png)
 
@@ -102,27 +102,27 @@ The command run [Nette Tester](https://github.com/nette/tester).
 
 #### `gulp compile-scripts`
 
-The command compiles and merge vendor and application scripts - [read more](https://github.com/webrouse/n-sandbox/wiki/Scripts).
+The task compiles and merges vendor and application scripts - [read more](https://github.com/webrouse/n-sandbox/wiki/Scripts).
 
 ![output: gulp compile-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-scripts.png)
 
 #### `gulp scripts`
 
-The command run `lint-scripts` and `compile-scripts`.
+The task run `lint-scripts` and `compile-scripts`.
 
 #### `gulp compile-styles`
 
-The command compiles SCSS styles - [read more](https://github.com/webrouse/n-sandbox/wiki/Styles).
+The task compiles SCSS styles - [read more](https://github.com/webrouse/n-sandbox/wiki/Styles).
 
 ![output: gulp compile-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-styles.png)
 
 #### `gulp styles`
 
-The command run `lint-styles` and `compile-styles`.
+The task run `lint-styles` and `compile-styles`.
 
 #### `gulp favicon`
 
-The command generate favicon and touch icons - [read more](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons).
+The task generate favicon and touch icons - [read more](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons).
 
 ![output: gulp favicon](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/favicon.png)
 
@@ -130,21 +130,35 @@ The command generate favicon and touch icons - [read more](https://github.com/we
 
 #### pre-commit
 
+The task is automatically run with `git commit`. It includes `lint` and `test` tasks.
+
 ![output: gulp pre-commit](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/pre-commit.png)
+
+To skip these checks, use: `git commit --no-verify`
 
 ### Common
 
 #### `gulp` or `gulp default`
 
+The task lint and compile all assets. It includes `clean`, `lint-php`, `scripts`, `styles` and `favicon`.
+
 #### `gulp watch`
 
+The task runs `default` task. After it watches for file changes and then check and recompile 
+
 #### `gulp clean`
+
+The task remove all compiled assets.
 
 ### Server tasks
 
 #### `gulp serve-php`
 
+The task works the same way as task `watch`, but also runs build-in PHP server on configured port (default `8000`).
+
 #### `gulp serve`
+
+The task works the same way as task `serve-php`, but also runs build-in [Browsersync](https://www.browsersync.io/) on configured port (default `3000`).
 
 ![output: gulp serve](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/serve.png)
 
