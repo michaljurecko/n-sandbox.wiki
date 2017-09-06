@@ -67,7 +67,9 @@ Optionally, you can add the `--fix` flag to automatically fix coding standard is
 
 On asset change, [gulp-watch](https://www.npmjs.com/package/gulp-watch) recompiles assets and [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) reloads browsers.
 
-If an error occurs, you will be notified via [node-notifier](https://www.npmjs.com/package/node-notifier) in your desktop and via [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) in the browsers.
+If an error occurs, you will be notified by:
+* [node-notifier](https://www.npmjs.com/package/node-notifier) in your desktop 
+* [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) in the browsers
 
 ## List of all project tasks
 
