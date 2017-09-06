@@ -50,7 +50,9 @@ There are some PHP tools:
 * [Why I Switched from Assetic to Gulp](https://knpuniversity.com/blog/gulp-assetic)
 * [What use for assets in Symfony?](https://stackoverflow.com/a/36167113/8077303)
 
-## Project tasks
+## Usage in the project
+
+## List of all project tasks
 
 All tasks are defined in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
 
