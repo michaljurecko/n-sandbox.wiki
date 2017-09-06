@@ -58,47 +58,59 @@ Here is their brief description with example output.
 
 ### Coding standards
 
-#### lint
+#### `gulp lint`
 
-#### lint-php
+The command run all linters: `lint-php`, `lint-scripts`, `lint-styles`.
+
+#### `gulp lint-php`
+
+The command check PHP coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards).
 
 ![output: gulp lint-php](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php.png)
 
+Append `--fix` flag  to automatically fix issues.
+
 ![output: gulp lint-php --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php-fix.png)
 
-#### lint-scripts
+#### `gulp lint-scripts`
+
+The command check scripts coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
 
 ![output: gulp lint-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-scripts.png)
 
+Append `--fix` flag  to automatically fix issues.
+
 ![output: gulp lint-scripts --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-scripts-fix.png)
 
-#### lint-styles
+#### `gulp lint-styles`
+
+The command check styles coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards).
 
 ![output: gulp lint-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-styles.png)
 
-[not support --fix flag](https://github.com/sasstools/sass-lint/pull/1089)
+Sass-lint currently [not support --fix flag](https://github.com/sasstools/sass-lint/pull/1089).
 
 ### Tests
 
-#### test
+#### `gulp test`
 
 ![output: gulp test](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/test.png)
 
 ### Assets compilation
 
-#### compile-scripts
+#### `gulp compile-scripts`
 
 ![output: gulp compile-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-scripts.png)
 
-#### scripts
+#### `gulp scripts`
 
-#### compile-styles
+#### `gulp compile-styles`
 
 ![output: gulp compile-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-styles.png)
 
-#### styles
+#### `gulp styles`
 
-#### favicon
+#### `gulp favicon`
 
 ![output: gulp favicon](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/favicon.png)
 
@@ -110,17 +122,17 @@ Here is their brief description with example output.
 
 ### Common
 
-#### default
+#### `gulp` or `gulp default`
 
-#### watch
+#### `gulp watch`
 
-#### clean
+#### `gulp clean`
 
 ### Server tasks
 
-#### serve-php
+#### `gulp serve-php`
 
-#### serve
+#### `gulp serve`
 
 ![output: gulp serve](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/serve.png)
 
