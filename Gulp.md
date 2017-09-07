@@ -362,3 +362,10 @@ Read more in [vinyl-ftp documentation](https://github.com/morris/vinyl-ftp).
 * [gulp-s3-upload](https://www.npmjs.com/package/gulp-s3-upload)
 
 ### Tests
+
+#### PHP testing
+
+* [gulp-phpunit](https://www.npmjs.com/package/gulp-phpunit)
+* [gulp-codeception](https://www.npmjs.com/package/gulp-codeception)
+
+#### Scripts testing
