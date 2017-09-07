@@ -301,6 +301,12 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
 
 ## Suggestions for other tasks
 
-### Deploy
+This project contains multiple tasks, but can not cover all requirements.
+
+Here are examples of some tasks that can be useful and you can add them to your project.
+
+### Deployment
+
+There is a large number of [gulp plugins](https://gulpjs.com/plugins) that solve the deployment of the project, here are some.
 
 ### Tests
