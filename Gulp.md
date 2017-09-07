@@ -350,7 +350,7 @@ gulp.task('deploy', () => {
 **Run tasks**
 ```
 gulp --production
-gulp deploy
+gulp deploy --ftp-password *****
 ```
 
 Read more in [vinyl-ftp documentation](https://github.com/morris/vinyl-ftp).
