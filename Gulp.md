@@ -321,7 +321,7 @@ import ftp from 'vinyl-ftp';
 const config = {
   ftpHost: 'example.com',
   ftpUser: 'example',
-  deployGlobs: ['app/**', 'vendor/**', `${config.wwwDir}/**`],
+  deployGlobs: ['app/**', 'vendor/**', 'log/**', 'temp/**', `${config.publicDir}/**`],
   deployCleanGlobs: ['log/**', 'temp/cache/**', 'temp/sessions/**'],
 }
 
