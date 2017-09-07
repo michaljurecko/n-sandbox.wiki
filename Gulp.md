@@ -324,7 +324,7 @@ const config = {
   ftpHost: 'example.com',
   ftpUser: 'example',
   deployGlobs: ['app/**', 'vendor/**', `${config.wwwDir}/**`],
-  deployClearDirs: ['log/**', 'temp/cache/**', 'temp/sessions/**'],
+  deployCleanGlobs: ['log/**', 'temp/cache/**', 'temp/sessions/**'],
 }
 
 gulp.task('deploy', () => {
@@ -340,9 +340,12 @@ gulp.task('deploy', () => {
     log: util.log,
   });
 
-  return gulp.src(config.deployGlobs, { base: '.', buffer: false })
-    .pipe(conn.newer('/')) // only upload newer files
-    .pipe(conn.dest('/'));
+  return merge(
+    gulp.src(config.deployGlobs, { base: '.', buffer: false })
+      .pipe(conn.newer('/')) // only upload newer files
+      .pipe(conn.dest('/')),
+    conn.clean(config.deployCleanGlobs, '.'),
+  );
 });
 ```
 
