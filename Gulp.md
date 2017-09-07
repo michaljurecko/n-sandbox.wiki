@@ -57,7 +57,7 @@ Can you ask, is not enough PHP tools?
 
 Optionally, you can add the `--fix` flag to automatically fix coding standard issues.
 
-[Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) lists the application URLs: 
+After running, [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) lists the application URLs: 
 * on local machine, eg. `http://localhost:3000`
 * on the local network, eg. `http://192.168.1.12:3000`
 
