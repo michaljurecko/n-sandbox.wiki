@@ -88,11 +88,11 @@ Here is their brief description with example output.
 
 #### `gulp lint`
 
-The task run all linters: `lint-php`, `lint-scripts`, `lint-styles`.
+The task runs all linters: `lint-php`, `lint-scripts`, `lint-styles`.
 
 #### `gulp lint-php`
 
-The task check PHP coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards).
+The task checks PHP coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards).
 
 ![output: gulp lint-php](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php.png)
 
@@ -102,7 +102,7 @@ Append `--fix` flag  to automatically fix issues.
 
 #### `gulp lint-scripts`
 
-The task check scripts coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
+The task checks scripts coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
 
 ![output: gulp lint-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-scripts.png)
 
@@ -112,7 +112,7 @@ Append `--fix` flag  to automatically fix issues.
 
 #### `gulp lint-styles`
 
-The task check styles coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards).
+The task checks styles coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards).
 
 ![output: gulp lint-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-styles.png)
 
@@ -122,7 +122,7 @@ Sass-lint currently [not support --fix flag](https://github.com/sasstools/sass-l
 
 #### `gulp test`
 
-The task run [Nette Tester](https://github.com/nette/tester).
+The task runs [Nette Tester](https://github.com/nette/tester).
 
 ![output: gulp test](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/test.png)
 
@@ -136,7 +136,7 @@ The task compiles and merges vendor and application scripts - [read more](https:
 
 #### `gulp scripts`
 
-The task run `lint-scripts` and `compile-scripts`.
+The task runs `lint-scripts` and `compile-scripts`.
 
 #### `gulp compile-styles`
 
@@ -146,11 +146,11 @@ The task compiles SCSS styles - [read more](https://github.com/webrouse/n-sandbo
 
 #### `gulp styles`
 
-The task run `lint-styles` and `compile-styles`.
+The task runs `lint-styles` and `compile-styles`.
 
 #### `gulp favicon`
 
-The task generate favicon and touch icons - [read more](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons).
+The task generates favicon and touch icons - [read more](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons).
 
 ![output: gulp favicon](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/favicon.png)
 
@@ -158,7 +158,7 @@ The task generate favicon and touch icons - [read more](https://github.com/webro
 
 #### `gulp` or `gulp default`
 
-The task lint and compile all assets.
+The task lints and compiles all assets.
 
 It includes `clean`, `lint-php`, `scripts`, `styles` and `favicon`.
 
@@ -168,7 +168,7 @@ The task runs `default` task and watches for changes and then check and recompil
 
 #### `gulp clean`
 
-The task remove all compiled assets.
+The task removes all compiled assets.
 
 ### Server tasks
 
@@ -211,17 +211,17 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
   <dt>manifest</dt>
   <dd>
       Target path of generated revision manifest.<br>
-      Manifest contains paths (including hash for <a href="https://www.keycdn.com/support/what-is-cache-busting">cache busting</a>) of generated assets.
+      Manifest contains paths (with hash for <a href="https://www.keycdn.com/support/what-is-cache-busting">cache busting</a>) of generated assets.
   </dd>
 
   <dt>fix</dt>
   <dd>Boolean. Fix fixable issues in coding standards checks?</dd>
 
   <dt>compressJs</dt>
-  <dd>Boolean. Compress output JavaScripts? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.compress</a> option.</dd>
+  <dd>Boolean. Compress output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.compress</a> option.</dd>
 
   <dt>mangleJs</dt>
-  <dd>Boolean. Mangle output JavaScripts? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.mangle</a> option.</dd>
+  <dd>Boolean. Mangle output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.mangle</a> option.</dd>
 
   <dt>compressCss</dt>
   <dd>Boolean. Use <a href="https://www.npmjs.com/package/cssnano">cssnano</a> to compress output CSS styles?</dd>
@@ -275,7 +275,7 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
   <dd>Target path for generated JavaScript locales.</dd>
 
   <dt>translatorVars</dt>
-  <dd>Allowed names of translator variable in JavaScript.</dd>
+  <dd>Allowed names of translator variable in JavaScript code.</dd>
 
   <dt>phpBin</dt>
   <dd>PHP binnary used for build-in server and tests.</dd>
