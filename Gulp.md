@@ -322,7 +322,7 @@ const config = {
   ftpHost: 'example.com',
   ftpUser: 'example',
   deployGlobs: ['app/**', 'vendor/**', 'log/**', 'temp/**', `${config.publicDir}/**`],
-  deployCleanGlobs: ['log/**', 'temp/cache/**', 'temp/sessions/**'],
+  deployCleanGlobs: ['log/**', 'temp/**'],
 }
 
 gulp.task('deploy', () => {
