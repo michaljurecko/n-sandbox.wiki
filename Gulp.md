@@ -309,4 +309,45 @@ Here are examples of some tasks that can be useful and you can add them to your 
 
 There is a large number of [gulp plugins](https://gulpjs.com/plugins) that solve the deployment of the project, here are some.
 
+#### FTP deployment
+
+**Install `vinyl-ftp`**
+```
+npm install --save-dev vinyl-ftp
+```
+
+**Modify `gulpfile.babel.js`**
+```js
+import ftp from 'vinyl-ftp';
+
+const config = {
+  ftpHost: 'example.com',
+  ftpUser: 'example',
+  deployGlobs: ['app/**', 'vendor/**', `${config.wwwDir}/**`],
+  deployClearDirs: ['log/**', 'temp/cache/**', 'temp/sessions/**'],
+}
+
+gulp.task('deploy', () => {
+  if (!util.env['ftp-password']) {
+    throw new Error('Please add ftp password parameter: --ftp-password ....');
+  }
+
+  const conn = ftp.create({
+    host: config.ftpHost,
+    user: config.ftpUser,
+    password: util.env['ftp-password'],
+    parallel: 10,
+    log: util.log,
+  });
+
+  return gulp.src(config.deployGlobs, { base: '.', buffer: false })
+    .pipe(conn.newer('/')) // only upload newer files
+    .pipe(conn.dest('/'));
+});
+```
+
+Read more in [vinyl-ftp documentation](https://github.com/morris/vinyl-ftp).
+
+#### FTP deployment
+
 ### Tests
