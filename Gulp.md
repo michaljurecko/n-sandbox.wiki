@@ -355,6 +355,10 @@ gulp deploy --ftp-password *****
 
 Read more in [vinyl-ftp documentation](https://github.com/morris/vinyl-ftp).
 
-#### FTP deployment
+#### Other plugins
+
+* [gulp-sftp](https://www.npmjs.com/package/gulp-sftp)
+* [gulp-rsync](https://www.npmjs.com/package/gulp-rsync)
+* [gulp-s3-upload](https://www.npmjs.com/package/gulp-s3-upload)
 
 ### Tests
