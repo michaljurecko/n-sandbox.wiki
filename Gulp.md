@@ -347,6 +347,12 @@ gulp.task('deploy', () => {
 });
 ```
 
+**Run tasks**
+```
+gulp --production
+gulp deploy
+```
+
 Read more in [vinyl-ftp documentation](https://github.com/morris/vinyl-ftp).
 
 #### FTP deployment
