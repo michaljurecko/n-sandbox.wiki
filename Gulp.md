@@ -366,7 +366,18 @@ Read more in [vinyl-ftp documentation](https://github.com/morris/vinyl-ftp).
 
 #### PHP testing
 
-* [gulp-phpunit](https://www.npmjs.com/package/gulp-phpunit)
-* [gulp-codeception](https://www.npmjs.com/package/gulp-codeception)
+Task `test` runs [Nette Tester](https://tester.nette.org/). 
+
+**If you want, you can use other tools**
+* [PhpUnit](https://phpunit.de) &ndash; [gulp-phpunit](https://www.npmjs.com/package/gulp-phpunit)
+* [Codeception](http://codeception.com) &ndash; [gulp-codeception](https://www.npmjs.com/package/gulp-codeception)
 
 #### Scripts testing
+
+This project does not contain any Javascript testing, as there are many different tools available. 
+
+**If you want, you can choose from these, for example**
+* [Webdriver.io](http://webdriver.io) &ndash; [gulp-webdriver](https://www.npmjs.com/package/gulp-webdriver)
+* [Jasmine](https://jasmine.github.io/) &ndash; [gulp-jasmine](https://www.npmjs.com/package/gulp-jasmine)
+* [Mocha](https://mochajs.org/) &ndash; [gulp-mocha](https://www.npmjs.com/package/gulp-mocha)
+* [Karma](https://karma-runner.github.io/1.0/index.html) &ndash; [gulp-karma](https://github.com/karma-runner/gulp-karma)
