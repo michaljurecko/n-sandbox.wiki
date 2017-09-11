@@ -47,7 +47,7 @@ location ~* \.(?:js|css)$ {
 
 The function `storeRev(destination, stream)`:
 * Renames files from `stream` according `destination`.
-* Replaces optional `*` in `destination` with file basename.
+* Replaces optional `*` in `destination` with the file basename.
 * Adds the revision (content hash, eg. `2f2e02028d`) to filename.
 * Also renames sourcemaps and references to them.
 * Then stores file using `{config.publicDir}/{config.buildDir}` (see [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration))  
