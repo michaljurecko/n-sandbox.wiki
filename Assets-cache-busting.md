@@ -54,15 +54,18 @@ which is the second parameter, is stored.
 The function is using variables `{config.publicDir}/{config.buildDir}`  
 from the [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration) as the root of all stored files.
 
-The return value of the function is the stream of revisioned files.  
-The function also store assets revisions to the revision manifest (see below).
+The function also store assets revisions to the revision manifest (see below)  
+and **can can be safely used in concurrent tasks**.
 
-**For example**, a call:
+The return value is a stream of revisioned files.  
+
+### Example
+
 ```javascript
 storeRev('js/lib-*', stream)
 ``` 
 
-returns a new stream  that stores `example.js`  
+The function call returns a new stream  that stores `example.js`  
 from `stream` as `www/build/js/lib-example.2f2e02028d.js`.
 
 After the file is successfully written, the record is added to `build/manifest.json`:
@@ -73,32 +76,6 @@ After the file is successfully written, the record is added to `build/manifest.j
 ```
 
 If the same key already existed in manifest, it's replaced and the old file is deleted.
-
-Example gulp task:
-```javascript
-gulp.task('foo', () => {
-  const stream = gulp.src(...).pipe(...); // some stream with one or more files
-  return storeRev('foo/prefix-*', stream); // '*' is replaced by file basename
-});
-```
-
-Example of generated `www/build/manifest.json`:
-```json
-{
-  "build/css/app.css": "build/css/app.8781994e37.css",
-  "build/favicon/apple.png": "build/favicon/apple.05955644a5.png",
-  "build/favicon/favicon.ico": "build/favicon/favicon.e5857826b1.ico",
-  "build/favicon/favicon.png": "build/favicon/favicon.7e15c133a3.png",
-  "build/icons/icons.eot": "build/icons/icons.cafbf0a32c.eot",
-  "build/icons/icons.ttf": "build/icons/icons.939cc07c6f.ttf",
-  "build/icons/icons.woff": "build/icons/icons.1373fbf9cd.woff",
-  "build/icons/icons.woff2": "build/icons/icons.1da353ce8c.woff2",
-  "build/js/app.js": "build/js/app.f8ef88ebaa.js",
-  "build/js/locales/cs.js": "build/js/locales/cs.d63500b0ab.js",
-  "build/js/locales/en.js": "build/js/locales/en.2f2e02028d.js",
-  "build/js/locales/sk.js": "build/js/locales/sk.08d5325d9b.js"
-}
-```
 
 ## Usage in the [Latte](https://latte.nette.org)
 
