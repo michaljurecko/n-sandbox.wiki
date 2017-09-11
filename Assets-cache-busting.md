@@ -73,7 +73,7 @@ After the file is successfully written, the record is added to `build/manifest.j
 }
 ```
 
-If the same key already exists in manifest, it's replaced and the **old file is deleted**.
+If the same key already exists in manifest, it's replaced and **the old file is deleted**.
 
 Look in the [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js) for other examples of the `storeRev` usage.
 
