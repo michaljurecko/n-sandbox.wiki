@@ -4,12 +4,12 @@
 
 One way to speed up page loading is to properly set up caching.
 
-Files that are often changed or dynamically generated should have a reasonably short [expiration](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Expires).
+Files that are often changed or dynamically generated should have a reasonably short [expiration](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Expires).  
 Static files such as scripts, styles and images should have a long expiration.
 
 But what if you want to change the background on your site?  
 Will you wait for a year to expire old styles? No.  
-You need a strategy for breaking the cache. [Read more](https://www.keycdn.com/support/what-is-cache-busting).
+You need a strategy for breaking the cache ([read more](https://www.keycdn.com/support/what-is-cache-busting)).
 
 **Cache busting strategies**
 * *`Last-Modified`, `ETag` headers* cause unnecessary [conditional GET request](https://developer.mozilla.org/en-US/docs/Web/HTTP/Conditional_requests) at every load.
@@ -30,8 +30,6 @@ You can check configuration of your web server using [this web tool](https://www
 ```
 location ~* \.(?:js|css)$ {
     expires max;
-    add_header Pragma public;
-    add_header Cache-Control "public";
 }
 ```
 
@@ -47,10 +45,40 @@ location ~* \.(?:js|css)$ {
 
 ## Usage in the project
 
+### Usage in the [Gulp](https://github.com/webrouse/n-sandbox/wiki/Gulp) (`storeRev` function)
+
+The revision (content hash, eg. `2f2e02028d`) is added to the asset filename before it's stored. 
+
+This functionality is provided by the `storeRev(destination, stream)` function.  
+Its first parameter is the `destination` where the `stream`,  
+which is the second parameter, is stored.  
+
+The function is using variables `{config.publicDir}/{config.buildDir}` from the [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration) as the root of all stored files.
+
+The return value of the function is the stream of revisioned files.  
+The function also store assets revisions to the revision manifest (see below).
+
+**For example**, a call:
+```javascript
+storeRev('js/lib-*', stream)
+``` 
+
+returns a new stream that stores `example.js` from `stream` as `www/build/js/lib-example.2f2e02028d.js`.
+
+After the file is successfully written, the record is added to `build/manifest.json`:
+```json
+{
+  "build/js/lib-example.js": "build/js/lib-example.2f2e02028d.js"
+}
+```
+
+If the same key already existed in manifest, it's replaced and the old file is deleted.
+
+Example gulp task:
 ```javascript
 gulp.task('foo', () => {
   const stream = gulp.src(...).pipe(...); // some stream with one or more files
-  return writeRev('foo/prefix-*', stream); // '*' is replaced by file basename
+  return storeRev('foo/prefix-*', stream); // '*' is replaced by file basename
 });
 ```
 
@@ -72,7 +100,9 @@ Example of generated `www/build/manifest.json`:
 }
 ```
 
-[Asset macro](https://github.com/webrouse/n-asset-macro)  finds asset in [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest) and returns path:
+### Usage in the [Latte](https://latte.nette.org)
+
+**[Asset macro](https://github.com/webrouse/n-asset-macro)  finds asset in [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest) and returns path**
 ```latte
 {cache "assets-$locale", if => !$debugMode}
 <!-- Icons -->
