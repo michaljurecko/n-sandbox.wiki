@@ -45,4 +45,59 @@ location ~* \.(?:js|css)$ {
 </IfModule>
 ```
 
+## Usage in the project
+
+```javascript
+gulp.task('foo', () => {
+  const stream = gulp.src(...).pipe(...); // some stream with one or more files
+  return writeRev('foo/prefix-*', stream); // '*' is replaced by file basename
+});
+```
+
+Example of `www/build/manifest.json`:
+```json
+{
+  "build/css/app.css": "build/css/app.8781994e37.css",
+  "build/favicon/apple.png": "build/favicon/apple.05955644a5.png",
+  "build/favicon/favicon.ico": "build/favicon/favicon.e5857826b1.ico",
+  "build/favicon/favicon.png": "build/favicon/favicon.7e15c133a3.png",
+  "build/icons/icons.eot": "build/icons/icons.cafbf0a32c.eot",
+  "build/icons/icons.ttf": "build/icons/icons.939cc07c6f.ttf",
+  "build/icons/icons.woff": "build/icons/icons.1373fbf9cd.woff",
+  "build/icons/icons.woff2": "build/icons/icons.1da353ce8c.woff2",
+  "build/js/app.js": "build/js/app.f8ef88ebaa.js",
+  "build/js/locales/cs.js": "build/js/locales/cs.d63500b0ab.js",
+  "build/js/locales/en.js": "build/js/locales/en.2f2e02028d.js",
+  "build/js/locales/sk.js": "build/js/locales/sk.08d5325d9b.js"
+}
+```
+
+[Asset macro](https://github.com/webrouse/n-asset-macro)  finds asset in [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest) and returns path:
+```latte
+{cache "assets-$locale", if => !$debugMode}
+<!-- Icons -->
+<!--[if IE]><link rel="shortcut icon" href="{asset build/favicon/favicon.ico}"><![endif]-->
+<link rel="icon" type="image/png" href="{asset build/favicon/favicon.png}">
+<link rel="apple-touch-icon" href="{asset build/favicon/apple.png}">
+
+<!-- CSS & JS -->
+<link rel="stylesheet" href="{asset build/css/app.css}">
+<script src="{asset build/js/app.js}" defer></script>
+<script src="{asset build/js/locales/$locale.js}" defer></script>
+{/cache}
+```
+
+HTML output:
+```html
+<!-- Icons -->
+<!--[if IE]><link rel="shortcut icon" href="/build/favicon/favicon.e5857826b1.ico"><![endif]-->
+<link rel="icon" type="image/png" href="/build/favicon/favicon.7e15c133a3.png">
+<link rel="apple-touch-icon" href="/build/favicon/apple.05955644a5.png">
+
+<!-- CSS & JS -->
+<link rel="stylesheet" href="/build/css/app.8781994e37.css">
+<script src="/build/js/app.f8ef88ebaa.js" defer></script>
+<script src="/build/js/locales/en.2f2e02028d.js" defer></script>
+```
+
 
