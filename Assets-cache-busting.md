@@ -7,7 +7,9 @@ One way to speed up page loading is to properly set up caching.
 Files that are often changed or dynamically generated should have a reasonably short [expiration](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Expires).
 Static files such as scripts, styles and images should have a long expiration.
 
-What if you change the background color on your site? You wait a year to the expiration of the old files and change take effect? No. You need a strategy for breaking the cache and forcing the browser to download a new copy of the asset. [Read more](https://www.keycdn.com/support/what-is-cache-busting).
+But what if you want to change the background on your site?  
+Will you wait for a year to expire old styles?
+No. You need a strategy for breaking the cache and forcing the browser to download a new copy of the asset. [Read more](https://www.keycdn.com/support/what-is-cache-busting).
 
 **Cache busting strategies**
 * *`Last-Modified`, `ETag` headers* cause unnecessary [conditional GET request](https://developer.mozilla.org/en-US/docs/Web/HTTP/Conditional_requests) at every load.
