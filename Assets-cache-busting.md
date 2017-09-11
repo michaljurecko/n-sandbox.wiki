@@ -14,7 +14,7 @@ You need a strategy for breaking the cache. [Read more](https://www.keycdn.com/s
 **Cache busting strategies**
 * *`Last-Modified`, `ETag` headers* cause unnecessary [conditional GET request](https://developer.mozilla.org/en-US/docs/Web/HTTP/Conditional_requests) at every load.
 * *Query strings* (`styles.css?v=2`) [didn't always work](http://www.stevesouders.com/blog/2008/08/23/revving-filenames-dont-use-querystring). 
-* *File renaming* (`styles.2.css`) is the best way (therefore is used in this project).
+* ***File renaming*** (`styles.2.css`) is the best way (therefore is used in this project).
 
 ### Set long expiration
 
