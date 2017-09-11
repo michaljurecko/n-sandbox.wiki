@@ -88,6 +88,7 @@ Look in the [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/maste
 
 **[Asset macro](https://github.com/webrouse/n-asset-macro) finds asset in [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest) (`build/manifest.json`) and returns path**
 ```latte
+{* app/modules/Front/templates/@layout.latte *}
 {cache "assets-$locale", if => !$debugMode}
 <!-- Icons -->
 <!--[if IE]><link rel="shortcut icon" href="{asset build/favicon/favicon.ico}"><![endif]-->
