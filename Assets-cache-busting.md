@@ -43,7 +43,7 @@ location ~* \.(?:js|css)$ {
 </IfModule>
 ```
 
-## Usage in the [Gulp](https://github.com/webrouse/n-sandbox/wiki/Gulp), `storeRev` function
+## Usage in the [Gulp](https://github.com/webrouse/n-sandbox/wiki/Gulp)
 
 **The function `storeRev(destination, stream)`**
 * **Is helper function for storing files** from `stream` to unique paths,  based on their content.
