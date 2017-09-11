@@ -62,7 +62,7 @@ The return value is a stream of revisioned files.
 ### Example
 
 ```javascript
-storeRev('js/lib-*', stream)
+storeRev('js/lib-*', stream);
 ``` 
 
 The above function call returns a new stream  that stores `example.js`  
