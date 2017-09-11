@@ -54,7 +54,7 @@ which is the second parameter, is stored.
 The function is using variables `{config.publicDir}/{config.buildDir}`  
 from the [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration) as the root of all stored files.
 
-The function also store assets revisions to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest)  
+The function also stores assets revisions to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest)  
 and **can can be safely used in concurrent tasks**.
 
 The return value is a stream of revisioned files.  
