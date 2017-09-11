@@ -54,7 +54,7 @@ which is the second parameter, is stored.
 The function is using variables `{config.publicDir}/{config.buildDir}`  
 from the [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration) as the root of all stored files.
 
-The function also store assets revisions to the revision manifest (see below)  
+The function also store assets revisions to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest)  
 and **can can be safely used in concurrent tasks**.
 
 The return value is a stream of revisioned files.  
@@ -66,12 +66,12 @@ storeRev('js/lib-*', stream)
 ``` 
 
 The above function call returns a new stream  that stores `example.js`  
-from `stream` as `www/build/js/lib-example.2f2e02028d.js`.
+from `stream` as `www/build/js/lib-example.<hash>.js`.
 
 After the file is successfully written, the record is added to `build/manifest.json`:
 ```json
 {
-  "build/js/lib-example.js": "build/js/lib-example.2f2e02028d.js"
+  "build/js/lib-example.js": "build/js/lib-example.<hash>.js"
 }
 ```
 
