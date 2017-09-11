@@ -52,7 +52,7 @@ location ~* \.(?:js|css)$ {
 * Replaces optional `*` in `destination` with the file basename.
 * Adds the revision (content hash, eg. `2f2e02028d`) to filename.
 * Also renames sourcemaps and references to them.
-* Stores file using `{config.publicDir}/{config.buildDir}` (see [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration))  
+* Stores files using `{config.publicDir}/{config.buildDir}` (see [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration))  
 as the root directory.
 * After successfully writing, stores assets generated paths to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest).
 * Returns a stream of revisioned files.
