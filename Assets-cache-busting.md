@@ -77,6 +77,8 @@ After the file is successfully written, the record is added to `build/manifest.j
 
 If the same key already existed in manifest, it's replaced and the old file is deleted.
 
+For other examples, look at usage of the `storeRev` function in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
+
 ## Usage in the [Latte](https://latte.nette.org)
 
 **[Asset macro](https://github.com/webrouse/n-asset-macro)  finds asset in [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest) and returns path**
