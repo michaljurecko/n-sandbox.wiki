@@ -52,7 +52,7 @@ The function `storeRev(destination, stream)`:
 * Also renames sourcemaps and references to them.
 * Then stores file using `{config.publicDir}/{config.buildDir}` (see [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration))  
 as the root of file paths.
-* After successfully writing, stores assets revisions to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest).
+* After successfully writing, stores assets generated paths to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest).
 * Returns a stream of revisioned files.
 * Can can be safely used in concurrent tasks.
 
