@@ -51,7 +51,8 @@ This functionality is provided by the `storeRev(destination, stream)` function.
 Its first parameter is the `destination` where the `stream`,  
 which is the second parameter, is stored.  
 
-The function is using variables `{config.publicDir}/{config.buildDir}` from the [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration) as the root of all stored files.
+The function is using variables `{config.publicDir}/{config.buildDir}`  
+from the [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration) as the root of all stored files.
 
 The return value of the function is the stream of revisioned files.  
 The function also store assets revisions to the revision manifest (see below).
