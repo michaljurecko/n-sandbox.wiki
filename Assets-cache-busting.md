@@ -46,7 +46,8 @@ location ~* \.(?:js|css)$ {
 ## Usage in the [Gulp](https://github.com/webrouse/n-sandbox/wiki/Gulp), `storeRev` function
 
 The function `storeRev(destination, stream)`:
-* Renames files from `stream` according `destination`.
+* Is helper function for storing files from `stream` to unique paths,  based on their content.
+* First, it renames files according `destination`.
 * Replaces optional `*` in `destination` with the file basename.
 * Adds the revision (content hash, eg. `2f2e02028d`) to filename.
 * Also renames sourcemaps and references to them.
