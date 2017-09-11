@@ -54,7 +54,7 @@ gulp.task('foo', () => {
 });
 ```
 
-Example of `www/build/manifest.json`:
+Example of generated `www/build/manifest.json`:
 ```json
 {
   "build/css/app.css": "build/css/app.8781994e37.css",
@@ -87,7 +87,7 @@ Example of `www/build/manifest.json`:
 {/cache}
 ```
 
-HTML output:
+Example of HTML output:
 ```html
 <!-- Icons -->
 <!--[if IE]><link rel="shortcut icon" href="/build/favicon/favicon.e5857826b1.ico"><![endif]-->
