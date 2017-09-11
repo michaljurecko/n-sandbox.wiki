@@ -62,7 +62,8 @@ The function also store assets revisions to the revision manifest (see below).
 storeRev('js/lib-*', stream)
 ``` 
 
-returns a new stream that stores `example.js` from `stream` as `www/build/js/lib-example.2f2e02028d.js`.
+returns a new stream  that stores `example.js`  
+from `stream` as `www/build/js/lib-example.2f2e02028d.js`.
 
 After the file is successfully written, the record is added to `build/manifest.json`:
 ```json
