@@ -1,3 +1,7 @@
+* [Introduction](#introduction)
+* [Usage in the Gulp](#usage-in-the-gulp)
+* [Usage in the Latte](#usage-in-the-latte)
+
 ## Introduction
 
 [Page load time](https://blog.hubspot.com/marketing/page-load-time-conversion-rates) significantly affects website [conversion rates](https://www.nngroup.com/articles/conversion-rates/).
