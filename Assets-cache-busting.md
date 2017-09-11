@@ -82,7 +82,7 @@ Look in the [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/maste
 
 ## Usage in the [Latte](https://latte.nette.org)
 
-**[Asset macro](https://github.com/webrouse/n-asset-macro)  finds asset in [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest) and returns path**
+**[Asset macro](https://github.com/webrouse/n-asset-macro) finds asset in [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest) (`build/manifest.json`) and returns path**
 ```latte
 {cache "assets-$locale", if => !$debugMode}
 <!-- Icons -->
