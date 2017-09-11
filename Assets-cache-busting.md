@@ -43,9 +43,7 @@ location ~* \.(?:js|css)$ {
 </IfModule>
 ```
 
-## Usage in the project
-
-### Usage in the [Gulp](https://github.com/webrouse/n-sandbox/wiki/Gulp) (`storeRev` function)
+## Usage in the [Gulp](https://github.com/webrouse/n-sandbox/wiki/Gulp) (`storeRev` function)
 
 The revision (content hash, eg. `2f2e02028d`) is added to the asset filename before it's stored. 
 
@@ -100,7 +98,7 @@ Example of generated `www/build/manifest.json`:
 }
 ```
 
-### Usage in the [Latte](https://latte.nette.org)
+## Usage in the [Latte](https://latte.nette.org)
 
 **[Asset macro](https://github.com/webrouse/n-asset-macro)  finds asset in [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest) and returns path**
 ```latte
