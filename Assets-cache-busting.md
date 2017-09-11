@@ -47,6 +47,7 @@ location ~* \.(?:js|css)$ {
 
 The function `storeRev(destination, stream)`:
 * **Is helper function for storing files** from `stream` to unique paths,  based on their content.
+* **Can be safely used in concurrent tasks.**
 * First, it renames files according `destination`.
 * Replaces optional `*` in `destination` with the file basename.
 * Adds the revision (content hash, eg. `2f2e02028d`) to filename.
@@ -54,7 +55,6 @@ The function `storeRev(destination, stream)`:
 * Then stores file using `{config.publicDir}/{config.buildDir}` (see [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration))  
 as the root directory.
 * After successfully writing, stores assets generated paths to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest).
-* **Can can be safely used in concurrent tasks.**
 * Returns a stream of revisioned files.
 
 ### Example
