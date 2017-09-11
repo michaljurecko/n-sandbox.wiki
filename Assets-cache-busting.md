@@ -65,7 +65,7 @@ The return value is a stream of revisioned files.
 storeRev('js/lib-*', stream)
 ``` 
 
-The function call returns a new stream  that stores `example.js`  
+The above function call returns a new stream  that stores `example.js`  
 from `stream` as `www/build/js/lib-example.2f2e02028d.js`.
 
 After the file is successfully written, the record is added to `build/manifest.json`:
