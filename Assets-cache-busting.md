@@ -45,7 +45,7 @@ location ~* \.(?:js|css)$ {
 
 ## Usage in the [Gulp](https://github.com/webrouse/n-sandbox/wiki/Gulp)
 
-> **Note:** The following information is not necessary for working with this project.
+> **Note:** The following information is not essential for working with this project.
 
 **The `storeRev(destination, stream)` function**
 * Is defined in the [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
