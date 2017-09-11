@@ -45,14 +45,16 @@ location ~* \.(?:js|css)$ {
 
 ## Usage in the [Gulp](https://github.com/webrouse/n-sandbox/wiki/Gulp), `storeRev` function
 
-The `storeRev(destination, stream)` function:
-* renames file according destination
-* adds the revision (content hash, eg. `2f2e02028d`) to asset filename
-* stores file
-* uses `{config.publicDir}/{config.buildDir}` (see [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration)) as the root of all stored files
-* also stores assets revisions to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest)  
-* returns a stream of revisioned files
-* **can can be safely used in concurrent tasks**
+The function `storeRev(destination, stream)`:
+* Renames files from `stream` according `destination`.
+* Replaces optional `*` in `destination` with file basename.
+* Adds the revision (content hash, eg. `2f2e02028d`) to filename.
+* Also renames sourcemaps and references to them.
+* Then stores file using `{config.publicDir}/{config.buildDir}` (see [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration))  
+as the root of all stored files
+* After successfully writing, stores assets revisions to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest).
+* Returns a stream of revisioned files.
+* Can can be safely used in concurrent tasks.
 
 ### Example
 
