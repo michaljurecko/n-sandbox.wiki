@@ -1,6 +1,6 @@
 ## Introduction
 
-[Page load time](https://blog.hubspot.com/marketing/page-load-time-conversion-rates) is one of the parameters that significantly affects website [conversion rates](https://www.nngroup.com/articles/conversion-rates/).
+[Page load time](https://blog.hubspot.com/marketing/page-load-time-conversion-rates) significantly affects website [conversion rates](https://www.nngroup.com/articles/conversion-rates/).
 
 One way to speed up page loading is to properly set up caching.
 
