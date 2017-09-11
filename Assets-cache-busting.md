@@ -8,7 +8,7 @@ Files that are often changed or dynamically generated should have a reasonably s
 Static files such as scripts, styles and images should have a long expiration.
 
 But what if you want to change the background on your site?  
-Will you wait for a year to expire old styles?
+Will you wait for a year to expire old styles?  
 No. You need a strategy for breaking the cache and forcing the browser to download a new copy of the asset. [Read more](https://www.keycdn.com/support/what-is-cache-busting).
 
 **Cache busting strategies**
