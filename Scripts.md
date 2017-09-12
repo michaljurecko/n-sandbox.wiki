@@ -28,6 +28,8 @@ This is exactly what happens in this project using the tools described on this p
 
 ## Babel
 
+[Babel](http://babeljs.io) is compiler of ES6+ code to older versions. Support for specific [language features](https://babeljs.io/learn-es2015/) is provided by [plugins](https://babeljs.io/docs/plugins) and their [presets](https://babeljs.io/docs/plugins/#presets).
+
 ### babel-preset-env
 
 ## Rollup
