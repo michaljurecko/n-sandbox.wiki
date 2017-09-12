@@ -68,7 +68,7 @@ You can test which browsers match `browserslist` using [this page](http://browse
 
 Based on the `browserslist` is generated a list of plugins for missing browsers features.
 
-If you use `IE 8, Chrome 55` it will include all plugins required by `IE 8` since you would need to support both still.
+Eg. `IE 8, Chrome 55` includes all plugins required by `IE 8` since you would need to support both.
 
 #### Polyfills
 
