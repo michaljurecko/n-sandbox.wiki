@@ -7,7 +7,7 @@ ES6 brings [great features](https://webapplog.com/es6/) but is not supported in 
 
 A similar problem will continue in the future. Always it will take quite a while until the majority of users use a compatible browser. But new features can accelerate development and prevent errors. What to do?
 
-**One solution is not to use JS**, but to use [a language that compiles into JS](https://github.com/jashkenas/coffeescript/wiki/list-of-languages-that-compile-to-js). This solution is being used less and less. Reason is that the ES6+ standards have [richer features]((https://robots.thoughtbot.com/replace-coffeescript-with-es6)). In addition, these languages are not standardized, new syntax must be learned, and it's not guaranteed their long-term existence. The exception is [TypeScript](https://www.typescriptlang.org), which includes ECMAScript features and adds static types.
+**One solution is not to use JS**, but to use [a language that compiles into JS](https://github.com/jashkenas/coffeescript/wiki/list-of-languages-that-compile-to-js). This solution is less used. Reason is that the ES6+ standards have [richer features]((https://robots.thoughtbot.com/replace-coffeescript-with-es6)) and these languages are not standardized, new syntax must be learned, and it's not guaranteed their long-term existence. The exception is [TypeScript](https://www.typescriptlang.org), which includes ECMAScript features and adds static typing.
 
 [replace]
 
