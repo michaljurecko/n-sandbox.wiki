@@ -13,8 +13,8 @@ In addition, these languages are not standardized, new syntax must be learned, a
 
 The exception is [TypeScript](https://www.typescriptlang.org), which includes ECMAScript features and adds static typing.
 
-**The best solution is to write scripts in the latest stable ECMAScript standard** (eg. `ES2017`)  
-and compile them into older standard (eg. `ES5`) according to the current browsers compatibility.
+**The best solution is to write scripts in the latest stable ECMAScript standard** (`ES2017`)  
+and compile them into older standard (`ES5`) according to the current browsers compatibility.
 
 ## ES2015+ scripts
 
