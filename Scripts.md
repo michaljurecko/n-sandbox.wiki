@@ -18,7 +18,7 @@ This is exactly what happens in this project using the tools described on this p
 
 ## ES6+ standards
 
-[ECMAScript 6](https://en.wikipedia.org/wiki/ECMAScript#6th_Edition_-_ECMAScript_2015) was finalized in June 2015. It adds significant new syntax to JavaScript including classes and modules. Browser support is incomplete and therefore is code transpiled into older [ECMAScript 5](https://en.wikipedia.org/wiki/ECMAScript#5th_Edition) code using [Babel](#babel).
+[ECMAScript 6](https://en.wikipedia.org/wiki/ECMAScript#6th_Edition_-_ECMAScript_2015) was finalized in June 2015. It adds significant new syntax to JavaScript including classes and modules. Browser support is incomplete and therefore is code transpiled into older [ECMAScript 5](https://en.wikipedia.org/wiki/ECMAScript#5th_Edition)  using [Babel](#babel).
 
 **Read more**
 * [History of ECMAScript](http://www.benmvp.com/learning-es6-history-of-ecmascript)
