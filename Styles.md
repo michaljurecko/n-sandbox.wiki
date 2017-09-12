@@ -8,4 +8,8 @@
 
 ### Configuration
 
+`browserslist` is also used by [babel-preset-env](https://github.com/babel/babel-preset-env) (see [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts)). 
+
+You can test which browsers match it using [this page](http://browserl.ist/?q=%3E+1%25%2C+Last+3+versions%2C+IE+10). 
+
 ### Icon font styles
