@@ -51,6 +51,8 @@ Babel presset and supported browsers are configured in [package.json](https://gi
 }
 ```
 
+You can test which browsers match `browserslist` using [this page](http://browserl.ist/?q=%3E+1%25%2C+Last+3+versions%2C+IE+10). This setting is also used by [CSS autoprefixer](https://github.com/postcss/autoprefixer) (see [Styles](https://github.com/webrouse/n-sandbox/wiki/Styles)).
+
 ## Rollup
 
 ## Gulp task - `compile-scripts` 
