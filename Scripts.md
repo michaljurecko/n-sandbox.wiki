@@ -35,7 +35,7 @@ In this project, Babel is not used directly but via [rollup-plugin-babel](https:
 
 ### babel-preset-env
 
-Babel `env` presset and supported browsers are configured in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json)
+List of the supported browsers and `env` preset are defined in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json)
 ```json
 {
   "babel": {
