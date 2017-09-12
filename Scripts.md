@@ -33,9 +33,13 @@ Support for [language features](https://babeljs.io/learn-es2015/) is provided by
 
 In this project, Babel is not used directly but via [rollup-plugin-babel](https://www.npmjs.com/package/rollup-plugin-babel) (see [Rollup](#rollup)).
 
-### babel-preset-env
+Babel presets are defined in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json) using `babel.presets` key. The `env` preset should be enough.
 
-List of the supported browsers and `env` preset are defined in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json):
+### Env preset
+
+Babel [preset-env](https://babeljs.io/docs/plugins/preset-env) automatically determines which plugins are needed.  Selection of plugins is based on list of the supported browsers defined in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json) using [browserslist](https://github.com/ai/browserslist) library.
+
+Important lines from [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json):
 ```json
 {
   "babel": {
