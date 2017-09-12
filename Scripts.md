@@ -92,7 +92,7 @@ Alternatively, you can use [polyfill.io](https://polyfill.io/v2/docs/) which gen
 In practice, this means that you can import any custom module, class or NodeJs library 
 and the Rollup will take care of everything else.
 
-**Example 1: import class**
+**Example 1: import `Application` class**
 ```js
 // FILE: app/Application.js
 export default class Application {
