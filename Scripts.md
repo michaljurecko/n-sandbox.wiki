@@ -5,7 +5,7 @@ The presence of the [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript) featu
 Writing JavaScript in the older, widely supported `ES5` standard is [unpleasant](https://medium.com/front-end-hacking/es6-vs-es5-9254f8390332).  
 `ES6` (or `ES2015`) brings [great features](https://webapplog.com/es6/) but it's [not yet well supported](http://kangax.github.io/compat-table/es6) in browsers.
 
-A similar problem will continue in the future. Always it will take quite a while until the majority of users use a compatible browser. But new features can accelerate development and prevent errors. What to do?
+A similar problem will continue in the future. Always it will take quite a while until the majority of users use a compatible browser. But new features can be very useful. What to do?
 
 **One solution is not to use JavaScript**, but [a language that compiles into JavaScript](https://github.com/jashkenas/coffeescript/wiki/list-of-languages-that-compile-to-js).  
 This solution is less used. Reason is that the `ES6+` standards have [richer features](https://robots.thoughtbot.com/replace-coffeescript-with-es6).  
