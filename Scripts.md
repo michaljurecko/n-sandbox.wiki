@@ -18,7 +18,7 @@ and compile them into older standard (`ES5`) according to the current browsers c
 
 This is exactly what happens in this project using the tools described on this page.
 
-## ES6+ scripts
+## ES6+ standards
 
 **Read more**
 * [History of ECMAScript](http://www.benmvp.com/learning-es6-history-of-ecmascript)
