@@ -39,7 +39,7 @@ Babel presets are defined in [package.json](https://github.com/webrouse/n-sandbo
 
 Babel [preset-env](https://babeljs.io/docs/plugins/preset-env) automatically determines which plugins are needed.
 
-Selection of plugins is based on list of the supported browsers  
+Selection of plugins is based on the list of the supported browsers  
 defined in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json) using [browserslist](https://github.com/ai/browserslist) library.
 
 Important lines from [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json):
