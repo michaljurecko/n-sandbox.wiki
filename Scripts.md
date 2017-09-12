@@ -64,6 +64,20 @@ Important lines from [package.json](https://github.com/webrouse/n-sandbox/blob/m
 
 You can test which browsers match `browserslist` using [this page](http://browserl.ist/?q=%3E+1%25%2C+Last+3+versions%2C+IE+10). 
 
+#### How it works?
+
+Based on the `browserslist` is created a list of necessary plugins (for missing features of the browsers).
+
+If you use `IE 8, Chrome 55` it will include all plugins required by `IE 8` since you would need to support both still.
+
+#### Polyfills
+
+Env preset can automatically include required [polyfills](https://en.wikipedia.org/wiki/Polyfill) using [usebuiltins](https://github.com/babel/babel-preset-env#usebuiltins) option (default `false`).
+
+**Polyfills are included regardless of whether or not they are used in the project.**
+
+Do not use [usebuiltins](https://github.com/babel/babel-preset-env#usebuiltins) option and rather manually import required polyfills from core-js in [resources/scripts/polyfills.js](https://github.com/webrouse/n-sandbox/blob/master/resources/scripts/polyfills.js).
+
 ## Rollup
 
 ## Gulp task - `compile-scripts` 
