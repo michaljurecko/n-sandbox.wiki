@@ -77,8 +77,8 @@ Env preset can automatically include required [polyfills](https://en.wikipedia.o
 **Polyfills are included regardless of whether or not they are used in the project.**  
 It unnecessarily increases file size.
 
-For this reason, don't use [usebuiltins](https://github.com/babel/babel-preset-env#usebuiltins) option and  
-manually import required polyfills from [core-js](https://www.npmjs.com/package/core-js) in [resources/scripts/polyfills.js](https://github.com/webrouse/n-sandbox/blob/master/resources/scripts/polyfills.js).
+For this reason, don't use [usebuiltins](https://github.com/babel/babel-preset-env#usebuiltins) option  
+and manually import required polyfills from [core-js](https://www.npmjs.com/package/core-js) in [resources/scripts/polyfills.js](https://github.com/webrouse/n-sandbox/blob/master/resources/scripts/polyfills.js).
 
 Alternatively, you can use [polyfill.io](https://polyfill.io/v2/docs/) service which dynamically generates script with only necessary polyfills based on `User-Agent` header.
 
