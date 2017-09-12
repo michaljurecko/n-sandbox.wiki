@@ -92,7 +92,27 @@ Alternatively, you can use [polyfill.io](https://polyfill.io/v2/docs/) which gen
 In practice, this means that you can import any custom module, class or NodeJs library 
 and the Rollup will take care of everything else.
 
-Example, import `last` function from `node_modules/underscore-es/last.js`:
+**Example 1: import class**
+```js
+// app/Application.js
+
+export default class Application {
+  run() {
+    // ...
+  }
+}
+```
+
+```js
+// main.js
+
+import Application from './app/Application';
+
+const app = new Application();
+app.run();
+```
+
+**Example 2: import `last` function from `node_modules/underscore-es/last.js`:**
 ```js
 import last from 'underscore-es/last';
 
