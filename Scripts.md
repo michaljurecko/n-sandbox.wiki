@@ -92,7 +92,7 @@ Alternatively, you can use [polyfill.io](https://polyfill.io/v2/docs/) which gen
 In practice, this means that you can import any custom module, class or NodeJs library 
 and the Rollup will take care of everything else.
 
-**Example 1: import `Application` class**
+**Example: import `Application` class**
 ```js
 // FILE: app/Application.js
 export default class Application {
@@ -110,27 +110,18 @@ const app = new Application();
 app.run();
 ```
 
-**Example 2: import `last` function from `node_modules/underscore-es/last.js`**
-```js
-// FILE: main.js
-import last from 'underscore-es/last';
+### Rollup & vendor libs
 
-console.log(last([1, 2, 3]));
+```js
+import underscore from 'underscore';
+
+console.log(underscore.last([1, 2, 3]));
 ```
 
-Compiled output:
 ```js
-var slice = ArrayProto.slice;
-var _rest = function (array, n, guard) {
-  return slice.call(array, n == null || guard ? 1 : n);
-};
-var last = function (array, n, guard) {
-  if (array == null || array.length < 1) return void 0;
-  if (n == null || guard) return array[array.length - 1];
-  return _rest(array, Math.max(0, array.length - n));
-};
+/* global _ */
 
-console.log(last([1, 2, 3]));
+console.log(_.last([1, 2, 3]));
 ```
 
 ## Gulp task - `compile-scripts` 
