@@ -35,6 +35,22 @@ In this project, Babel is not used alone but via [rollup-plugin-babel](https://w
 
 ### babel-preset-env
 
+Babel presset and supported browsers are configured in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json)
+```json
+{
+  "babel": {
+    "presets": [
+      "env"
+    ]
+  },
+  "browserslist": [
+    "> 1%",
+    "Last 3 versions",
+    "IE 10"
+  ]
+}
+```
+
 ## Rollup
 
 ## Gulp task - `compile-scripts` 
