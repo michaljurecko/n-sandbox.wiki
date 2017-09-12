@@ -84,6 +84,13 @@ Alternatively, you can use [polyfill.io](https://polyfill.io/v2/docs/) which gen
 
 ## Rollup
 
+[Rollup](https://github.com/rollup/rollup) module bundler for JavaScript.
+
+Simply said, it compiles modules (smaller separated pieces of code) into one application using [import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import) keyword (or `require` an older method).
+
+
+
+
 ## Gulp task - `compile-scripts` 
 
 ### Configuration
