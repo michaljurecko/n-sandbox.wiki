@@ -95,7 +95,6 @@ and the Rollup will take care of everything else.
 **Example 1: import class**
 ```js
 // app/Application.js
-
 export default class Application {
   run() {
     // ...
@@ -105,15 +104,15 @@ export default class Application {
 
 ```js
 // main.js
-
 import Application from './app/Application';
 
 const app = new Application();
 app.run();
 ```
 
-**Example 2: import `last` function from `node_modules/underscore-es/last.js`:**
+**Example 2: import `last` function from `node_modules/underscore-es/last.js`**
 ```js
+// main.js
 import last from 'underscore-es/last';
 
 console.log(last([1, 2, 3]));
