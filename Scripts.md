@@ -31,7 +31,7 @@ This is exactly what happens in this project using the tools described on this p
 [Babel](http://babeljs.io) is compiler of ES6+ code to older versions.  
 Support for [language features](https://babeljs.io/learn-es2015/) is provided by [plugins](https://babeljs.io/docs/plugins) and their [presets](https://babeljs.io/docs/plugins/#presets).
 
-In this project, Babel is not used alone but via [rollup-plugin-babel](https://www.npmjs.com/package/rollup-plugin-babel) (see [Rollup](#rollup)).
+In this project, Babel is not used directly but via [rollup-plugin-babel](https://www.npmjs.com/package/rollup-plugin-babel) (see [Rollup](#rollup)).
 
 ### babel-preset-env
 
