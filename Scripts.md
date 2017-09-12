@@ -89,7 +89,8 @@ Alternatively, you can use [polyfill.io](https://polyfill.io/v2/docs/) which gen
 * Can process modules of [different formats](https://davidbcalhoun.com/2014/what-is-amd-commonjs-and-umd/).
 * Module is included using [import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import) keyword (or using [require](https://medium.freecodecamp.org/requiring-modules-in-node-js-everything-you-need-to-know-e7fbd119be8), if Babel is not used).
 
-In practice, this means that you can import any NodeJs library (from `node_modules`) and the Rollup will take care of everything else.
+In practice, this means that you can import any NodeJs library (from `node_modules`)  
+and the Rollup will take care of everything else.
 
 Example:
 ```js
