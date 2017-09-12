@@ -16,6 +16,8 @@ The exception is [TypeScript](https://www.typescriptlang.org), which includes EC
 **The best solution is to write scripts in the latest stable ECMAScript standard** (`ES2017`)  
 and compile them into older standard (`ES5`) according to the current browsers compatibility.
 
+This is exactly what happens in this project using the tools described on this page.
+
 ## ES2015+ scripts
 
 ## Babel
