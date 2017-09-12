@@ -94,9 +94,9 @@ and the Rollup will take care of everything else.
 
 Example:
 ```js
-import underscore from 'underscore';
+import last from 'underscore-es/last';
 
-console.log(underscore.last([1,2,3]));
+console.log(last([1,2,3]));
 ```
 
 Compiled output:
