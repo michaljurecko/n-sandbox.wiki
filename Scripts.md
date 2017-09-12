@@ -18,7 +18,13 @@ and compile them into older standard (`ES5`) according to the current browsers c
 
 This is exactly what happens in this project using the tools described on this page.
 
-## ES2015+ scripts
+## ES6+ scripts
+
+**Read more**
+* [History of ECMAScript](http://www.benmvp.com/learning-es6-history-of-ecmascript)
+* [ES6 (2015) features](http://es6-features.org) - many significant changes over ES5
+* [ES7 (2016) features](http://2ality.com/2016/01/ecmascript-2016.html) - exponentiation operator, ...
+* [ES8 (2017) features](https://hackernoon.com/es8-was-released-and-here-are-its-main-new-features-ee9c394adf66) - async functions, ...
 
 ## Babel
 
