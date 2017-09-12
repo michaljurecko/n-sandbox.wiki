@@ -122,12 +122,12 @@ Compiled output:
 ```js
 var slice = ArrayProto.slice;
 var _rest = function (array, n, guard) {
-	return slice.call(array, n == null || guard ? 1 : n);
+  return slice.call(array, n == null || guard ? 1 : n);
 };
 var last = function (array, n, guard) {
-	if (array == null || array.length < 1) return void 0;
-	if (n == null || guard) return array[array.length - 1];
-	return _rest(array, Math.max(0, array.length - n));
+  if (array == null || array.length < 1) return void 0;
+  if (n == null || guard) return array[array.length - 1];
+  return _rest(array, Math.max(0, array.length - n));
 };
 
 console.log(last([1, 2, 3]));
