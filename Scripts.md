@@ -76,7 +76,7 @@ Env preset can automatically include required [polyfills](https://en.wikipedia.o
 
 **Polyfills are included regardless of whether or not they are used in the project.**
 
-Do not use [usebuiltins](https://github.com/babel/babel-preset-env#usebuiltins) option and rather manually import required polyfills from core-js in [resources/scripts/polyfills.js](https://github.com/webrouse/n-sandbox/blob/master/resources/scripts/polyfills.js).
+For this reason, don't use [usebuiltins](https://github.com/babel/babel-preset-env#usebuiltins) option and rather manually import required polyfills from [core-js](https://www.npmjs.com/package/core-js) in [resources/scripts/polyfills.js](https://github.com/webrouse/n-sandbox/blob/master/resources/scripts/polyfills.js).
 
 ## Rollup
 
