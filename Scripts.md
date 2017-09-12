@@ -99,6 +99,17 @@ import underscore from 'underscore';
 console.log(underscore.last([1,2,3]));
 ```
 
+Compiled output:
+```js
+var last = function (array, n, guard) {
+	if (array == null || array.length < 1) return void 0;
+	if (n == null || guard) return array[array.length - 1];
+	return _rest(array, Math.max(0, array.length - n));
+};
+
+console.log(last([1, 2, 3]));
+```
+
 ## Gulp task - `compile-scripts` 
 
 ### Configuration
