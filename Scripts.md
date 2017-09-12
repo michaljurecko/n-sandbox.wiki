@@ -66,7 +66,7 @@ You can test which browsers match `browserslist` using [this page](http://browse
 
 #### How it works?
 
-Based on the `browserslist` is created a list of necessary plugins (for missing features of the browsers).
+Based on the `browserslist` is generated a list of plugins for missing browsers features.
 
 If you use `IE 8, Chrome 55` it will include all plugins required by `IE 8` since you would need to support both still.
 
