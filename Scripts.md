@@ -96,7 +96,7 @@ Example:
 ```js
 import last from 'underscore-es/last';
 
-console.log(last([1,2,3]));
+console.log(last([1, 2, 3]));
 ```
 
 Compiled output:
