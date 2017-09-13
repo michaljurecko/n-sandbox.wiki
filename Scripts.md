@@ -164,11 +164,11 @@ For compilation of optimized scripts for production use `--production` flag.
 
 ### Configuration
 
-* **compressJs** *boolean*  
+* **compressJs** *(boolean)*  
 Compress output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.compress</a> option.
-* **mangleJs** *boolean*  
+* **mangleJs** *(boolean)*  
 Mangle output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.mangle</a> option.
-* **scripts** *object*  
+* **scripts** *(object)*  
 Definition of scripts for compilation.
   * **key** - Output file path.
   * **value** - Options object.
