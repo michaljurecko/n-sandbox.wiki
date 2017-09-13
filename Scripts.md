@@ -45,7 +45,7 @@ Babel [preset-env](https://babeljs.io/docs/plugins/preset-env) automatically det
 Selection of plugins is based on the list of the supported browsers  
 defined in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json) using [browserslist](https://github.com/ai/browserslist) library.
 
-See important lines in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json):
+Important lines from [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json):
 ```json
 {
   "babel": {
