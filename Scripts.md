@@ -257,3 +257,24 @@ Output for JavaScript locales. Default `js/locales/*`.
 
 * **translatorVars** *(string)*  
 Names of translator variables for message extraction. Default `['translator', 't']`.
+
+#### Example
+
+Script:
+```
+console.log(Translator.trans('app.started'));
+```
+
+Output file, `www/build/js/locales/en.624a3ae1f2.js`:
+```js
+Translator.fromJSON({
+  "locale": "en",
+  "translations": {
+    "en": {
+      "messages": {
+        "app.started": "Application successfully launched."
+      }
+    }
+  }
+});
+```
