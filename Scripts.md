@@ -263,7 +263,7 @@ Output for JavaScript locales.
 Default `js/locales/*`.
 
 * **translatorVars** *(string)*  
-Names of translator variables for message extraction.  
+Allowed names of translator variables for message extraction.  
 Default `['translator', 't']`.
 
 #### Example
