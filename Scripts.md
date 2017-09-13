@@ -164,6 +164,40 @@ For compilation of optimized scripts for production use `--production` flag.
 
 ### Configuration
 
+#### Example
+
+```js
+const config = {
+  // ...
+  scripts: {
+    'js/A.js': {
+      libs: [
+        () => gulp.src(...).pipe(...),
+        './node_modules/bazinga-translator/public/js/translator.min.js',
+      ],
+      entrypoint: 'resources/scripts/bootstrap.js',
+    },
+    'js/B.js': {
+      mangle: false, // nittro depends on names
+      libs: [
+        () => nittro('js', nittroBuilder), // nittro js stream factory
+        './node_modules/bazinga-translator/public/js/translator.min.js',
+      ],
+      entrypoint: 'resources/scripts/bootstrap.js',
+    },
+    'js/C.js': {
+      mangle: false, // nittro depends on names
+      libs: [
+        () => nittro('js', nittroBuilder), // nittro js stream factory
+        './node_modules/bazinga-translator/public/js/translator.min.js',
+      ],
+      entrypoint: 'resources/scripts/bootstrap.js',
+    },
+  },
+  // ...
+}
+```
+
 ### Merge vendor scripts
 
 ### Rollup application scripts
