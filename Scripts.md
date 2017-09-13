@@ -6,7 +6,7 @@
   * [Rollup & node modules](#rollup--node-modules)
 * [Gulp task - `compile-scripts`](#gulp-task---compile-scripts)
   * [Configuration](#configuration)
-  * [Locales extraction](#locales extraction)
+* [Locales extraction](#locales-extraction)
 
 ## Introduction
 [ECMAScript](https://stackoverflow.com/questions/4269150/what-is-ecmascript) (ES) is JavaScript standard followed by [implementations](https://en.wikipedia.org/wiki/List_of_ECMAScript_engines) in specific browsers. 
@@ -248,7 +248,7 @@ File `www/build/js/C.e5857826b1.js` then contains:
 2. content of `node_modules/underscore/underscore.min.js`
 3. output of `resources/scripts/bootstrap.js` compiled with Rollup
 
-### Locales extraction
+## Locales extraction
 
 Task `compile-scripts` extracts used translation messages from scripts compiled with Rollup.
 
@@ -262,7 +262,7 @@ On client side is used [BazingaTranslator](https://github.com/willdurand/Bazinga
 * `LocalizationPlugin` in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js)
 * page [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side))
 
-#### Configuration
+### Configuration
 
 * **localeGlobs** *(string or array)*  
 Location of locales in `neon` format for each language.  
