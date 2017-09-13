@@ -240,7 +240,7 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
   <dd>Path to <a href="https://www.npmjs.com/package/sass-lint">sass-lint</a> configuration file.</dd>
 
   <dt>scripts</dt>
-  <dd>Definition of scripts for compilation. See <a href="https://github.com/webrouse/n-sandbox/wiki/Scripts#configuration">Scripts</a> for more information.</dd>
+  <dd>Object. Definition of scripts for compilation. See <a href="https://github.com/webrouse/n-sandbox/wiki/Scripts#configuration">Scripts</a> for more information.</dd>
 
   <dt>scriptsGlobs</dt>
   <dd>Scripts paths for watching changes and checking coding standards.</dd>
