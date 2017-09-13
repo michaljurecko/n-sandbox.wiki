@@ -154,7 +154,7 @@ console.log(_.last([1, 2, 3]));
 
 ## Gulp task - `compile-scripts` 
 
-Gulp `compile-scripts` task compiles scripts according configuration.
+Gulp task `compile-scripts` compiles scripts according configuration.
 
 It is included in the `scripts` task, which also checks [scripts codding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
 
@@ -238,3 +238,7 @@ File `www/build/js/C.e5857826b1.js` then contains:
 3. output of `resources/scripts/bootstrap.js` compiled with Rollup
 
 ### Locales extraction
+
+Task `compile-scripts` after compiling scripts generates a locales for JavaScript locales.
+
+** Locales are generated only from Rollup output, not from `libs`.**
