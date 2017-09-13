@@ -156,7 +156,7 @@ console.log(_.last([1, 2, 3]));
 
 Gulp `compile-scripts` task compiles scripts according configuration.
 
-It is also included in the `scripts` task, which also checks [scripts codding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
+It is included in the `scripts` task, which also checks [scripts codding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
 
 ![output: gulp compile-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-scripts.png)
 
