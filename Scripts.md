@@ -143,7 +143,7 @@ Libraries from `libs` key are added before Rollup output.
 It allows you to use the library globally. You can add `/* global NAME */` comment for [eslint](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
 
 ```js
-// content of underscore.min.js
+// content of underscore.min.js added with compile-scripts task
 
 /* global _ */
 
