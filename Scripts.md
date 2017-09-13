@@ -125,7 +125,7 @@ console.log(underscore.last([1, 2, 3]));
 The library may not be properly implemented (see [Rollup Troubleshooting](https://github.com/rollup/rollup/wiki/Troubleshooting)).
 
 For this reason, it is easier to connect the library "as is"  
-before application scripts, e.g. `underscore.min.js`.
+before application scripts, e.g. content of `node_modules/underscore/underscore.min.js`.
 
 ```js
 // content of underscore.min.js
