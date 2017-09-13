@@ -250,13 +250,16 @@ On client side is used [BazingaTranslator](https://github.com/willdurand/Bazinga
 #### Configuration
 
 * **localeGlobs** *(string or array)*  
-Location of locales in `neon` format for each language. Default `resources/locales/*/*.*.neon`.
+Location of locales in `neon` format for each language.  
+Default `resources/locales/*/*.*.neon`.
 
 * **localeOutput** *(string)*  
-Output for JavaScript locales. Default `js/locales/*`.
+Output for JavaScript locales.  
+Default `js/locales/*`.
 
 * **translatorVars** *(string)*  
-Names of translator variables for message extraction. Default `['translator', 't']`.
+Names of translator variables for message extraction.  
+Default `['translator', 't']`.
 
 #### Example
 
