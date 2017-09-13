@@ -134,7 +134,7 @@ console.log(_last([1, 2, 3]));
 
 The library may not be properly implemented (see [Rollup Troubleshooting](https://github.com/rollup/rollup/wiki/Troubleshooting)).
 
-For this reason, it is easier to connect the library "as is"  
+For this reason, it is easier to include the library "as is"  
 before application scripts, eg. content of `node_modules/underscore/underscore.min.js`.
 
 It's simple with [compile-scripts](#configuration) task.  
