@@ -182,7 +182,11 @@ Definition of scripts for compilation.
 #### Example
 
 ```js
+const production = !!util.env.production;
+
 const config = {
+  compressJs: production,
+  mangleJs: production,
   // ...
   scripts: {
     // Example A: only merge vendor scripts
