@@ -110,13 +110,19 @@ const app = new Application();
 app.run();
 ```
 
-### Rollup & vendor libs
+### Rollup & node modules
+
+Rollup also allows direct import of the installed node module.
 
 ```js
 import underscore from 'underscore';
 
 console.log(underscore.last([1, 2, 3]));
 ```
+
+**But there can be different problems.**
+
+The library may not be properly implemented (see [Rollup Troubleshooting](https://github.com/rollup/rollup/wiki/Troubleshooting)).
 
 ```js
 /* global _ */
