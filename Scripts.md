@@ -1,3 +1,13 @@
+* [Introduction](#introduction)
+* [ES6+ standards](#es6-standards)
+* [Babel](#babel)
+  * [Env preset](#env-preset)
+* [Rollup](#rollup)
+  * [Rollup & node modules](#rollup--node-modules)
+* [Gulp task - `compile-scripts`](#gulp-task---compile-scripts)
+  * [Configuration](#configuration)
+  * [Locales extraction](#locales extraction)
+
 ## Introduction
 [ECMAScript](https://stackoverflow.com/questions/4269150/what-is-ecmascript) (ES) is JavaScript standard followed by [implementations](https://en.wikipedia.org/wiki/List_of_ECMAScript_engines) in specific browsers. 
 
