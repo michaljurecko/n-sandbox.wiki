@@ -160,6 +160,8 @@ It is also included in the `scripts` task, which also checks [scripts codding st
 
 ![output: gulp compile-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-scripts.png)
 
+For compilation of optimized scripts for production use `--production` flag.
+
 ### Configuration
 
 ### Merge vendor scripts
