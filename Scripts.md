@@ -61,7 +61,7 @@ Important lines from [package.json](https://github.com/webrouse/n-sandbox/blob/m
 }
 ```
 
-`browserslist` is also used by [CSS autoprefixer](https://github.com/postcss/autoprefixer) (see [Styles](https://github.com/webrouse/n-sandbox/wiki/Styles)). 
+`browserslist` is also used by [CSS autoprefixer](https://github.com/postcss/autoprefixer), see [Styles](https://github.com/webrouse/n-sandbox/wiki/Styles). 
 
 You can test which browsers match `browserslist` using [this page](http://browserl.ist/?q=%3E+1%25%2C+Last+3+versions%2C+IE+10). 
 
