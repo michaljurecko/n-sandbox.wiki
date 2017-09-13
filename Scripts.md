@@ -189,7 +189,6 @@ Definition of scripts for compilation.
 
 #### Example
 
-Example configuration:
 ```js
 const production = !!util.env.production;
 
@@ -226,15 +225,15 @@ const config = {
 }
 ```
 
-www/build/js/A.2f2e02028d.js
-1. content of stream
+`www/build/js/A.2f2e02028d.js`:
+1. content of the stream
 2. content of `node_modules/underscore/underscore.min.js`
 
-www/build/js/B.5a2cc80b49.js
+`www/build/js/B.5a2cc80b49.js`:
 1. Rollup output of `resources/scripts/bootstrap.js`
 
-www/build/js/C.e5857826b1.js
-1. content of stream
+`www/build/js/C.e5857826b1.js`:
+1. content of the stream
 2. content of `node_modules/underscore/underscore.min.js`
 3. Rollup output of `resources/scripts/bootstrap.js`
 
