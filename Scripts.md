@@ -263,7 +263,7 @@ Default `['translator', 't']`.
 
 #### Example
 
-Locale `locales/en/messages.en.neon`:
+Locale, `locales/en/messages.en.neon`:
 ```yaml
 app:
     started: Application successfully launched.
@@ -272,7 +272,7 @@ applesCount: There is one apple|There are %count% apples
 serverSide: This message is used only on the server side.
 ```
 
-Script:
+Script, `resources/scripts/bootstrap.js`:
 ```js
 /* global Translator */
 
@@ -282,7 +282,7 @@ console.log(Translator.transChoice('applesCount', 1));
 console.log(Translator.transChoice('applesCount', 10));
 ```
 
-Generated JavaScript locale `www/build/js/locales/en.624a3ae1f2.js`:
+Generated JavaScript locale, `www/build/js/locales/en.624a3ae1f2.js`:
 ```js
 Translator.fromJSON({
   "locale": "en",
@@ -298,7 +298,7 @@ Translator.fromJSON({
 });
 ```
 
-Output:
+Browser output:
 ```
 Application successfully launched.
 Hello John
