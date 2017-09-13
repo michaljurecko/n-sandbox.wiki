@@ -1,8 +1,8 @@
 ## Introduction
+[ECMAScript](https://stackoverflow.com/questions/4269150/what-is-ecmascript) (ES) is JavaScript standard followed by implementations in specific browsers. 
 
-The JavaScript world can by a little [complicated](https://hackernoon.com/how-it-feels-to-learn-javascript-in-2016-d3a717dd577f).  
-The presence of the [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript) features is [different among browsers](https://kangax.github.io/compat-table/es6).  
-Writing JavaScript in the older, widely supported `ES5` standard is [unpleasant](https://medium.com/front-end-hacking/es6-vs-es5-9254f8390332).  
+The support of the [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript) features is [different among browsers](https://kangax.github.io/compat-table/es6).  
+Writing JavaScript in the older, [widely supported](http://caniuse.com/#search=es5) `ES5` (or `ES3`) standard is [unpleasant](https://medium.com/front-end-hacking/es6-vs-es5-9254f8390332).  
 `ES6` brings [great features](https://webapplog.com/es6/) but it's [not yet well supported](http://kangax.github.io/compat-table/es6) in browsers.
 
 **One solution is not to use JavaScript**, but [a language that compiles into JavaScript](https://github.com/jashkenas/coffeescript/wiki/list-of-languages-that-compile-to-js).  
