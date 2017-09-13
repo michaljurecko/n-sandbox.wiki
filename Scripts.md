@@ -4,7 +4,7 @@
   * [Env preset](#env-preset)
 * [Rollup](#rollup)
   * [Rollup & node modules](#rollup--node-modules)
-* [Gulp task - compile-scripts](#gulp-task---compile-scripts)
+* [Gulp task](#gulp-task)
   * [Configuration](#configuration)
 * [Locales extraction](#locales-extraction)
 
@@ -163,7 +163,7 @@ console.log(_.last([1, 2, 3]));
 
 **Choose the method that you prefer.** You can also combine them. Both have their pros and cons.
 
-## Gulp task - compile-scripts
+## Gulp task
 
 Gulp task `compile-scripts` compiles scripts according configuration.
 
