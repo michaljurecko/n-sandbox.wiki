@@ -185,7 +185,7 @@ Definition of scripts for compilation.
     * **entrypoint** *(string)*  
         Path to Rollup entrypoint script.
 
-
+> **Note**: *libs* output is added before *entrypoint* output if both are used.
 
 #### Example
 
