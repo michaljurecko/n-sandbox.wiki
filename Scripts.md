@@ -243,7 +243,7 @@ Used translation messages are extracted from scripts compiled with Rollup.
 
 List of used messages and locales (in `neon` format) are then transformed to JavaScript locales.
 
-**Locales are generated only from Rollup output, not from the specified `libs`.**
+**Locales are generated only from Rollup output, not from the `libs`.**
 
 On client side is used [BazingaTranslator](https://github.com/willdurand/BazingaJsTranslationBundle/blob/master/Resources/js/translator.js) that is compatible with [Kdyby/Translation](https://github.com/Kdyby/Translation).
 
@@ -263,9 +263,22 @@ Default `['translator', 't']`.
 
 #### Example
 
+Locale `locales/en/messages.en.neon`:
+```yaml
+app:
+    started: Application successfully launched.
+hello: Hello %name%
+applesCount: There is one apple|There are %count% apples
+```
+
 Script:
 ```
+/* global Translator */
+
 console.log(Translator.trans('app.started'));
+console.log(Translator.trans('hello', { name: "John" }));
+console.log(Translator.transChoice('applesCount', 1));
+console.log(Translator.transChoice('applesCount', 10));
 ```
 
 Output file, `www/build/js/locales/en.624a3ae1f2.js`:
