@@ -164,6 +164,13 @@ For compilation of optimized scripts for production use `--production` flag.
 
 ### Configuration
 
+* **compressJs**  
+Boolean. Compress output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.compress</a> option.
+* **mangleJs**  
+Boolean. Mangle output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.mangle</a> option.
+* **scripts**  
+Definition of scripts for compilation.
+
 #### Example
 
 ```js
@@ -178,11 +185,13 @@ const config = {
         './node_modules/underscore/underscore.min.js',
       ],
     },
+
     // Example B: only Rollup application script
     'js/B.js': {
       mangle: false, // disable mangle, if depends on names
       entrypoint: 'resources/scripts/bootstrap.js',
     },
+
     // Example C: merge vendor scripts and Rollup application script
     'js/C.js': {
       libs: [
