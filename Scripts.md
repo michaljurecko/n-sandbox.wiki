@@ -225,20 +225,16 @@ const config = {
 }
 ```
 
-`www/build/js/A.2f2e02028d.js`:
+File `www/build/js/A.2f2e02028d.js` then contains:
 1. content of the stream
 2. content of `node_modules/underscore/underscore.min.js`
 
-`www/build/js/B.5a2cc80b49.js`:
+File `www/build/js/B.5a2cc80b49.js` then contains:
 1. output of `resources/scripts/bootstrap.js` compiled with Rollup
 
-`www/build/js/C.e5857826b1.js`:
+File `www/build/js/C.e5857826b1.js` then contains:
 1. content of the stream
 2. content of `node_modules/underscore/underscore.min.js`
 3. output of `resources/scripts/bootstrap.js` compiled with Rollup
-
-### Merge vendor scripts
-
-### Rollup application scripts
 
 ### Locales extraction
