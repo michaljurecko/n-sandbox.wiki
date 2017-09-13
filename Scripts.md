@@ -197,23 +197,23 @@ const config = {
   scripts: {
     // Example A: only merge vendor scripts
     'js/A.js': {
-      compress: false, // if already compressed
+      compress: false, // already minified
       libs: [
-        () => gulp.src(...).pipe(...),
+        () => gulp.src(...).pipe(...), // stream factory
         './node_modules/underscore/underscore.min.js',
       ],
     },
 
     // Example B: only Rollup application script
     'js/B.js': {
-      mangle: false, // disable mangle, if depends on names
+      mangle: false, // disable mangle, if scripts depends on names
       entrypoint: 'resources/scripts/bootstrap.js',
     },
 
     // Example C: merge vendor scripts and Rollup application script
     'js/C.js': {
       libs: [
-        () => gulp.src(...).pipe(...),
+        () => gulp.src(...).pipe(...), // stream factory
         './node_modules/underscore/underscore.min.js',
       ],
       entrypoint: 'resources/scripts/bootstrap.js',
