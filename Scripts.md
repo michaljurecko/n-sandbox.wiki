@@ -150,7 +150,7 @@ It allows you to use the library globally. You can add `/* global NAME */` comme
 console.log(_.last([1, 2, 3]));
 ```
 
-Choose the method that you prefer. You can also combine them. Both have their pros and cons.
+**Choose the method that you prefer.** You can also combine them. Both have their pros and cons.
 
 ## Gulp task - `compile-scripts` 
 
