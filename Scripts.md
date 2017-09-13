@@ -172,12 +172,15 @@ Mangle output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-r
 Definition of scripts for compilation.
   * **key** - Output file path.
   * **value** - Options object.
-    * **compress** *boolean*   
+    * **compress** *(boolean)*   
        Compress output JavaScript? Default to `compressJs`.
-    * **mangle** *boolean*  
+    * **mangle** *(boolean)*  
        Compress output JavaScript? Default to `mangleJs`.
-    * **libs**
-    * **entrypoint**
+    * **libs** *(array)*  
+      * *item*  
+        path, stream, or factory function
+    * **entrypoint** *(string)*  
+        entrypoint script for Rollup
 
 #### Example
 
