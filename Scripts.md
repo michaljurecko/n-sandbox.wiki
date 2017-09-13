@@ -13,7 +13,8 @@ and it's not guaranteed their long-term existence.
 The exception is [TypeScript](https://www.typescriptlang.org), which includes ECMAScript features and adds static typing.
 
 **The best solution is to write scripts in the latest stable ECMAScript standard**   
-and  [transpile](https://en.wikipedia.org/wiki/Source-to-source_compiler) them into older standard (`ES5`) according to the current browsers compatibility.
+and  [transpile](https://en.wikipedia.org/wiki/Source-to-source_compiler) them into older standard  
+according to the current browsers compatibility.
 
 This is exactly what happens in this project using the tools described on this page.
 
