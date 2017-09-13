@@ -164,6 +164,8 @@ For compilation of optimized scripts for production use `--production` flag.
 
 ### Configuration
 
+With the configuration, you can make some changes without modifying the code.
+
 * **compressJs** *(boolean)*  
 Compress output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.compress</a> option.
 * **mangleJs** *(boolean)*  
@@ -187,6 +189,7 @@ Definition of scripts for compilation.
 
 #### Example
 
+Example configuration:
 ```js
 const production = !!util.env.production;
 
@@ -221,6 +224,23 @@ const config = {
   },
   // ...
 }
+```
+
+Example output:
+```js
+// FILE www/build/js/A.2f2e02028d.js
+// 1. content of stream
+// 2. content of node_modules/underscore/underscore.min.js
+```
+```js
+// FILE www/build/js/B.5a2cc80b49.js
+// Rollup output of resources/scripts/bootstrap.js
+```
+```js
+// FILE www/build/js/C.e5857826b1.js
+// 1. content of stream
+// 2. content of 'node_modules/underscore/underscore.min.js'
+// 3. Rollup output of 'resources/scripts/bootstrap.js'
 ```
 
 ### Merge vendor scripts
