@@ -240,7 +240,7 @@ File `www/build/js/C.e5857826b1.js` then contains:
 
 ### Locales extraction
 
-Used translation messages are extracted from scripts compiled with Rollup.
+Task `compile-scripts` automatically extracts used translation messages from scripts compiled with Rollup and generates JavaScript locales.
 
 List of used messages and locales (in `neon` format) are then transformed to JavaScript locales.
 
