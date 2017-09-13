@@ -269,10 +269,11 @@ app:
     started: Application successfully launched.
 hello: Hello %name%
 applesCount: There is one apple|There are %count% apples
+serverSide: This message is used only on the server side.
 ```
 
 Script:
-```
+```js
 /* global Translator */
 
 console.log(Translator.trans('app.started'));
@@ -281,16 +282,26 @@ console.log(Translator.transChoice('applesCount', 1));
 console.log(Translator.transChoice('applesCount', 10));
 ```
 
-Output file, `www/build/js/locales/en.624a3ae1f2.js`:
+Generated JavaScript locale `www/build/js/locales/en.624a3ae1f2.js`:
 ```js
 Translator.fromJSON({
   "locale": "en",
   "translations": {
     "en": {
       "messages": {
-        "app.started": "Application successfully launched."
+        "app.started": "Application successfully launched.",
+        "hello": "Hello %name%",
+        "applesCount": "There is one apple|There are %count% apples"
       }
     }
   }
 });
+```
+
+Output:
+```
+Application successfully launched.
+Hello John
+There is one apple
+There are 10 apples
 ```
