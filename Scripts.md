@@ -245,6 +245,8 @@ List of used messages and locales (in `neon` format) are then transformed to Jav
 
 **Locales are generated only from Rollup output, not from the specified `libs`.**
 
+On client side is used [BazingaTranslator](https://github.com/willdurand/BazingaJsTranslationBundle/blob/master/Resources/js/translator.js) that is compatible with [Kdyby/Translation](https://github.com/Kdyby/Translation).
+
 #### Configuration
 
 * **localeGlobs** *(string or array)*  
@@ -254,4 +256,4 @@ Location of locales in `neon` format for each language. Default `resources/local
 Output for JavaScript locales. Default `js/locales/*`.
 
 * **translatorVars** *(string)*  
-Possible names of translator variables for message extraction.. Default `['translator', 't']`.
+Names of translator variables for message extraction. Default `['translator', 't']`.
