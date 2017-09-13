@@ -238,14 +238,14 @@ const config = {
 }
 ```
 
-File `www/build/js/A.2f2e02028d.js` then contains:
+Generated file `www/build/js/A.2f2e02028d.js` contains:
 1. content of the stream
 2. content of `node_modules/underscore/underscore.min.js`
 
-File `www/build/js/B.5a2cc80b49.js` then contains:
+Generated file `www/build/js/B.5a2cc80b49.js` contains:
 1. output of `resources/scripts/bootstrap.js` compiled with Rollup
 
-File `www/build/js/C.e5857826b1.js` then contains:
+Generated file `www/build/js/C.e5857826b1.js` contains:
 1. content of the stream
 2. content of `node_modules/underscore/underscore.min.js`
 3. output of `resources/scripts/bootstrap.js` compiled with Rollup
