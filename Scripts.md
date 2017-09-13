@@ -138,10 +138,9 @@ For this reason, it is easier to connect the library "as is"
 before application scripts, eg. content of `node_modules/underscore/underscore.min.js`.
 
 It's simple with [compile-scripts](#configuration) task.  
-Vendor libraries from `libs` key are added before Rollup output.
+Libraries from `libs` key are added before Rollup output.
 
-It allows you to use the library globally in your scripts.  
-You can add `/* global NAME */` comment for IDE and [eslint](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
+It allows you to use the library globally. You can add `/* global NAME */` comment for [eslint](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
 
 ```js
 // content of underscore.min.js
