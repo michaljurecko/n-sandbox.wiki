@@ -244,7 +244,7 @@ Task `compile-scripts` extracts used translation messages from scripts compiled 
 
 List of used messages and locales (in `neon` format) are then transformed to JavaScript locales.
 
-**Locales are generated only from Rollup output, not from the `libs`.**
+**Translator calls are searched only in the Rollup output, not in the `libs`.**
 
 On client side is used [BazingaTranslator](https://github.com/willdurand/BazingaJsTranslationBundle/blob/master/Resources/js/translator.js) that is compatible with [Kdyby/Translation](https://github.com/Kdyby/Translation).
 
