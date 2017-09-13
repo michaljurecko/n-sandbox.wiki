@@ -120,12 +120,24 @@ import underscore from 'underscore';
 console.log(underscore.last([1, 2, 3]));
 ```
 
+It is usually better to use the `es` version of the library, eg. [underscore-es](https://www.npmjs.com/package/underscore-es).
+
+Then it's easy to import only one function without unnecessary parts.
+
+```js
+import _last from 'underscore-es/last';
+
+console.log(_last([1, 2, 3]));
+```
+
 **But there can be different problems.**
 
 The library may not be properly implemented (see [Rollup Troubleshooting](https://github.com/rollup/rollup/wiki/Troubleshooting)).
 
 For this reason, it is easier to connect the library "as is"  
 before application scripts, e.g. content of `node_modules/underscore/underscore.min.js`.
+
+And then use the library globally. You can add `/* global NAME */` comment for IDE and [eslint](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
 
 ```js
 // content of underscore.min.js
