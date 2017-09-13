@@ -5,7 +5,7 @@ The support of the [ECMAScript](https://en.wikipedia.org/wiki/ECMAScript) featur
 Writing JavaScript in the older, [widely supported](http://caniuse.com/#search=es5) `ES5` (or `ES3`) standard is [unpleasant](https://medium.com/front-end-hacking/es6-vs-es5-9254f8390332).  
 `ES6+` brings [great features](https://webapplog.com/es6/) but it's [not yet well supported](http://kangax.github.io/compat-table/es6) in browsers.
 
-**One solution is not to use JavaScript**, but [a language that compiles into JavaScript](https://github.com/jashkenas/coffeescript/wiki/list-of-languages-that-compile-to-js).  
+**One solution is to use [a language that compiles into JavaScript](https://github.com/jashkenas/coffeescript/wiki/list-of-languages-that-compile-to-js).**  
 This solution is less used. Reason is that the `ES6+` standards have [richer features](https://robots.thoughtbot.com/replace-coffeescript-with-es6).  
 In addition, these languages are not standardized, new syntax must be learned, and it's not guaranteed their long-term existence.
 
