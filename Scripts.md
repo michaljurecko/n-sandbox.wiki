@@ -40,7 +40,7 @@ Usually, only the `env` preset is needed.
 
 ### Env preset
 
-Babel [preset-env](https://babeljs.io/docs/plugins/preset-env) automatically determines which plugins are needed based on [targets](https://github.com/babel/babel-preset-env#targets).
+Babel [preset-env](https://babeljs.io/docs/plugins/preset-env) automatically determines which plugins are required by [target browsers](https://github.com/babel/babel-preset-env#targets).
 
 Selection of plugins is based on the list of the supported browsers  
 defined in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json) using [browserslist](https://github.com/ai/browserslist) library.
