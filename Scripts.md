@@ -199,7 +199,7 @@ const config = {
   scripts: {
     // Example A: only merge vendor scripts
     'js/A.js': {
-      compress: false, // already minified
+      compress: false, // eg. scripts are already minified
       libs: [
         () => gulp.src(...).pipe(...), // stream factory
         './node_modules/underscore/underscore.min.js',
@@ -230,12 +230,12 @@ const config = {
 2. content of `node_modules/underscore/underscore.min.js`
 
 `www/build/js/B.5a2cc80b49.js`:
-1. Rollup output of `resources/scripts/bootstrap.js`
+1. output of `resources/scripts/bootstrap.js` compiled with Rollup
 
 `www/build/js/C.e5857826b1.js`:
 1. content of the stream
 2. content of `node_modules/underscore/underscore.min.js`
-3. Rollup output of `resources/scripts/bootstrap.js`
+3. output of `resources/scripts/bootstrap.js` compiled with Rollup
 
 ### Merge vendor scripts
 
