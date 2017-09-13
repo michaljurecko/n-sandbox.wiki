@@ -164,7 +164,7 @@ For compilation of optimized scripts for production use `--production` flag.
 
 ### Configuration
 
-With the configuration, you can make some changes without modifying the code.
+For more information, see [Gulp/Configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration).
 
 * **compressJs** *(boolean)*  
 Compress output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.compress</a> option.
