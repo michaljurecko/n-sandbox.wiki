@@ -247,6 +247,8 @@ List of used messages and locales (in `neon` format) are then transformed to Jav
 
 On client side is used [BazingaTranslator](https://github.com/willdurand/BazingaJsTranslationBundle/blob/master/Resources/js/translator.js) that is compatible with [Kdyby/Translation](https://github.com/Kdyby/Translation).
 
+For more information see [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side)).
+
 #### Configuration
 
 * **localeGlobs** *(string or array)*  
