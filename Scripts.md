@@ -7,6 +7,8 @@
 * [Gulp task](#gulp-task)
   * [Configuration](#configuration)
 * [Locales extraction](#locales-extraction)
+  * [Configuration](#configuration-1)
+  * [Example](#example)
 
 ## Introduction
 [ECMAScript](https://stackoverflow.com/questions/4269150/what-is-ecmascript) (ES) is JavaScript standard followed by [implementations](https://en.wikipedia.org/wiki/List_of_ECMAScript_engines) in specific browsers. 
@@ -276,7 +278,7 @@ Default `js/locales/*`.
 Allowed names of translator variables for message extraction.  
 Default `['translator', 't']`.
 
-#### Example
+### Example
 
 Locale, `locales/en/messages.en.neon`:
 ```yaml
