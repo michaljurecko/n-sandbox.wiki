@@ -250,7 +250,7 @@ On client side is used [BazingaTranslator](https://github.com/willdurand/Bazinga
 
 **For more information, see:**
 * `LocalizationPlugin` in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js)
-* page [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side)).
+* page [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side))
 
 #### Configuration
 
