@@ -231,7 +231,7 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
   <dd>Boolean. Generate <a href="http://blog.teamtreehouse.com/introduction-source-maps">sourcemaps</a> for JS and CSS files?</dd>
 
   <dt>styles</dt>
-  <dd>Definition of styles for compilation. See <a href="https://github.com/webrouse/n-sandbox/wiki/Styles#configuration">Styles</a> for more information.</dd>
+  <dd>Object. Definition of styles for compilation. See <a href="https://github.com/webrouse/n-sandbox/wiki/Styles#configuration">Styles</a> for more information.</dd>
 
   <dt>sassGlobs</dt>
   <dd>Styles paths for watching changes and checking coding standards.</dd>
