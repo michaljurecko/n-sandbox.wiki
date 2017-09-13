@@ -197,7 +197,7 @@ const config = {
   mangleJs: production,
   // ...
   scripts: {
-    // Example A: only merge vendor scripts
+    // Example A: merge vendor libs
     'js/A.js': {
       compress: false, // eg. scripts are already minified
       libs: [
@@ -206,13 +206,13 @@ const config = {
       ],
     },
 
-    // Example B: only Rollup application script
+    // Example B: compile app script with Rollup
     'js/B.js': {
       mangle: false, // disable mangle, if scripts depends on names
       entrypoint: 'resources/scripts/bootstrap.js',
     },
 
-    // Example C: merge vendor scripts and Rollup application script
+    // Example C: merge vendor libs AND compile app script with Rollup
     'js/C.js': {
       libs: [
         () => gulp.src(...).pipe(...), // stream factory
