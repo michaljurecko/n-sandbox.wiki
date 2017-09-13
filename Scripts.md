@@ -170,10 +170,12 @@ Boolean. Compress output JavaScript? See <a href="https://github.com/mishoo/Ugli
 Boolean. Mangle output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.mangle</a> option.
 * **scripts**  
 Object. Definition of scripts for compilation.
-  * **key**  
-    Output file path.
-  * **value**  
-    Options.
+  * **key** - Output file path.
+  * **value** - Options object.
+    * **compress**
+    * **mangle**
+    * **libs**
+    * **entrypoint**
 
 #### Example
 
