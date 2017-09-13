@@ -239,6 +239,19 @@ File `www/build/js/C.e5857826b1.js` then contains:
 
 ### Locales extraction
 
-Task `compile-scripts` after compiling scripts generates a locales for JavaScript locales.
+After scripts are compiled with Rollup, translation messages are extracted from them. 
 
-** Locales are generated only from Rollup output, not from `libs`.**
+From list of used messages and locales in `neon` format are generated JavaScript locales.
+
+**Locales are not generated from the specified `libs`.**
+
+#### Configuration
+
+* **localeGlobs** *(string or array)*  
+Location of locales in neon format for each language. Default `resources/locales/*/*.*.neon`.
+
+* **localeOutput** *(string)*  
+Output for JavaScript locales. Default `js/locales/*`.
+
+* **translatorVars** *(string)*  
+XOutput for JavaScript locales. Default `['translator', 't']`.
