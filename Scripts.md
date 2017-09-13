@@ -113,7 +113,7 @@ app.run();
 
 ### Rollup & node modules
 
-Rollup also allows direct import of the installed library (from `node_modules`).
+Rollup also allows direct import of the installed package (from `node_modules`).
 
 ```js
 import underscore from 'underscore';
