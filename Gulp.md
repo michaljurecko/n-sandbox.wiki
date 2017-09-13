@@ -135,8 +135,6 @@ The task compiles and merges vendor and application scripts - [read more](https:
 
 ![output: gulp compile-scripts](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-scripts.png)
 
-For compilation of optimized scripts for production use `--production` flag.
-
 #### `gulp scripts`
 
 The task runs `lint-scripts` and `compile-scripts`.
