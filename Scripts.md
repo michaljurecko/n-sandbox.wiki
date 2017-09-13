@@ -7,7 +7,8 @@ Writing JavaScript in the older, [widely supported](http://caniuse.com/#search=e
 
 **One solution is to use [a language that compiles into JavaScript](https://github.com/jashkenas/coffeescript/wiki/list-of-languages-that-compile-to-js).**  
 This solution is less used. Reason is that the `ES6+` standards have [richer features](https://robots.thoughtbot.com/replace-coffeescript-with-es6).  
-In addition, these languages are not standardized, new syntax must be learned, and it's not guaranteed their long-term existence.
+In addition, these languages are not standardized, new syntax must be learned,  
+and it's not guaranteed their long-term existence.
 
 The exception is [TypeScript](https://www.typescriptlang.org), which includes ECMAScript features and adds static typing.
 
