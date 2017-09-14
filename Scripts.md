@@ -180,9 +180,9 @@ For compilation of optimized scripts for production use `--production` flag.
 For more information, see [Gulp/Configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration).
 
 * **compressJs** *(boolean)*  
-Compress output JavaScript with <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify</a>? Global option, can be overridden.
+Compress scripts with <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify</a>? Global option, can be overridden, see *scripts*.
 * **mangleJs** *(boolean)*  
-Mangle output JavaScript (<a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.mangle</a>)? Global option, can be overridden.
+Mangle scripts (<a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.mangle</a>)? Global option, can be overridden, see *scripts*.
 * **scripts** *(object)*  
 Definition of scripts for compilation.
   * **key** *(string)*  
