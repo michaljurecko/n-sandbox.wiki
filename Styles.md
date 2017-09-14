@@ -90,7 +90,7 @@ Source stylesheets are stored in [resources/styles](https://github.com/webrouse/
 |   ...
 |
 |– <b>.sass-lint.yml</b>        # Styles coding standards
-`– <b>main.scss</b>             # Main Sass file
+`– <b>main.scss</b>             # Main Sass file, only imports
 </pre>
 
 ## Gulp task
