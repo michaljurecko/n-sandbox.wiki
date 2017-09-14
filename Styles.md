@@ -24,7 +24,7 @@ Styles in this project are written in [SASS language](#sass) that is compiled in
 
 [7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern) is the Sass way how to organize files. 
 
-This pattern is used in styles directory structure. It's based on [sass-boilerplate](https://github.com/HugoGiraudel/sass-boilerplate).
+This pattern is used in styles directory structure based on [sass-boilerplate](https://github.com/HugoGiraudel/sass-boilerplate).
 
 File that has a name beginning with `_` (underscore) is a partial.  
 That means it will be imported to a main stylesheet.
