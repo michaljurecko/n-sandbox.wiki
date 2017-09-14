@@ -93,7 +93,9 @@ Source stylesheets are stored in [resources/styles](https://github.com/webrouse/
 
 ## Gulp task
 
-`compile-styles`
+Gulp task `compile-styles` compiles stylesheets according configuration.
+
+It is included in the `styles` task, which also checks [styles codding standards](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards).
 
 ![output: gulp compile-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-styles.png)
 
