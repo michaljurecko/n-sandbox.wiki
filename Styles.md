@@ -46,7 +46,7 @@ This pattern is used in styles directory structure based on [sass-boilerplate](h
 File that has a name beginning with `_` (underscore) is a partial.  
 That means it will be imported to a main stylesheet.
 
-See [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resources/styles) directory:
+Source stylesheets are stored in [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resources/styles):
 <pre>
 <b>resources/styles/</b>
 |
