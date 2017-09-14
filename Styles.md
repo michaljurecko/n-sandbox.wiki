@@ -101,6 +101,22 @@ It is included in the `styles` task, which also checks [styles codding standards
 
 ### Configuration
 
+* **compressCss** *(boolean)*  
+Use <a href="https://www.npmjs.com/package/cssnano">cssnano</a> to compress output CSS?
+* **styles** *(object)*  
+Definition of styles for compilation.
+  * **key** *(string)*  
+    Output file.
+  * **value** *(object)*  
+    Options. *entrypoint* is mandatory.
+    * **compress** *(boolean)*   
+       Use <a href="https://www.npmjs.com/package/cssnano">cssnano</a> to compress output CSS? Default to global *compressCss*.
+    * **autoprefixer** *(boolean)*  
+       Use [autoprefixer](https://github.com/postcss/autoprefixer) to add [vendor prefixes](https://developer.mozilla.org/en-US/docs/Glossary/Vendor_Prefix)? Default `true`.
+    * **entrypoint** *(string)*  
+        Path to main SCSS file.
+
+
 `browserslist` is also used by [babel-preset-env](https://github.com/babel/babel-preset-env) (see [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts)). 
 
 You can test which browsers match `browserslist` using [this page](http://browserl.ist/?q=%3E+1%25%2C+Last+3+versions%2C+IE+10). 
