@@ -21,11 +21,13 @@ Read more in [Why Pre-Processing CSS?](https://htmlmag.com/article/an-introducti
 * Mixins libraries: [Bourbon](http://bourbon.io) ([npm](https://www.npmjs.com/package/bourbon)), [Compass](http://compass-style.org) ([npm](https://www.npmjs.com/package/compass-mixins)).
 * Grids libraries: [Neat](http://neat.bourbon.io/) ([npm](https://www.npmjs.com/package/node-neat#gulpjs-usage)), [Susy](http://oddbird.net/susy) ([npm](https://www.npmjs.com/package/susy))
 
-### 7-1 pattern
+### Directory structure
 
 [7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern) is the Sass way how to organize files. 
 
 This pattern is used in styles directory structure. It's based on [sass-boilerplate](https://github.com/HugoGiraudel/sass-boilerplate).
+
+The `_` (underscore) in file name means that file is is a partial and its going to be imported (@import) to a main stylesheet.
 
 See [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resources/styles) directory:
 <pre>
