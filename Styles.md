@@ -102,7 +102,7 @@ It is included in the `styles` task, which also checks [styles codding standards
 ### Configuration
 
 * **compressCss** *(boolean)*  
-Compress output CSS with <a href="https://www.npmjs.com/package/cssnano">cssnano</a>?
+Compress output CSS with <a href="https://www.npmjs.com/package/cssnano">cssnano</a>? Global option, can be overridden, see *styles*.
 * **styles** *(object)*  
 Definition of styles for compilation.
   * **key** *(string)*  
@@ -110,7 +110,7 @@ Definition of styles for compilation.
   * **value** *(object)*  
     Options. *entrypoint* is mandatory.
     * **compress** *(boolean)*   
-       Compress output CSS with <a href="https://www.npmjs.com/package/cssnano">cssnano</a>? Overrides global *compressCss*.
+       Compress? Overrides global *compressCss*.
     * **autoprefixer** *(boolean)*  
        Use [autoprefixer](https://github.com/postcss/autoprefixer) to add [vendor prefixes](https://developer.mozilla.org/en-US/docs/Glossary/Vendor_Prefix)? Default `true`.
     * **entrypoint** *(string)*  
