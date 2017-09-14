@@ -2,12 +2,15 @@
 
 ## SASS (SCSS)
 
-* Used [libsass](http://sass-lang.com/libsass) C++ implementation is fast. [Ruby](https://www.devbridge.com/articles/increasing-sass-compiling-performance-or-when-every-second-counts) is no longer needed.
-* It's [faster](https://www.solitr.com/blog/2014/01/css-preprocessor-benchmark) than [Less](http://lesscss.org).
-* [Sass vs Less](https://www.slant.co/versus/763/764/~less_vs_sass)
+* It's [faster](https://www.solitr.com/blog/2014/01/css-preprocessor-benchmark) than [Less](http://lesscss.org) with [libsass](http://sass-lang.com/libsass) C++ implementation. [Ruby](https://www.devbridge.com/articles/increasing-sass-compiling-performance-or-when-every-second-counts) is no longer needed.
+* It has a [clear](https://www.linkedin.com/pulse/less-vs-sass-its-time-switch-alessio-pellegrini) `.scss` syntax based on CSS.
 
 **Read more**
-* [Bourbon] - a lightweight mixin library for Sass(http://bourbon.io) (or alternatively [Compass](http://compass-style.org)).
+* [Example SCSS code](https://github.com/cakebaker/scss-syntax.vim/blob/master/example.scss).
+* [SCSS playground](http://sassmeister.com).
+* [Breakpoints-sass](https://www.npmjs.com/package/breakpoint-sass) (included in the project, see [_breakpoints.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/base/_breakpoints.scss))
+* Mixins libraries: [Bourbon](http://bourbon.io) ([npm](https://www.npmjs.com/package/bourbon)), [Compass](http://compass-style.org) ([npm](https://www.npmjs.com/package/compass-mixins)).
+* Grids libraries: [Neat](http://neat.bourbon.io/) ([npm](https://www.npmjs.com/package/node-neat#gulpjs-usage)), [Susy](http://oddbird.net/susy) ([npm](https://www.npmjs.com/package/susy))
 
 ## 7-1 pattern
 
