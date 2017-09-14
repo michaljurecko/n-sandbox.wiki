@@ -29,28 +29,28 @@ See [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resour
 |   |– <b>_mixins.scss</b>      # Global mixins
 |   ...
 |
-|– <b>base/</b>
+|– <b>vendor/</b>               # External libraries and frameworks
+|   |– <b>icons/</b>            # Template of icon font styles 
+|   |– <b>_nittro.scss</b>      # Styles for Nittro framework
+|   ...
+|
+|– <b>base/</b>                 # Boilerplate code for the project
 |   |– <b>_base.scss</b>        # Standard styles for commonly used HTML elements
-|   |– <b>_helpers.scss</b>     # Typography rules
-|   |– <b>_fonts.scss</b>       # CSS helper classes
+|   |– <b>_helpers.scss</b>     # CSS helper classes
+|   |– <b>_fonts.scss</b>       # @font-face declarations
 |   |– <b>_typography.scss</b>  # Typography rules
 |   |– <b>_breakpoints.scss</b> # Responsive breakpoints definitions
 |   ...
 |
-|– components/
-|   |– _buttons.scss     # Buttons
-|   |– _carousel.scss    # Carousel
-|   |– _cover.scss       # Cover
-|   |– _dropdown.scss    # Dropdown
+|– <b>layout/</b>               # Main parts, grid system, forms, etc.
+|   |– <b>_print.scss</b>       # Print specific styles
+|   |– <b>_header.scss</b>      # Header
+|   |– <b>_footer.scss</b>      # Footer
 |   ...
 |
-|– layout/
-|   |– _navigation.scss  # Navigation
-|   |– _grid.scss        # Grid system
-|   |– _header.scss      # Header
-|   |– _footer.scss      # Footer
-|   |– _sidebar.scss     # Sidebar
-|   |– _forms.scss       # Forms
+|– <b>components/</b>           # Small components, widgets
+|   |– <b>_button.scss</b>      # Buttons
+|   |– <b>_flashes.scss</b>     # Flash messages
 |   ...
 |
 |– pages/
@@ -68,11 +68,6 @@ See [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resour
 |   |– _functions.scss   # Sass Functions
 |   |– _mixins.scss      # Sass Mixins
 |   |– _helpers.scss     # Class & placeholders helpers
-|
-|– vendors/
-|   |– _bootstrap.scss   # Bootstrap
-|   |– _jquery-ui.scss   # jQuery UI
-|   ...
 |
 |
 `– main.scss             # Main Sass file
