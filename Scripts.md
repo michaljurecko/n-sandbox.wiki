@@ -190,7 +190,7 @@ Definition of scripts for compilation.
   * **value** *(object)*  
     Options. At least *libs* or *entrypoint* must be defined.
     * **compress** *(boolean)*   
-       Compresst? Overrides global *compressJs*.
+       Compress? Overrides global *compressJs*.
     * **mangle** *(boolean)*  
        Mangle? Overrides global *mangleJs*.
     * **libs** *(array)*  
