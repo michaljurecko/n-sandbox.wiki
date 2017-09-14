@@ -99,9 +99,7 @@ Your code can be cleaner and you will never forget any vendor prefix.
 
 Required prefixes are automatically determined using [browserslist](https://github.com/ai/browserslist) and [caniuse](http://caniuse.com).
 
-All you need to do is specify supported browsers using `browserslist` key in `package.json`.
-
-Important lines from [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json):
+All you need to do is specify supported browsers using `browserslist` key in [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json):
 ```json
 {
   "browserslist": [
