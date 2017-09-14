@@ -110,7 +110,7 @@ Definition of styles for compilation.
   * **value** *(object)*  
     Options. *entrypoint* is mandatory.
     * **compress** *(boolean)*   
-       Use <a href="https://www.npmjs.com/package/cssnano">cssnano</a> to compress output CSS? Default to global *compressCss*.
+       Use <a href="https://www.npmjs.com/package/cssnano">cssnano</a> to compress output CSS? Overrides global *compressCss*.
     * **autoprefixer** *(boolean)*  
        Use [autoprefixer](https://github.com/postcss/autoprefixer) to add [vendor prefixes](https://developer.mozilla.org/en-US/docs/Glossary/Vendor_Prefix)? Default `true`.
     * **entrypoint** *(string)*  
