@@ -2,8 +2,9 @@
 
 ## SASS (SCSS)
 
+* [Rich features](http://sass-lang.com/guide): variables, nesting, mixins, inheritance and other.
 * It's [faster](https://www.solitr.com/blog/2014/01/css-preprocessor-benchmark) than [Less](http://lesscss.org) with [libsass](http://sass-lang.com/libsass) C++ implementation. [Ruby](https://www.devbridge.com/articles/increasing-sass-compiling-performance-or-when-every-second-counts) is no longer needed.
-* It has a [clear](https://www.linkedin.com/pulse/less-vs-sass-its-time-switch-alessio-pellegrini) `.scss` syntax based on CSS.
+* It has a [clear](https://www.linkedin.com/pulse/less-vs-sass-its-time-switch-alessio-pellegrini) `.scss` syntax based on CSS (don't use old `.sass` syntax).
 
 **Read more**
 * [Example SCSS code](https://github.com/cakebaker/scss-syntax.vim/blob/master/example.scss).
@@ -12,9 +13,70 @@
 * Mixins libraries: [Bourbon](http://bourbon.io) ([npm](https://www.npmjs.com/package/bourbon)), [Compass](http://compass-style.org) ([npm](https://www.npmjs.com/package/compass-mixins)).
 * Grids libraries: [Neat](http://neat.bourbon.io/) ([npm](https://www.npmjs.com/package/node-neat#gulpjs-usage)), [Susy](http://oddbird.net/susy) ([npm](https://www.npmjs.com/package/susy))
 
-## 7-1 pattern
+### 7-1 pattern
 
-[7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern)
+[7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern) is the Sass way how to organize files. 
+
+This pattern is used in styles directory structure. It's based on [sass-boilerplate](https://github.com/HugoGiraudel/sass-boilerplate).
+
+See [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resources/styles) directory:
+<pre>
+<b>resources/styles/</b>
+|
+|– <b>abstracts/</b>            # Tools and helpers used across the project
+|   |– <b>_variables.scss</b>   # Global variables
+|   |– <b>_functions.scss</b>   # Global functions
+|   |– <b>_mixins.scss</b>      # Global mixins
+|   ...
+|
+|– <b>base/</b>
+|   |– <b>_base.scss</b>        # Standard styles for commonly used HTML elements
+|   |– <b>_helpers.scss</b>     # Typography rules
+|   |– <b>_fonts.scss</b>       # CSS helper classes
+|   |– <b>_typography.scss</b>  # Typography rules
+|   |– <b>_breakpoints.scss</b> # Responsive breakpoints definitions
+|   ...
+|
+|– components/
+|   |– _buttons.scss     # Buttons
+|   |– _carousel.scss    # Carousel
+|   |– _cover.scss       # Cover
+|   |– _dropdown.scss    # Dropdown
+|   ...
+|
+|– layout/
+|   |– _navigation.scss  # Navigation
+|   |– _grid.scss        # Grid system
+|   |– _header.scss      # Header
+|   |– _footer.scss      # Footer
+|   |– _sidebar.scss     # Sidebar
+|   |– _forms.scss       # Forms
+|   ...
+|
+|– pages/
+|   |– _home.scss        # Home specific styles
+|   |– _contact.scss     # Contact specific styles
+|   ...
+|
+|– themes/
+|   |– _theme.scss       # Default theme
+|   |– _admin.scss       # Admin theme
+|   ...
+|
+|– utils/
+|   |– _variables.scss   # Sass Variables
+|   |– _functions.scss   # Sass Functions
+|   |– _mixins.scss      # Sass Mixins
+|   |– _helpers.scss     # Class & placeholders helpers
+|
+|– vendors/
+|   |– _bootstrap.scss   # Bootstrap
+|   |– _jquery-ui.scss   # jQuery UI
+|   ...
+|
+|
+`– main.scss             # Main Sass file
+</pre>
 
 ## Gulp task
 
