@@ -28,7 +28,7 @@ Read more in [Why Pre-Processing CSS?](https://htmlmag.com/article/an-introducti
 This pattern is used in styles directory structure.  
 It's based on [sass-boilerplate](https://github.com/HugoGiraudel/sass-boilerplate).
 
-File that has a name beginning with `_` (underscore) is a partial.
+File that has a name beginning with `_` (underscore) is a partial.  
 That means it will be imported to a main stylesheet.
 
 See [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resources/styles) directory:
