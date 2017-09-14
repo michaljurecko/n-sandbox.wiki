@@ -43,7 +43,7 @@ This functionality is ensured by [node-sass-tilde-importer](https://www.npmjs.co
 Structure of styles in this project is based on [sass-boilerplate](https://github.com/HugoGiraudel/sass-boilerplate) using the [7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern).
 
 File that has a name beginning with `_` (underscore) is a partial.  
-That means it will be imported to a main stylesheet.
+That means it will be imported to the `main.scss` stylesheet.
 
 Source stylesheets are stored in [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resources/styles):
 <pre>
