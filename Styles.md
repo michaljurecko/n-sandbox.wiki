@@ -27,8 +27,7 @@ Read more in [Why Pre-Processing CSS?](https://htmlmag.com/article/an-introducti
 
 This pattern is used in styles directory structure. It's based on [sass-boilerplate](https://github.com/HugoGiraudel/sass-boilerplate).
 
-The `_` at the beginning of the file name means  
-that the it will be imported to a main stylesheet.
+The `_` at the beginning of the file name means that it will be imported to a main stylesheet.
 
 See [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resources/styles) directory:
 <pre>
