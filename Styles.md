@@ -91,6 +91,8 @@ Source stylesheets are stored in [resources/styles](https://github.com/webrouse/
 `– <b>main.scss</b>             # Main Sass file, only imports
 </pre>
 
+## Autoprefixer
+
 ## Gulp task
 
 Gulp task `compile-styles` compiles stylesheets according configuration.
@@ -112,7 +114,7 @@ Definition of styles for compilation.
     * **compress** *(boolean)*   
        Compress? Overrides global *compressCss*.
     * **autoprefixer** *(boolean)*  
-       Use [autoprefixer](https://github.com/postcss/autoprefixer) to add [vendor prefixes](https://developer.mozilla.org/en-US/docs/Glossary/Vendor_Prefix)? Default `true`.
+       Use [autoprefixer](#autoprefixer )? Default `true`.
     * **entrypoint** *(string)*  
         Path to main SCSS file.
 
