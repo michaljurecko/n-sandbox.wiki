@@ -4,8 +4,7 @@
 It uses variables, cycles, functions and other elements known from programming languages.  
 Read more in [Why Pre-Processing CSS?](https://htmlmag.com/article/an-introduction-to-css-preprocessors-sass-less-stylus).
 
-This project isn't using CSS directly.  
-Styles are written in [SASS language](#sass) (CSS preprocessor) that is compiled into CSS.
+In this project are styles written in [SASS language](#sass) (CSS preprocessor) that is compiled into CSS.
 
 ## SASS
 
