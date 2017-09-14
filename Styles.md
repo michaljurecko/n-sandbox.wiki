@@ -30,7 +30,7 @@ See [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resour
 |   ...
 |
 |– <b>vendor/</b>               # External libraries and frameworks
-|   |– <b>icons/</b>            # Template of icon font styles 
+|   |– <b>icons/</b>            # Template of icons font styles 
 |   |– <b>_nittro.scss</b>      # Styles for Nittro framework
 |   ...
 |
