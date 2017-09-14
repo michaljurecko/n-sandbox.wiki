@@ -16,6 +16,7 @@ Styles in this project are written in [SASS language](#sass) that is compiled in
 **Read more**
 * [Example SCSS code](https://github.com/cakebaker/scss-syntax.vim/blob/master/example.scss).
 * [SCSS playground](http://sassmeister.com).
+* [The 100% correct way to do CSS breakpoints](https://medium.freecodecamp.org/the-100-correct-way-to-do-css-breakpoints-88d6a5ba1862).
 * [Breakpoints-sass](https://www.npmjs.com/package/breakpoint-sass) (included in the project, see [_breakpoints.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/base/_breakpoints.scss))
 * Mixins libraries: [Bourbon](http://bourbon.io) ([npm](https://www.npmjs.com/package/bourbon)), [Compass](http://compass-style.org) ([npm](https://www.npmjs.com/package/compass-mixins)).
 * Grids libraries: [Neat](http://neat.bourbon.io/) ([npm](https://www.npmjs.com/package/node-neat#gulpjs-usage)), [Susy](http://oddbird.net/susy) ([npm](https://www.npmjs.com/package/susy))
