@@ -40,9 +40,7 @@ This functionality is ensured by [node-sass-tilde-importer](https://www.npmjs.co
 
 ### Directory structure
 
-[7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern) is the Sass way how to organize files. 
-
-Styles directory structure in this project is based on [sass-boilerplate](https://github.com/HugoGiraudel/sass-boilerplate).
+Styles organization in this project is based on [sass-boilerplate](https://github.com/HugoGiraudel/sass-boilerplate) and it's using the [7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern).
 
 File that has a name beginning with `_` (underscore) is a partial.  
 That means it will be imported to a main stylesheet.
