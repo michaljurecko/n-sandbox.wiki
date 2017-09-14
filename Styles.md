@@ -4,7 +4,7 @@ This project isn't using CSS directly.
 
 Styles are written in [SASS language](#sass) (CSS preprocessor) that is compiled into CSS.
 
-[CSS preprocessor](https://github.com/showcases/css-preprocessors) (a language compiled to CSS) can simplify and speed up web development.  
+[A language compiled to CSS](https://github.com/showcases/css-preprocessors) can simplify and speed up web development.  
 It uses variables, cycles, functions and other elements known from programming languages.  
 Read more in [Why Pre-Processing CSS?](https://htmlmag.com/article/an-introduction-to-css-preprocessors-sass-less-stylus).
 
