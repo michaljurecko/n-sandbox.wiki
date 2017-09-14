@@ -190,9 +190,9 @@ Definition of scripts for compilation.
   * **value** *(object)*  
     Options. At least *libs* or *entrypoint* must be defined.
     * **compress** *(boolean)*   
-       Compress output? Default to *compressJs*.
+       Compress output? Default to global *compressJs*.
     * **mangle** *(boolean)*  
-       Mangle output? Default to *mangleJs*.
+       Mangle output? Default to global *mangleJs*.
     * **libs** *(array)*  
         Libraries inserted at the output beginning (path or stream factory).
     * **entrypoint** *(string)*  
