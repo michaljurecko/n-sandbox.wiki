@@ -21,6 +21,21 @@ Styles in this project are written in [SASS language](#sass) that is compiled in
 * Mixins libraries: [Bourbon](http://bourbon.io) ([npm](https://www.npmjs.com/package/bourbon)), [Compass](http://compass-style.org) ([npm](https://www.npmjs.com/package/compass-mixins)).
 * Grids libraries: [Neat](http://neat.bourbon.io/) ([npm](https://www.npmjs.com/package/node-neat#gulpjs-usage)), [Susy](http://oddbird.net/susy) ([npm](https://www.npmjs.com/package/susy))
 
+### Import from `node_modules`
+
+You can easily import files from `node_modules` using `~` (tilda) prefix.
+
+```sass
+// main.scss
+// ...
+// 2. Vendors
+@import
+"~normalize.css/normalize",
+"~breakpoint-sass/stylesheets/breakpoint",
+"vendor/nittro";
+// ...
+```
+
 ### Directory structure
 
 [7-1 pattern](https://sass-guidelin.es/#the-7-1-pattern) is the Sass way how to organize files. 
