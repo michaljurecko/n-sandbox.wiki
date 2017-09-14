@@ -23,7 +23,7 @@ Styles in this project are written in [SASS language](#sass) that is compiled in
 
 ### Import from `node_modules`
 
-You can easily import files from `node_modules` using `~` (tilde) prefix.
+You can easily import files from `node_modules` using `~` (tilde) prefix.  
 This functionality is ensured by [node-sass-tilde-importer](https://www.npmjs.com/package/node-sass-tilde-importer). It's supported in IDEs, too.
 
 ```sass
