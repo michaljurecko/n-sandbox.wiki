@@ -1,7 +1,6 @@
 ## Introduction
 
-This project isn't using CSS directly.
-
+This project isn't using CSS directly.  
 Styles are written in [SASS language](#sass) (CSS preprocessor) that is compiled into CSS.
 
 [A language compiled to CSS](https://github.com/showcases/css-preprocessors) can simplify and speed up web development.  
@@ -10,6 +9,7 @@ Read more in [Why Pre-Processing CSS?](https://htmlmag.com/article/an-introducti
 
 ## SASS
 
+**Why SASS?**
 * [Rich features](http://sass-lang.com/guide): variables, nesting, mixins, inheritance and other.
 * It's [faster](https://www.solitr.com/blog/2014/01/css-preprocessor-benchmark) than [Less](http://lesscss.org) with [libsass](http://sass-lang.com/libsass) C++ implementation. [Ruby](https://www.devbridge.com/articles/increasing-sass-compiling-performance-or-when-every-second-counts) is no longer needed.
 * It has a [clear](https://www.linkedin.com/pulse/less-vs-sass-its-time-switch-alessio-pellegrini) `.scss` syntax based on CSS (don't use old `.sass` syntax).
