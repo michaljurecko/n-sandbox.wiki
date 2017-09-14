@@ -58,7 +58,7 @@ See [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resour
 |   ...
 |
 |– <b>themes/</b>               # Application themes
-|   |– _default.scss            # Default theme
+|   |– <b>_default.scss</b>     # Default theme
 |   ...
 |
 |– <b>.sass-lint.yml</b>        # Styles coding standards
