@@ -53,24 +53,15 @@ See [resources/styles](https://github.com/webrouse/n-sandbox/tree/master/resour
 |   |– <b>_flashes.scss</b>     # Flash messages
 |   ...
 |
-|– pages/
-|   |– _home.scss        # Home specific styles
-|   |– _contact.scss     # Contact specific styles
+|– <b>pages/</b>                # Pages specific styles
+|   |– <b>_home.scss</b>        # Home specific styles
 |   ...
 |
-|– themes/
-|   |– _theme.scss       # Default theme
-|   |– _admin.scss       # Admin theme
+|– <b>themes/</b>               # Application themes
+|   |– _default.scss            # Default theme
 |   ...
 |
-|– utils/
-|   |– _variables.scss   # Sass Variables
-|   |– _functions.scss   # Sass Functions
-|   |– _mixins.scss      # Sass Mixins
-|   |– _helpers.scss     # Class & placeholders helpers
-|
-|
-`– main.scss             # Main Sass file
+`– <b>main.scss</b>             # Main Sass file
 </pre>
 
 ## Gulp task
