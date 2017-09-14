@@ -2,8 +2,7 @@
 
 ## SASS (SCSS)
 
-* Used [libsass](http://sass-lang.com/libsass) C++ implementation is fast. In the past has been used [terribly slow](https://www.devbridge.com/articles/increasing-sass-compiling-performance-or-when-every-second-counts)  
-  Ruby implementation. Ruby is no longer needed.
+* Used [libsass](http://sass-lang.com/libsass) C++ implementation is fast. [Ruby](https://www.devbridge.com/articles/increasing-sass-compiling-performance-or-when-every-second-counts) is no longer needed.
 * It's [faster](https://www.solitr.com/blog/2014/01/css-preprocessor-benchmark) than [Less](http://lesscss.org).
 * [Sass vs Less](https://www.slant.co/versus/763/764/~less_vs_sass)
 
