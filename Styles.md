@@ -93,6 +93,27 @@ Source stylesheets are stored in [resources/styles](https://github.com/webrouse/
 
 ## Autoprefixer
 
+[Autoprefixer](https://github.com/postcss/autoprefixer) is [PostCSS](https://github.com/postcss/postcss) plugin that adds [vendor prefixes](https://developer.mozilla.org/en-US/docs/Glossary/Vendor_Prefix) to CSS.
+
+Your code can be cleaner and you will never forget any vendor prefix. 
+
+Autoprefixer automatically determines which prefixes are needed using [browserslist](https://github.com/ai/browserslist) and [caniuse](http://caniuse.com) libraries.
+
+Important lines from [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json):
+```json
+{
+  "browserslist": [
+    "> 1%",
+    "Last 3 versions",
+    "IE 10"
+  ]
+}
+```
+
+`browserslist` is also used by [babel-preset-env](https://github.com/babel/babel-preset-env) (see [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts)). 
+
+You can test which browsers match `browserslist` using [this page](http://browserl.ist/?q=%3E+1%25%2C+Last+3+versions%2C+IE+10). 
+
 ## Gulp task
 
 Gulp task `compile-styles` compiles stylesheets according configuration.
@@ -119,10 +140,5 @@ Definition of styles for compilation.
        Use [autoprefixer](#autoprefixer )? Default `true`.
     * **entrypoint** *(string)*  
         Path to main SCSS file.
-
-
-`browserslist` is also used by [babel-preset-env](https://github.com/babel/babel-preset-env) (see [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts)). 
-
-You can test which browsers match `browserslist` using [this page](http://browserl.ist/?q=%3E+1%25%2C+Last+3+versions%2C+IE+10). 
 
 ### Icon font styles
