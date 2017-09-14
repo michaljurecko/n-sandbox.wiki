@@ -101,6 +101,8 @@ It is included in the `styles` task, which also checks [styles codding standards
 
 ![output: gulp compile-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-styles.png)
 
+For compilation of optimized CSS for production use --production flag.
+
 ### Configuration
 
 * **compressCss** *(boolean)*  
