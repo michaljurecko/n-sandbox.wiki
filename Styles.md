@@ -122,7 +122,7 @@ It is included in the `styles` task, which also checks [styles codding standards
 
 ![output: gulp compile-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/compile-styles.png)
 
-For compilation of optimized CSS for production use --production flag.
+For compilation of optimized CSS for production use `--production` flag.
 
 ### Configuration
 
@@ -140,5 +140,23 @@ Definition of styles for compilation.
        Use [autoprefixer](#autoprefixer )? Default `true`.
     * **entrypoint** *(string)*  
         Path to main SCSS file.
+
+#### Example
+
+```js
+const production = !!util.env.production;
+
+const config = {
+  compressCss: production,
+  // ...
+  styles: {
+    'css/app.css': {
+      entrypoint: 'resources/styles/main.scss',
+    },
+    
+  },
+  // ...
+}
+```
 
 ### Icon font styles
