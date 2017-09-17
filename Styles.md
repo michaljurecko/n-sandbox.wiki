@@ -151,12 +151,12 @@ const config = {
   // ...
   styles: {
     'css/front.css': {
-      entrypoint: 'resources/styles/main.scss',
+      entrypoint: 'resources/styles/front/main.scss',
     },
     'css/admin.css': {
       compress: false, // disable compession, override global compressCss
       autoprefixer: false, // disable autoprefixer, default true
-      entrypoint: 'resources/styles/main.scss',
+      entrypoint: 'resources/styles/admin/main.scss',
     },
   },
   // ...
