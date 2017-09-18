@@ -170,6 +170,8 @@ const config = {
 
 Styles are generated from template [resources/styles/vendor/icons/_icons.scss.tmpl](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss.tmpl).
 
+The generated SCSS code is attached before the entrypoint code. So you can use mixins and functions also in your own code, see [resources/styles/vendor/icons/_icons.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss) (placeholder file).
+
 Example output CSS:
 ```css
 @font-face { ... }
