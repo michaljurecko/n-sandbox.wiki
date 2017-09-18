@@ -212,7 +212,7 @@ Example of the generated SCSS styles compiled to CSS:
 ```
 
 **The generated icons SCSS code is attached before the entrypoint code.**  
-This allows you to use **generated mixins and functions** in your own code,  
+This allows you to use **generated mixins and functions in your own code**,  
 see [resources/styles/vendor/icons/_icons.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss) for reference (placeholder file).
 
 Example of using generated mixin and function:
