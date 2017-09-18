@@ -199,9 +199,9 @@ Example output CSS:
 
 Icons SCSS code is attached before the entrypoint code. Then are together compiled into CSS.  
 This allows you to use generated mixins and functions in your own code,  
-see [resources/styles/vendor/icons/_icons.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss) (placeholder file).
+see [resources/styles/vendor/icons/_icons.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss) for reference (placeholder file).
 
-Example of using generated mixins and functions:
+Example of using generated mixin and function:
 ```scss
 // Flash messages with icon
 %nittro-flash-with-icon {
