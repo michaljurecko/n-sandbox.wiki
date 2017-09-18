@@ -1,3 +1,12 @@
+* [Introduction](#introduction)
+* [SASS](#sass)
+  * [Import from `node_modules`](#import-from-node_modules)
+  * [Directory structure](#directory-structure)
+* [Autoprefixer](#autoprefixer)
+* [Gulp task](#gulp-task)
+  * [Configuration](#configuration)
+  * [Icon font styles](#icon-font-styles)
+
 ## Introduction
 
 [A language compiled to CSS](https://github.com/showcases/css-preprocessors) can simplify and speed up web development.  
