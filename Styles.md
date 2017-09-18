@@ -166,7 +166,7 @@ const config = {
 }
 ```
 
-### Icon font styles
+### [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font) styles
 
 Gulp task `compile-styles` also generates [icon font](https://stackoverflow.com/questions/15503139/icon-fonts-how-do-they-work) (if `icons` option is `true`).  
 The generated font is very optimized. Only the specified icons are included.   
