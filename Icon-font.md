@@ -115,7 +115,7 @@ function compileIconFont() {
 ```
 
 Create SCSS styles template `resources/styles/vendor/icons/_icons.scss.tmpl`:
-```loadash
+```
 // This is template file for icons classes and mixin, it's used by gulp
 // DON'T @import IT!
 
