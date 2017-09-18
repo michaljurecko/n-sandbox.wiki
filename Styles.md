@@ -208,7 +208,7 @@ Example of using generated mixins and functions:
   padding-left: 20px;
 
   &::before {
-    @include icon-styles;                // <--- using the generated mixin
+    @include icon-styles;               // <--- using the generated mixin
     // ...
   }
 }
