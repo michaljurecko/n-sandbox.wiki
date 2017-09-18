@@ -174,6 +174,11 @@ The source can be any SVG icons (default [Material Design Icons](https://materia
 
 **Read more in [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font).**
 
+**In addition to fonts, styles are also generated that allow the use of icons in the same way as [FontAwesome]:**
+```html
+<i class="icon icon-check"></i>
+```
+
 SCSS styles are generated from the template: [resources/styles/vendor/icons/_icons.scss.tmpl](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss.tmpl).
 
 Example output CSS:
