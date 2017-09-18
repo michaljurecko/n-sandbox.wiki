@@ -168,7 +168,7 @@ const config = {
 
 ### Icon font styles
 
-Styles are generated from template [resources/styles/vendor/icons/_icons.scss.tmpl](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss.tmpl).
+SCSS Styles are generated from the template: [resources/styles/vendor/icons/_icons.scss.tmpl](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss.tmpl).
 
 Example output CSS:
 ```css
