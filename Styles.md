@@ -168,6 +168,9 @@ const config = {
 
 ### Icon font styles
 
+Styles for the icon font are generated from template [resources/styles/vendor/icons/_icons.scss.tmpl](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss.tmpl).
+
+Example output CSS:
 ```css
 @font-face { ... }
 
@@ -191,5 +194,5 @@ const config = {
 
 .icon-information-outline::before { content: "\E004"; }
 
-// Follow styles compiled from the entrypoint using SASS.
+/* Follow styles from the entrypoint ... */
 ```
