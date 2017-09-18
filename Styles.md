@@ -197,7 +197,7 @@ Example output CSS:
 /* Follow styles from the entrypoint ... */
 ```
 
-The generated SCSS code is attached before the entrypoint code. Together they are then compiled into CSS. So you can use mixins and functions also in your own code, see [resources/styles/vendor/icons/_icons.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss) (placeholder file).
+The generated SCSS code is attached before the entrypoint code. Together they are compiled into CSS. This allows you to use generated mixins and functions in your own code, see [resources/styles/vendor/icons/_icons.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss) (placeholder file).
 
 Example of using generated mixins and functions:
 ```scss
