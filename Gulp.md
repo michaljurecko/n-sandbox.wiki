@@ -117,7 +117,7 @@ The task checks styles coding standards - [read more](https://github.com/webrous
 
 ![output: gulp lint-styles](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-styles.png)
 
-Sass-lint currently [not support --fix flag](https://github.com/sasstools/sass-lint/pull/1089).
+Sass-lint currently [not support --fix flag](https://github.com/sasstools/sass-lint/pull/1089). This feature should be supported shortly.
 
 ### Tests
 
