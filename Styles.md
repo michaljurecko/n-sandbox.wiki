@@ -170,8 +170,6 @@ const config = {
 
 Styles are generated from template [resources/styles/vendor/icons/_icons.scss.tmpl](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss.tmpl).
 
-The generated SCSS code is attached before the entrypoint code. So you can use mixins and functions also in your own code, see [resources/styles/vendor/icons/_icons.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss) (placeholder file).
-
 Example output CSS:
 ```css
 @font-face { ... }
@@ -197,4 +195,27 @@ Example output CSS:
 .icon-information-outline::before { content: "\E004"; }
 
 /* Follow styles from the entrypoint ... */
+```
+
+The generated SCSS code is attached before the entrypoint code. Together they are then compiled into CSS. So you can use mixins and functions also in your own code, see [resources/styles/vendor/icons/_icons.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss) (placeholder file).
+
+Example of using generated mixins and functions:
+```
+// Flash messages with icon
+%nittro-flash-with-icon {
+  padding-left: 20px;
+
+  &::before {
+    @include icon-styles;
+    // ...
+  }
+}
+
+.nittro-flash-warning {
+  @extend %nittro-flash-with-icon;
+
+  &::before {
+    content: icon-char(alert-outline);
+  }
+}
 ```
