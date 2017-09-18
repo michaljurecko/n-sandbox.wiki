@@ -203,6 +203,8 @@ see [resources/styles/vendor/icons/_icons.scss](https://github.com/webrouse/n-sa
 
 Example of using generated mixin and function:
 ```scss
+// resources/styles/components/_flashes.scss
+
 // Flash messages with icon
 %nittro-flash-with-icon {
   padding-left: 20px;
