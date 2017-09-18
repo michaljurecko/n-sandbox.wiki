@@ -114,8 +114,10 @@ function compileIconFont() {
 }
 ```
 
-Create SCSS styles template `resources/styles/vendor/icons/_icons.scss.tmpl`:
+Create SCSS styles template:
 ```
+// resources/styles/vendor/icons/_icons.scss.tmpl
+
 // This is template file for icons classes and mixin, it's used by gulp
 // DON'T @import IT!
 
@@ -194,4 +196,49 @@ $iconsFontTTF: "<%= fontPath %><%= fontName %>.ttf";
   @include icon(<%= glyph.fileName %>, before, false);
 }
 <% }); %>
+```
+
+You can create also placeholder file for your IDE:
+```scss
+// resources/styles/vendor/icons/_icons.scss
+
+// This is placeholder file for icons classes and mixin, it's replaced by gulp
+// DON'T @import IT!
+// Will be replaced with compiled _icons.scss.tmpl
+// It serves for IDEs to not report the missing functions and mixins.
+// sass-lint:disable-all
+
+$iconsCssClass: "";
+$iconsFontName: "";
+$iconsFontEot: "";
+$iconsFontWoff: "";
+$iconsFontWoff2: "";
+$iconsFontTTF: "";
+
+// Common icon styles
+// Usage: @include icon-styles
+@mixin icon-styles {
+  // SEE: _icons.scss.tmpl
+}
+
+// Get icon char
+// Usage: icon-char(alert)
+@function icon-char($name) {
+  // SEE: _icons.scss.tmpl
+}
+
+// Common icon styles placeholder
+// Usage: @extend %icon-common
+%icon-common {
+  // SEE: _icons.scss.tmpl
+}
+
+// Icon styles
+// Usage: @include icon($name, $insert, $includeCommon)
+//   $name     -  icon name
+//   $insert   -  before/after
+//   $include  -  include common styles
+@mixin icon($name, $insert: before, $include: true) {
+  // SEE: _icons.scss.tmpl
+}
 ```
