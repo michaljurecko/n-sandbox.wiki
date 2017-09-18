@@ -1,7 +1,7 @@
 * [Introduction](#introduction)
 * [SASS](#sass)
-  * [Import from `node_modules`](#import-from-node_modules)
   * [Directory structure](#directory-structure)
+  * [Import from `node_modules`](#import-from-node_modules)
 * [Autoprefixer](#autoprefixer)
 * [Gulp task](#gulp-task)
   * [Configuration](#configuration)
@@ -29,23 +29,6 @@ Styles in this project are written in [SASS language](#sass) that is compiled in
 * [Breakpoints-sass](https://www.npmjs.com/package/breakpoint-sass) (see [_breakpoints.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/base/_breakpoints.scss))
 * Mixins libraries: [Bourbon](http://bourbon.io) ([npm](https://www.npmjs.com/package/bourbon)), [Compass](http://compass-style.org) ([npm](https://www.npmjs.com/package/compass-mixins)).
 * Grids libraries: [Neat](http://neat.bourbon.io/) ([npm](https://www.npmjs.com/package/node-neat#gulpjs-usage)), [Susy](http://oddbird.net/susy) ([npm](https://www.npmjs.com/package/susy))
-
-### Import from `node_modules`
-
-You can easily import files from `node_modules` using `~` (tilde) prefix.
-
-This functionality is ensured by [node-sass-tilde-importer](https://www.npmjs.com/package/node-sass-tilde-importer). It's widely supported in IDEs.
-
-```sass
-// main.scss
-// ...
-// 2. Vendors
-@import
-"~normalize.css/normalize",
-"~breakpoint-sass/stylesheets/breakpoint",
-"vendor/nittro";
-// ...
-```
 
 ### Directory structure
 
@@ -99,6 +82,23 @@ Source stylesheets are stored in [resources/styles](https://github.com/webrouse/
 |– <b>.sass-lint.yml</b>        # Styles coding standards
 `– <b>main.scss</b>             # Main Sass file, only imports
 </pre>
+
+### Import from `node_modules`
+
+You can easily import files from `node_modules` using `~` (tilde) prefix.
+
+This functionality is ensured by [node-sass-tilde-importer](https://www.npmjs.com/package/node-sass-tilde-importer). It's widely supported in IDEs.
+
+```sass
+// main.scss
+// ...
+// 2. Vendors
+@import
+"~normalize.css/normalize",
+"~breakpoint-sass/stylesheets/breakpoint",
+"vendor/nittro";
+// ...
+```
 
 ## Autoprefixer
 
