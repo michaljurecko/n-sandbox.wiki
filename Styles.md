@@ -136,6 +136,8 @@ Definition of styles for compilation.
     Options. *entrypoint* is mandatory.
     * **compress** *(boolean)*   
        Compress? Overrides global *compressCss*.
+    * **icons** *(boolean)*   
+       Include [icon font styles](#icon-font-styles)? Default `false`.
     * **autoprefixer** *(boolean)*  
        Use [autoprefixer](#autoprefixer )? Default `true`.
     * **entrypoint** *(string)*  
@@ -151,6 +153,7 @@ const config = {
   // ...
   styles: {
     'css/front.css': {
+      icons: true, // include icon font styles, default false
       entrypoint: 'resources/styles/front/main.scss',
     },
     'css/admin.css': {
@@ -164,3 +167,29 @@ const config = {
 ```
 
 ### Icon font styles
+
+```css
+@font-face { ... }
+
+.icon::before {
+  font-family: "icons";
+  font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: normal;
+  speak: none;
+  text-decoration: none;
+  text-transform: none; 
+}
+
+.icon-alert-outline::before { content: "\E001"; }
+
+.icon-check::before { content: "\E002"; }
+
+.icon-close::before { content: "\E003"; }
+
+.icon-information-outline::before { content: "\E004"; }
+
+// Follow styles compiled from the entrypoint using SASS.
+```
