@@ -9,9 +9,8 @@
 ### Direct use of SVG icons
 
 SVG browsers support:
-* [SVG fragment identifiers](http://caniuse.com/#feat=svg-fragment)
-* [SVG in CSS backgrounds](http://caniuse.com/#feat=svg-css)
 * [Inline SVG in HTML5](http://caniuse.com/#feat=svg-html5)
+* [SVG in CSS backgrounds](http://caniuse.com/#feat=svg-css)
 
 **Read more**
 * [Align SVG Icons to Text and Say Goodbye to Font Icons](https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4)
