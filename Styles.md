@@ -168,9 +168,9 @@ const config = {
 
 ### Icon font styles
 
-Gulp task `compile-styles` also generates (if `icons` option is `true`) [icon font](https://stackoverflow.com/questions/15503139/icon-fonts-how-do-they-work). 
-
-The generated font is very optimized. Only the specified icons are included. The source can be any SVG icons. (default [Material Design Icons](https://materialdesignicons.com/)).  
+Gulp task `compile-styles` also generates (if `icons` option is `true`) [icon font](https://stackoverflow.com/questions/15503139/icon-fonts-how-do-they-work).  
+The generated font is very optimized. Only the specified icons are included.   
+The source can be any SVG icons. (default [Material Design Icons](https://materialdesignicons.com/)).  
 
 SCSS styles are generated from the template: [resources/styles/vendor/icons/_icons.scss.tmpl](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss.tmpl).
 
