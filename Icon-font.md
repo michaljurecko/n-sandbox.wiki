@@ -20,6 +20,7 @@ SVG browsers support:
 * [Using an external SVG sprite from HTML](https://fvsch.com/code/svg-icons/symbol-sprite)
 * [Svg4everybody](https://github.com/jonathantneal/svg4everybody)
 * [Can you use both internal and external SVG sprites in icon systems?](http://andrewdc.com/svg-icon-system-wtfs/)
+* [Optimizing SVGs in data URIs](https://codepen.io/tigt/post/optimizing-svgs-in-data-uris)
 * [gulp-svg-symbols](https://github.com/Hiswe/gulp-svg-symbols)
 
 ## Icon font
