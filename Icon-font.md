@@ -23,7 +23,7 @@ SVG browsers support:
 * [Optimizing SVGs in data URIs](https://codepen.io/tigt/post/optimizing-svgs-in-data-uris)
 * [gulp-svg-symbols](https://github.com/Hiswe/gulp-svg-symbols)
 
-## Add icon font
+## Add icon font support
 
 Install dependencies:
 ```
