@@ -174,9 +174,9 @@ const config = {
 
 ### SASS helper for embedding SVG icons
 
-The `svg-icon-inline` SASS function can embed an SVG icon directly into CSS.
+The `svg-icon-inline` function can embed an SVG icon directly into CSS.
 
-The function is inserted before SASS code from *entrypoint*.  
+The function is inserted before *entrypoint* code.  
 
 You can also change `fill` and `stroke` of icon ([it can not be done in CSS](https://stackoverflow.com/questions/21509982/change-svg-fill-color-in-before-or-after-css)).
 
