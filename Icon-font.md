@@ -85,6 +85,7 @@ gulp.task('compile-styles', () =>
 function compileIconFont() {
   const stream = gulp.src(config.iconsGlobs)
     .pipe(filter((file) => {
+      // Process only selected icons
       const name = path.basename(file.path, '.svg');
       return config.iconsList.indexOf(name) > -1;
     }))
