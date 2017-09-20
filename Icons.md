@@ -2,9 +2,27 @@
 ## Usage
 
 ```html
-<svg class="icon icon-blue">
-  <use xlink:href="{asset build/icons/symbols.svg}#information-outline"/>
+<svg class="icon">
+  <use xlink:href="{asset build/icons/symbols.svg}#check"/>
 </svg>
+```
+
+
+```html
+<head>
+
+<!--Content of www/build/icons/symbols.svg-->
+<svg><symbol id="check">...</symbol></svg>
+
+</head>
+
+<body>
+
+  <svg class="icon">
+    <use xlink:href="#check"/>
+  </svg>
+
+</body>
 ```
 
 ##x
