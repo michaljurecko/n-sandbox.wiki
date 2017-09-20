@@ -9,15 +9,12 @@
 
 
 ```html
-<head>
-
-<!--Content of www/build/icons/symbols.svg-->
-<svg><symbol id="check">...</symbol></svg>
-
-</head>
-
 <body>
 
+  <!--Content of www/build/icons/symbols.svg-->
+  <svg><symbol id="check">...</symbol></svg>
+
+  <!-- Icon usage (link to the symbol defined in the document) -->
   <svg class="icon">
     <use xlink:href="#check"/>
   </svg>
