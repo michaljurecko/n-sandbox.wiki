@@ -1,3 +1,14 @@
+
+## Usage
+
+```html
+<svg class="icon icon-blue">
+  <use xlink:href="{asset build/icons/symbols.svg}#information-outline"/>
+</svg>
+```
+
+##x
+
 * [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font)
 
 SVG browsers support:
