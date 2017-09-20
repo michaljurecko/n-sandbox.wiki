@@ -8,21 +8,6 @@
 
 ### Direct use of SVG icons
 
-SVG browsers support:
-* [Inline SVG in HTML5](http://caniuse.com/#feat=svg-html5)
-* [SVG in CSS backgrounds](http://caniuse.com/#feat=svg-css)
-
-**Read more**
-* [Align SVG Icons to Text and Say Goodbye to Font Icons](https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4)
-* [Inline SVG vs Icon Fonts](https://css-tricks.com/icon-fonts-vs-svg)
-* [SVG 'symbol' a Good Choice for Icons](https://css-tricks.com/svg-symbol-good-choice-icons)
-* [Coloring SVGs in CSS Background Images](https://codepen.io/noahblon/post/coloring-svgs-in-css-background-images)
-* [Using an external SVG sprite from HTML](https://fvsch.com/code/svg-icons/symbol-sprite)
-* [Svg4everybody](https://github.com/jonathantneal/svg4everybody)
-* [Can you use both internal and external SVG sprites in icon systems?](http://andrewdc.com/svg-icon-system-wtfs/)
-* [Optimizing SVGs in data URIs](https://codepen.io/tigt/post/optimizing-svgs-in-data-uris)
-* [gulp-svg-symbols](https://github.com/Hiswe/gulp-svg-symbols)
-
 ## Add icon font support
 
 Install dependencies:
