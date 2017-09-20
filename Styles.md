@@ -176,9 +176,7 @@ const config = {
 
 The `svg-icon-inline` function can embed an SVG icon directly into CSS.
 
-**Read more in [Icons](https://github.com/webrouse/n-sandbox/wiki/Icons).**
-
-The function is inserted before *entrypoint* code.  
+The function is inserted before *entrypoint* code. **Read more in [Icons](https://github.com/webrouse/n-sandbox/wiki/Icons).**
 
 You can also change `fill` and `stroke` of icon ([it can not be done in CSS](https://stackoverflow.com/questions/21509982/change-svg-fill-color-in-before-or-after-css)).
 
