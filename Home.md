@@ -7,7 +7,7 @@ Welcome to the n-sandbox wiki!
 * [Scripts coding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards)
 * [Styles](https://github.com/webrouse/n-sandbox/wiki/Styles)
 * [Styles coding standards](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards)
-* [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font)
+* [Icons](https://github.com/webrouse/n-sandbox/wiki/Icons)
 * [Source Maps](https://github.com/webrouse/n-sandbox/wiki/Source-Maps)
 * [PHP coding standards](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards)
 * [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side))
