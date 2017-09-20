@@ -48,16 +48,16 @@ Source stylesheets are stored in [resources/styles](https://github.com/webrouse/
 |   ...
 |
 |– <b>vendor/</b>               # External libraries and frameworks
-|   |– <b>icons/</b>            # Template of icons font styles 
-|   |– <b>_nittro.scss</b>      # Styles for Nittro framework
+|   |– <b>icons/</b>            # Template of function for SVG embedding
 |   ...
 |
 |– <b>base/</b>                 # Boilerplate code for the project
 |   |– <b>_base.scss</b>        # Standard styles for commonly used HTML elements
-|   |– <b>_helpers.scss</b>     # CSS helper classes
+|   |– <b>_breakpoints.scss</b> # Responsive breakpoints definitions
 |   |– <b>_fonts.scss</b>       # @font-face declarations
 |   |– <b>_typography.scss</b>  # Typography rules
-|   |– <b>_breakpoints.scss</b> # Responsive breakpoints definitions
+|   |– <b>_helpers.scss</b>     # CSS helper classes
+|   |– <b>_nittro.scss</b>      # Styles for Nittro framework
 |   ...
 |
 |– <b>layout/</b>               # Main parts, grid system, forms, etc.
