@@ -243,3 +243,58 @@ $iconsFontTTF: "";
   // SEE: _icons.scss.tmpl
 }
 ```
+
+Example of the final CSS (compiled from generated SCSS):
+```css
+@font-face { ... }
+
+.icon::before {
+  font-family: "icons";
+  font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: normal;
+  speak: none;
+  text-decoration: none;
+  text-transform: none; 
+}
+
+.icon-alert-outline::before { content: "\E001"; }
+
+.icon-check::before { content: "\E002"; }
+
+.icon-close::before { content: "\E003"; }
+
+.icon-information-outline::before { content: "\E004"; }
+
+/* Follow styles from the entrypoint ... */
+```
+
+That allow the use of icons in the same way as [FontAwesome](http://fontawesome.io/examples/#basic):
+```html
+<i class="icon icon-check"></i>
+```
+
+You can also use SASS helpers in your styles:
+```scss
+// resources/styles/components/_flashes.scss
+
+// Flash messages with icon
+%nittro-flash-with-icon {
+  padding-left: 20px;
+
+  &::before {
+    @include icon-styles;               // <--- using the generated mixin
+    // ...
+  }
+}
+
+.nittro-flash-warning {
+  @extend %nittro-flash-with-icon;
+
+  &::before {
+    content: icon-char(alert-outline);  // <--- using the generated function
+  }
+}
+```
