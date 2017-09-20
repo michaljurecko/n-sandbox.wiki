@@ -6,7 +6,7 @@
 
 [Page load time](https://blog.hubspot.com/marketing/page-load-time-conversion-rates) significantly affects website [conversion rates](https://www.nngroup.com/articles/conversion-rates/).
 
-One way to speed up page loading is to properly set up caching.
+One way to speed up page loading is to properly set up HTTP caching.
 
 Files that are often changed or dynamically generated should have a reasonably short [expiration](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Expires).  
 Static files such as scripts, styles and images should have a long expiration.
