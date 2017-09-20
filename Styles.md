@@ -179,7 +179,9 @@ It can be used for embedding an SVG icon directly into CSS.
 
 You can also change `fill` and `stroke` of icon, [because it can not be done in CSS](https://stackoverflow.com/questions/21509982/change-svg-fill-color-in-before-or-after-css).
 
-**Example usage**
+**Read more in [Icons](https://github.com/webrouse/n-sandbox/wiki/Icons).**
+
+#### Example usage
 
 SCSS code:
 ```scss
@@ -208,5 +210,3 @@ Output CSS code:
   content: url("data:image/svg+xml,..."); 
 }
 ```
-
-**Read more in [Icons](https://github.com/webrouse/n-sandbox/wiki/Icons).**
