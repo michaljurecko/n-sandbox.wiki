@@ -174,10 +174,11 @@ const config = {
 
 ### SASS helper for embedding SVG icons
 
-The `svg-icon-inline` SASS function is automatically inserted before SASS code from *entrypoint*.  
-It can be used for embedding an SVG icon directly into CSS.
+The `svg-icon-inline` SASS function can embed an SVG icon directly into CSS.
 
-You can also change `fill` and `stroke` of icon, [because it can not be done in CSS](https://stackoverflow.com/questions/21509982/change-svg-fill-color-in-before-or-after-css).
+The function is inserted before SASS code from *entrypoint*.  
+
+You can also change `fill` and `stroke` of icon ([it can not be done in CSS](https://stackoverflow.com/questions/21509982/change-svg-fill-color-in-before-or-after-css)).
 
 **Read more in [Icons](https://github.com/webrouse/n-sandbox/wiki/Icons).**
 
