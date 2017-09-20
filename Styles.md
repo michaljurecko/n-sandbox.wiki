@@ -142,11 +142,9 @@ Definition of styles for compilation.
   * **key** *(string)*  
     Output file.
   * **value** *(object)*  
-    Options. *entrypoint* is mandatory.
+    Options. *entrypoint* key is mandatory.
     * **compress** *(boolean)*   
        Compress? Overrides global *compressCss*.
-    * **icons** *(boolean)*   
-       Include [icon font styles](#icon-font-styles)? Default `false`.
     * **autoprefixer** *(boolean)*  
        Use [autoprefixer](#autoprefixer )? Default `true`.
     * **entrypoint** *(string)*  
@@ -162,7 +160,6 @@ const config = {
   // ...
   styles: {
     'css/front.css': {
-      icons: true, // include icon font styles, default false
       entrypoint: 'resources/styles/front/main.scss',
     },
     'css/admin.css': {
@@ -176,3 +173,11 @@ const config = {
 ```
 
 ### SASS helper for embedding SVG icons
+
+Before SASS code from *entrypoint* is automatically inserted `svg-icon-inline` SASS function.
+
+This function is for embedding an SVG icon directly into CSS.
+
+It can be change `fill` and `stroke` of icon, [because it can not be done in CSS](https://stackoverflow.com/questions/21509982/change-svg-fill-color-in-before-or-after-css).
+
+**Read more in [Icons](https://github.com/webrouse/n-sandbox/wiki/Icons).**
