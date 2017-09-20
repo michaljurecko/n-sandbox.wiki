@@ -27,7 +27,7 @@ SVG browsers support:
 
 Install dependencies:
 ```
-npm install --save-dev gulp-iconfont gulp-iconfont-css
+npm install --save-dev gulp-iconfont gulp-iconfont-css gulp-rev-replace
 ```
 
 Modify `gulpfile.babel.js`:
@@ -70,12 +70,14 @@ gulp.task('compile-styles', () =>
     // SASS & PostCSS
     return storeRev(
       output,
-      merge(options.icons ? compileFontIcons() : [], gulp.src(options.entrypoint))
-        .pipe(plumber(onError))
-        .pipe(config.sourcemaps ? sourcemaps.init({ loadMaps: true }) : util.noop())
-        .pipe(concat('styles.scss'))
-        .pipe(sass({ outputStyle: 'compact', importer: sassTildaImporter }))
-        .pipe(postcss(plugins)),
+      merge(
+        options.icons ? compileFontIcons() : [],  // <--- include generated SASS code
+        gulp.src(options.entrypoint))
+          .pipe(plumber(onError))
+          .pipe(config.sourcemaps ? sourcemaps.init({ loadMaps: true }) : util.noop())
+          .pipe(concat('styles.scss'))
+          .pipe(sass({ outputStyle: 'compact', importer: sassTildaImporter }))
+          .pipe(postcss(plugins)),
     );
   })));
 
@@ -89,11 +91,13 @@ function compileIconFont() {
       const name = path.basename(file.path, '.svg');
       return config.iconsList.indexOf(name) > -1;
     }))
+    // Generate SASS code
     .pipe(iconFontCss({
       fontName: config.iconsFontName,
       fontPath: `../${config.iconsFontOutput.replace('*', '')}`,
       path: config.iconsFontStylesTemplate,
     }))
+    // Generate icon font
     .pipe(iconFont({
       fontName: config.iconsFontName,
       formats: ['ttf', 'eot', 'woff', 'woff2'],
@@ -107,11 +111,13 @@ function compileIconFont() {
   const fonts = stream.pipe(filter(file => !isCss.test(file.path)));
 
   return merge(style, storeRev(config.iconsFontOutput, fonts))
+    // Replace @fontface original paths to cache-busted font paths
     .pipe(revReplace({
       replaceInExtensions: ['.css'],
       modifyReved: path.basename,
       modifyUnreved: path.basename,
     }))
+    // Return only SASS styles
     .pipe(filter(file => isCss.test(file.path)));
 }
 ```
@@ -269,7 +275,7 @@ Example of the final CSS (compiled from generated SCSS):
 
 .icon-information-outline::before { content: "\E004"; }
 
-/* Follow styles from the entrypoint ... */
+/* Follow styles from the SASS entrypoint ... */
 ```
 
 That allow the use of icons in the same way as [FontAwesome](http://fontawesome.io/examples/#basic):
