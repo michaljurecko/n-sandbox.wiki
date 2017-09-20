@@ -278,7 +278,7 @@ Example of the final CSS (compiled from generated SCSS):
 /* Follow styles from the SASS entrypoint ... */
 ```
 
-That allow the use of icons in the same way as [FontAwesome](http://fontawesome.io/examples/#basic):
+You can use icons in the same way as [FontAwesome](http://fontawesome.io/examples/#basic):
 ```html
 <i class="icon icon-check"></i>
 ```
