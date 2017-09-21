@@ -5,7 +5,7 @@
 
 Loading a SVG symbol (icon) from a shared file using the `<svg><use.../></svg>` tag.
 
-**It contains full URL to the SVG file followed by the symbol name as hash (eg. `#check`).**
+**It contains URL to the SVG file followed by the symbol name as hash (eg. `#check`).**
 
 Using `asset` macro:
 ```latte
