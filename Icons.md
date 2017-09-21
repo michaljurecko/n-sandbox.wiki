@@ -15,7 +15,7 @@
 
   <!-- ... -->
 
-  <!-- Icon usage (link to the symbol defined in the document) -->
+  <!-- Icon usage (link to the symbol defined above) -->
   <svg class="icon" role="presentation">
     <use xlink:href="#check"/>
   </svg>
