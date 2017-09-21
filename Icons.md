@@ -1,12 +1,19 @@
 
-## Usage
+## Usage in the project
+
+### Method 1: external reference
 
 ```html
 <svg class="icon" role="presentation">
   <use xlink:href="{asset build/icons/symbols.svg}#check"/>
 </svg>
 ```
+**Features**
+* Definition of `<symbol>` may not be directly in the HTML code.
+* Longer code.
+* [Not supported in IE](https://github.com/jonathantneal/svg4everybody#implementation-status) (in can be fixed using [svg4everybody](https://github.com/jonathantneal/svg4everybody)).
 
+### Method 2: internal reference
 
 ```html
 <body>
