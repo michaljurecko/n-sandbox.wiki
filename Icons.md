@@ -1,7 +1,7 @@
 
 ## Usage in the project
 
-### Method 1: external reference (recommended)
+### Method 1: external reference
 
 Loading a SVG symbol (icon) from a shared file using the `<svg><use.../></svg>` tag.
 
@@ -28,7 +28,7 @@ Output:
 * Can be [styled using CSS](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) (even parts).
 * [Not supported in IE](https://github.com/jonathantneal/svg4everybody#implementation-status) (in can be fixed using [svg4everybody](https://github.com/jonathantneal/svg4everybody)).
 
-### Method 2: internal reference
+### Method 2: internal reference (preferable)
 
 Loading a SVG symbol (icon) from a embedded code using the `<svg><use.../></svg>` tag.
 
