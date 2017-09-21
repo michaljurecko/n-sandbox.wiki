@@ -30,10 +30,11 @@ Output:
 
 ### Method 2: internal reference
 
-```html
+Using `asset` macro:
+```latte
 <body>
-  <!-- SVG symbols definitions, content of www/build/icons/symbols.svg -->
-  <svg><symbol id="check">...</symbol></svg>
+  <!-- SVG symbols definitions -->
+  {asset "build/icons/symbols.svg", "%content%"|noescape}
 
   <!-- ... -->
 
@@ -42,17 +43,37 @@ Output:
     <use xlink:href="#check"/>
   </svg>
 
-<!-- ... -->
-</body>
-```
-
-```latte
-<body>
-  <!-- SVG symbols definitions -->
-  {asset "build/icons/symbols.svg", "%content%"|noescape}
   <!-- ... -->
 </body>
 ```
+Output:
+```html
+<body>
+  <!-- SVG symbols definitions, content of www/build/icons/symbols.svg -->
+  <svg style="display: none;"><symbol id="check">...</symbol></svg>
+
+  <!-- ... -->
+
+  <!-- Icon usage (link to the above symbol) -->
+  <svg class="icon" role="presentation">
+    <use xlink:href="#check"/>
+  </svg>
+
+  <!-- ... -->
+</body>
+```
+
+**Features**
+* Definition of `<symbol>` must be directly in the HTML code.
+* Faster, there is no need to load an external file.
+* Shorter code (without an URL).
+* Can be [styled using CSS](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) (even parts).
+* Widely supported in browsers.
+
+### Other methods
+
+* [SVG fragment identifiers](http://caniuse.com/#feat=svg-fragment), `<img src="views.svg#check">`, are not supported in Safari.
+* Other [output modes](https://github.com/jkphl/svg-sprite/blob/master/docs/configuration.md#output-modes) in used [svg-sprite](https://github.com/jkphl/svg-sprite) library. 
 
 ##x
 
