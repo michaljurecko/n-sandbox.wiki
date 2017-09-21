@@ -3,6 +3,10 @@
 
 ### Method 1: external reference
 
+Loading a SVG symbol (icon) from a shared file using the `<svg><use.../></svg>` tag.
+
+**It contains full URL to the SVG file followed by the symbol name in a hash (eg. `#check`).**
+
 Using `asset` macro:
 ```latte
 <svg class="icon" role="presentation">
