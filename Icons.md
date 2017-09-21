@@ -11,7 +11,7 @@
 **Features**
 * Definition of `<symbol>` may not be directly in the HTML code.
 * Loading of external file is slower than embedded SVG code.
-* Longer code (because it always contains a path).
+* Longer code (because it always contains the URL).
 * [Not supported in IE](https://github.com/jonathantneal/svg4everybody#implementation-status) (in can be fixed using [svg4everybody](https://github.com/jonathantneal/svg4everybody)).
 
 ### Method 2: internal reference
