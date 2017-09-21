@@ -11,14 +11,14 @@
 ```html
 <body>
   <!-- SVG symbols definitions, content of www/build/icons/symbols.svg -->
-<svg><symbol id="check">...</symbol></svg>
+  <svg><symbol id="check">...</symbol></svg>
 
-<!-- ... -->
+  <!-- ... -->
 
-<!-- Icon usage (link to the symbol defined in the document) -->
-<svg class="icon" role="presentation">
-  <use xlink:href="#check"/>
-</svg>
+  <!-- Icon usage (link to the symbol defined in the document) -->
+  <svg class="icon" role="presentation">
+    <use xlink:href="#check"/>
+  </svg>
 
 <!-- ... -->
 </body>
