@@ -10,7 +10,7 @@
 
 ```html
 <body>
-<!--Content of www/build/icons/symbols.svg-->
+  <!-- SVG symbols definitions, content of www/build/icons/symbols.svg -->
 <svg><symbol id="check">...</symbol></svg>
 
 <!-- ... -->
@@ -26,7 +26,7 @@
 
 ```latte
 <body>
-  <!-- SVG icons -->
+  <!-- SVG symbols definitions -->
   {asset "build/icons/symbols.svg", "%content%"|noescape}
   <!-- ... -->
 ```
