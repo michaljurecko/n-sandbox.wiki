@@ -1,7 +1,7 @@
 
 ## Usage in the project
 
-### Method 1: external reference
+### Method 1: external reference (recommended)
 
 Loading a SVG symbol (icon) from a shared file using the `<svg><use.../></svg>` tag.
 
