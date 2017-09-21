@@ -4,14 +4,14 @@
 ### Method 1: external reference
 
 Using `asset` macro:
-```html
+```latte
 <svg class="icon" role="presentation">
   <use xlink:href="{asset build/icons/symbols.svg}#check"/>
 </svg>
 ```
 
 Output:
-```
+```html
 <svg class="icon" role="presentation">
   <use xlink:href="/build/icons/symbols.0ba7c69b49.svg#check"/>
 </svg>
