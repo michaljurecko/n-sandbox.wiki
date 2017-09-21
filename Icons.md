@@ -29,6 +29,7 @@
   <!-- SVG symbols definitions -->
   {asset "build/icons/symbols.svg", "%content%"|noescape}
   <!-- ... -->
+</body>
 ```
 
 ##x
