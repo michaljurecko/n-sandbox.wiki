@@ -2,20 +2,33 @@
 ## Usage
 
 ```html
-<svg class="icon">
+<svg class="icon" role="presentation">
   <use xlink:href="{asset build/icons/symbols.svg}#check"/>
 </svg>
 ```
 
 
 ```html
+<body>
 <!--Content of www/build/icons/symbols.svg-->
 <svg><symbol id="check">...</symbol></svg>
 
+<!-- ... -->
+
 <!-- Icon usage (link to the symbol defined in the document) -->
-<svg class="icon">
+<svg class="icon" role="presentation">
   <use xlink:href="#check"/>
 </svg>
+
+<!-- ... -->
+</body>
+```
+
+```latte
+<body>
+  <!-- SVG icons -->
+  {asset "build/icons/symbols.svg", "%content%"|noescape}
+  <!-- ... -->
 ```
 
 ##x
