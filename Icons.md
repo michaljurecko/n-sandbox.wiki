@@ -30,6 +30,10 @@ Output:
 
 ### Method 2: internal reference
 
+Loading a SVG symbol (icon) from a embedded code using the `<svg><use.../></svg>` tag.
+
+**It contains only symbol name as hash (eg. `#check`). Definitions are located before.**
+
 Using `asset` macro:
 ```latte
 <body>
