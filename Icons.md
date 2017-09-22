@@ -1,6 +1,20 @@
 ## SVG symbols
 
-Icons are defined in HTML code using `<svg><use.../></svg>` tag, `xlink:href` attribute contains URL to source.
+SVG images can be merged together using [SVG symbols](https://css-tricks.com/svg-symbol-good-choice-icons/) (`<symbol>` tag).
+
+```xml
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="cat" viewBox="0 0 24 24"><path d="..."/></symbol>
+  <symbol id="dog" viewBox="0 0 24 24"><path d="..."/></symbol>
+  <symbol id="car" viewBox="0 0 24 24"><path d="..."/></symbol>
+  <symbol id="bus" viewBox="0 0 24 24"><path d="..."/></symbol>
+</svg>
+```
+
+These symbols can be **used and styled independently**  
+in HTML document `<svg><use.../></svg>` tag.
+
+`<use>` tag contains `xlink:href` attribute with URL to source.
 
 ### Method 1: internal reference (preferable)
 
