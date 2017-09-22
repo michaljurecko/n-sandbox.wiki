@@ -90,7 +90,7 @@ Output:
 
 ### Other methods
 
-* [SVG fragment identifiers](http://caniuse.com/#feat=svg-fragment) `<img src="views.svg#check">`. It isn't supported in Safari.
+* [SVG fragment identifiers](http://caniuse.com/#feat=svg-fragment) `<img src="views.svg#check">`. It isn't supported in the Safari.
 * See other [output modes](https://github.com/jkphl/svg-sprite/blob/master/docs/configuration.md#output-modes) in [svg-sprite](https://github.com/jkphl/svg-sprite) library, only `«symbol»` mode is used in the project. 
 
 ##x
