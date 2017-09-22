@@ -11,13 +11,15 @@ SVG images can be merged together using [SVG symbols](https://css-tricks.com/svg
 </svg>
 ```
 
-These symbols can be **used and styled independently** in HTML document `<svg><use.../></svg>` tag.
+These symbols can be **used and styled independently** in HTML document.
 
-`<use>` tag contains `xlink:href` attribute with URL to source.
+SVG symbol is referenced in HTML code using `<svg><use.../></svg>` tag.
 
 ### Method 1: internal reference (preferable)
 
-**The URL is only symbol name. Symbols are defined in HTML code before.**
+**Symbols are defined in `svg` tag in HTML code before.**
+
+The URL in `xlink:href` is only hash - symbol name.
 
 Using `asset` macro:
 ```latte
@@ -61,7 +63,9 @@ Output:
 
 ### Method 2: external reference
 
-**The URL consists of the path to the SVG file followed by the symbol name as hash (eg. `#check`).**
+**Symbols are defined in external SVG file.**
+
+The URL in `xlink:href` consists of the path to the SVG file followed by the symbol name as hash.
 
 Using `asset` macro:
 ```latte
