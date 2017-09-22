@@ -65,7 +65,7 @@ Output:
 
 **Symbols are defined in external SVG file.**
 
-The URL in `xlink:href` consists of the path to the SVG file followed by the hash - symbol name.
+The URL in `xlink:href` is the path to the SVG file followed by the hash - symbol name.
 
 Using `asset` macro:
 ```latte
