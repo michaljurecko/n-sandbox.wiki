@@ -15,6 +15,10 @@ These symbols can be **independently used and [CSS styled](https://tympanus.net/
 
 SVG symbol is referenced in HTML code using `<svg><use.../></svg>`.
 
+### SVG compilation
+
+
+
 ### Internal reference (preferable)
 
 **Symbols are defined in `<svg>` tag in HTML code before symbol use.**
