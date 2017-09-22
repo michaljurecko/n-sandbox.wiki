@@ -86,7 +86,7 @@ Output:
 ```
 
 **Features**
-* Definition of `<symbol>` may not be directly in the HTML code.
+* Definition of `<symbol>` isn't directly in the HTML code.
 * Loading of external file is slower than embedded SVG code.
 * Longer code (because it always contains the URL).
 * Can be [styled using CSS](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) (even parts).
