@@ -15,7 +15,7 @@ These symbols can be **independently used and [CSS styled](https://tympanus.net/
 
 SVG symbol is referenced in HTML code using `<svg><use.../></svg>`.
 
-### Method 1: internal reference (preferable)
+### Internal reference (preferable)
 
 **Symbols are defined in `<svg>` tag in HTML code before symbol use.**
 
@@ -61,7 +61,7 @@ Output:
 * Can be [styled using CSS](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) (even parts).
 * Widely supported in browsers.
 
-### Method 2: external reference
+### External reference
 
 **Symbols are defined in external SVG file.**
 
