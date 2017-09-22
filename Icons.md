@@ -1,38 +1,10 @@
+## SVG symbols
 
-## Usage in the project
+Icons are defined in HTML code using `<svg><use.../></svg>` tag, `xlink:href` attribute contains URL to source.
 
-### Method 1: external reference
+### Method 1: internal reference (preferable)
 
-Loading a SVG symbol (icon) from a shared file using the `<svg><use.../></svg>` tag.
-
-**It contains URL to the SVG file followed by the symbol name as hash (eg. `#check`).**
-
-Using `asset` macro:
-```latte
-<svg class="icon" role="presentation">
-  <use xlink:href="{asset build/icons/symbols.svg}#check"/>
-</svg>
-```
-
-Output:
-```html
-<svg class="icon" role="presentation">
-  <use xlink:href="/build/icons/symbols.0ba7c69b49.svg#check"/>
-</svg>
-```
-
-**Features**
-* Definition of `<symbol>` may not be directly in the HTML code.
-* Loading of external file is slower than embedded SVG code.
-* Longer code (because it always contains the URL).
-* Can be [styled using CSS](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) (even parts).
-* [Not supported in IE](https://github.com/jonathantneal/svg4everybody#implementation-status) (in can be fixed using [svg4everybody](https://github.com/jonathantneal/svg4everybody)).
-
-### Method 2: internal reference (preferable)
-
-Loading a SVG symbol (icon) from a embedded code using the `<svg><use.../></svg>` tag.
-
-**It contains only symbol name as hash (eg. `#check`). Definitions are located before.**
+**The URL is only symbol name. Symbols are defined in HTML code before.**
 
 Using `asset` macro:
 ```latte
@@ -73,6 +45,31 @@ Output:
 * Shorter code (without an URL).
 * Can be [styled using CSS](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) (even parts).
 * Widely supported in browsers.
+
+### Method 2: external reference
+
+**The URL consists of the path to the SVG file followed by the symbol name as hash (eg. `#check`).**
+
+Using `asset` macro:
+```latte
+<svg class="icon" role="presentation">
+  <use xlink:href="{asset build/icons/symbols.svg}#check"/>
+</svg>
+```
+
+Output:
+```html
+<svg class="icon" role="presentation">
+  <use xlink:href="/build/icons/symbols.0ba7c69b49.svg#check"/>
+</svg>
+```
+
+**Features**
+* Definition of `<symbol>` may not be directly in the HTML code.
+* Loading of external file is slower than embedded SVG code.
+* Longer code (because it always contains the URL).
+* Can be [styled using CSS](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) (even parts).
+* [Not supported in IE](https://github.com/jonathantneal/svg4everybody#implementation-status) (in can be fixed using [svg4everybody](https://github.com/jonathantneal/svg4everybody)).
 
 ### Other methods
 
