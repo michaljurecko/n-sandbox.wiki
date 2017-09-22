@@ -17,7 +17,7 @@ SVG symbol is referenced in HTML code using `<svg><use.../></svg>`.
 
 ### Method 1: internal reference (preferable)
 
-**Symbols are defined in `<svg>` tag in HTML code before.**
+**Symbols are defined in `<svg>` tag in HTML code before symbol use.**
 
 The URL in `xlink:href` is only hash - symbol name.
 
