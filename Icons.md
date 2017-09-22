@@ -1,6 +1,6 @@
 ## SVG symbols
 
-SVG images can be merged together using [SVG symbols](https://css-tricks.com/svg-symbol-good-choice-icons/) (`<symbol>` tag).
+SVG images can be merged together to one file using [SVG symbols](https://css-tricks.com/svg-symbol-good-choice-icons/) (`<symbol>` tag).
 
 ```xml
 <svg xmlns="http://www.w3.org/2000/svg">
