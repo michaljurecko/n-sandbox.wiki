@@ -11,9 +11,9 @@ SVG images can be merged together using [SVG symbols](https://css-tricks.com/svg
 </svg>
 ```
 
-These symbols can be **used and styled independently** in HTML document.
+These symbols can be **used and [styled](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) independently** in HTML document.
 
-SVG symbol is referenced in HTML code using `<svg><use.../></svg>` tag.
+SVG symbol is referenced in HTML code using `<svg><use.../></svg>`.
 
 ### Method 1: internal reference (preferable)
 
