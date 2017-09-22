@@ -88,7 +88,44 @@ Output:
 * Can be [styled using CSS](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) (even parts).
 * [Not supported in IE](https://github.com/jonathantneal/svg4everybody#implementation-status) (in can be fixed using [svg4everybody](https://github.com/jonathantneal/svg4everybody)).
 
-### Other methods
+## Inline SVG in CSS
+
+SVG can be embedded as content in a pseudo element `::before` or `::after`.
+
+It's useful if you cannot insert SVG icon [directly into HTML code](#svg-symbols).
+
+**Example usage**
+
+SCSS code:
+```scss
+.icon-check {
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+
+  &::before {
+    $fill: blue;   // optional
+    $stroke: gray; // optional
+    content: svg-icon-inline("check", $fill, $stroke);
+  }
+}
+```
+
+Output CSS code:
+```css
+.icon-check { 
+  display: inline-block;
+  width: 32px;
+  height: 32px;
+}
+
+.icon-check::before { 
+  content: url("data:image/svg+xml,..."); 
+}
+```
+
+
+## Other methods
 
 * [SVG fragment identifiers](http://caniuse.com/#feat=svg-fragment) `<img src="views.svg#check">`. It isn't supported in the Safari.
 * See other [output modes](https://github.com/jkphl/svg-sprite/blob/master/docs/configuration.md#output-modes) in [svg-sprite](https://github.com/jkphl/svg-sprite) library, only `«symbol»` mode is used in the project. 
