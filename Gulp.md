@@ -374,7 +374,7 @@ Task `test` runs [Nette Tester](https://tester.nette.org/).
 
 #### Scripts testing
 
-This project does not contain any Javascript testing, as there are many different tools available. 
+This project doesn't contain any Javascript testing, as there are many different tools available. 
 
 **If you want, you can choose from these, for example**
 * [Webdriver.io](http://webdriver.io) &ndash; [gulp-webdriver](https://www.npmjs.com/package/gulp-webdriver)
