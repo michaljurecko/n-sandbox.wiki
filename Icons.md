@@ -118,7 +118,7 @@ Output:
 
 ## Inline SVG in CSS
 
-SVG can be embedded as content in a pseudo element `::before` or `::after` using [data URI](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs).
+SVG can be embedded as content in CSS using [data URI](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Data_URIs).
 
 It's useful if you cannot insert SVG icon directly into HTML code using [symbols](#svg-symbols).
 
