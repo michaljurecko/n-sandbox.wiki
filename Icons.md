@@ -4,10 +4,10 @@ Icons are a common part of websites. There are two main approaches:
 * **[Icon fonts](https://www.sitepoint.com/introduction-icon-fonts-font-awesome-icomoon/)** like [FontAwesome](http://fontawesome.io/icons/).
   * Icon is one character from the icon font.
   * In HTML is used a empty tag styled with CSS, eg. `<i class="icon icon-car"></i>`.
-  * The icon may be styled in CSS as other characters.
+  * The icon may be styled with CSS as other characters.
 * **[Svg icons](https://css-tricks.com/using-svg/)**
   * There are several approaches: [symbols](http://tutorials.jenkov.com/svg/symbol-element.html), [fragment identifiers](https://css-tricks.com/svg-fragment-identifiers-work/), [inline SVG in CSS](https://ricostacruz.com/til/inline-svg-in-css), ...
-  * The icon may be styled in CSS even **per partes** (SVG directly in HTML).
+  * The icon may be styled with CSS even **per partes** (with `<svg>` in HTML code).
 
 This project prefers [SVG symbols](#svg-symbols) and secondary uses [Inline SVG in CSS](#inline-svg-in-css).
 
