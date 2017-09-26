@@ -9,7 +9,7 @@ Icons are a common part of websites. There are two main approaches:
   * Several approaches: [symbols](http://tutorials.jenkov.com/svg/symbol-element.html), [fragment identifiers](https://css-tricks.com/svg-fragment-identifiers-work/) and [inline SVG in CSS](https://ricostacruz.com/til/inline-svg-in-css)
   * The icon may be styled in CSS even **per partes** (SVG in HTML).
 
-This project uses primary [SVG symbols](#svg-symbols) and secondary [Inline SVG in CSS](#inline-svg-in-css).
+This project prefers [SVG symbols](#svg-symbols) and secondary uses [Inline SVG in CSS](#inline-svg-in-css).
 
 See [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font) page if you'd rather use icon font.
 
