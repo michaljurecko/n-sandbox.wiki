@@ -3,7 +3,7 @@
 * [List of all project tasks](#list-of-all-project-tasks)
   * [Coding standards](#coding-standards)
   * [Tests](#tests)
-  * [Assets compilation](#project-tasks)
+  * [Assets compilation](#assets-compilation)
   * [Git hooks](#git-hooks)
   * [Common](#common)
   * [Server tasks](#server-tasks)
@@ -148,6 +148,12 @@ The task compiles SCSS styles - [read more](https://github.com/webrouse/n-sandbo
 #### `gulp styles`
 
 The task runs `lint-styles` and `compile-styles`.
+
+#### `gulp icons`
+
+The task compiles SVG icons to one file using [symbols](https://github.com/webrouse/n-sandbox/wiki/Icons#svg-symbols) - [read more](https://github.com/webrouse/n-sandbox/wiki/Icons#gulp-task-svg-compilation).
+
+![output: gulp compile-icons](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/icons.png)
 
 #### `gulp favicon`
 
