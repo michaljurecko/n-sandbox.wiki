@@ -178,7 +178,9 @@ The `svg-icon-inline` function can embed an SVG icon directly into CSS.
 
 You can also change `fill` and `stroke` of icon ([it cannot be set in CSS](https://stackoverflow.com/questions/21509982/change-svg-fill-color-in-before-or-after-css)).
 
-The function definition is inserted before the *entrypoint* code. **Read more in [Icons: SVG in CSS](https://github.com/webrouse/n-sandbox/wiki/Icons#inline-svg-in-css).**
+The function definition is inserted before the *entrypoint* code.
+
+**Read more in [Icons: SVG in CSS](https://github.com/webrouse/n-sandbox/wiki/Icons#inline-svg-in-css).**
 
 #### Example usage
 
