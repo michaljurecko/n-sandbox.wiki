@@ -1,5 +1,13 @@
 ## Introduction
 
+Icons are a common part of websites.
+
+There are two main approaches:
+* **[Icon fonts](https://www.sitepoint.com/introduction-icon-fonts-font-awesome-icomoon/)** like [FontAwesome](http://fontawesome.io/icons/).
+  * Icon is one character from the icon font.
+  * In HTML is used a empty tag styled with CSS, eg. `<i class="icon icon-car"></i>`.
+  * In CSS pseudo-element is set `font-family` and specific character in `content`.
+
 **Read more**
 * [Seriously, Don’t Use Icon Fonts](https://cloudfour.com/thinks/seriously-dont-use-icon-fonts/)
 
