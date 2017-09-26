@@ -172,7 +172,7 @@ const config = {
 }
 ```
 
-### SASS helper for embedding SVG icons
+### SASS function for embedding SVG icons
 
 The `svg-icon-inline` function can embed an SVG icon directly into CSS.
 
