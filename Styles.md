@@ -180,7 +180,7 @@ You can also change `fill` and `stroke` of icon ([it cannot be set in CSS](https
 
 The function definition is inserted before the *entrypoint* code.
 
-**Read more in [Icons: SVG in CSS](https://github.com/webrouse/n-sandbox/wiki/Icons#inline-svg-in-css).**
+**Read more in [Icons: Inline SVG in CSS](https://github.com/webrouse/n-sandbox/wiki/Icons#inline-svg-in-css).**
 
 #### Example usage
 
