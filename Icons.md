@@ -120,7 +120,7 @@ Output:
 
 SVG can be embedded as content in a pseudo element `::before` or `::after`.
 
-It's useful if you cannot insert SVG icon [directly into HTML code](#svg-symbols).
+It's useful if you cannot insert SVG icon directly into HTML code using [symbols](#svg-symbols).
 
 **Example usage**
 
