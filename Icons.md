@@ -1,3 +1,8 @@
+## Introduction
+
+**Read more**
+* [Seriously, Don’t Use Icon Fonts](https://cloudfour.com/thinks/seriously-dont-use-icon-fonts/)
+
 ## SVG symbols
 
 SVG images can be merged together to one file using [SVG symbols](https://css-tricks.com/svg-symbol-good-choice-icons/) (`<symbol>` tag).
