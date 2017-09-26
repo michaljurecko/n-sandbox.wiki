@@ -47,11 +47,11 @@ For compilation is used [svg-sprite](https://github.com/jkphl/svg-sprite) librar
 
 #### Configuration
 
-* **iconsGlobs** *(array)*
+* **iconsGlobs** *(array)*  
   Paths to SVG icons.
-* **iconsOutput** *(string)*
+* **iconsOutput** *(string)*  
   Output path for generated files.
-* **iconsList** *(array)*
+* **iconsList** *(array)*  
   List of used icons. Array of filenames without the `.svg` extension.
 
 
