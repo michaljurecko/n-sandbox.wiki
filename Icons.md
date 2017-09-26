@@ -45,6 +45,8 @@ Gulp task `icons` compiles individual SVG icons to one SVG file using [symbols](
 
 For compilation is used [svg-sprite](https://github.com/jkphl/svg-sprite) library using [symbol mode](https://github.com/jkphl/svg-sprite/blob/master/docs/configuration.md#defs--symbol-mode).
 
+![output: gulp compile-icons](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/icons.png)
+
 #### Configuration
 
 * **iconsGlobs** *(array)*  
