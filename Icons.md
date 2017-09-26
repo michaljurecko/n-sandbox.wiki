@@ -7,7 +7,7 @@ Icons are a common part of websites. There are two main approaches:
   * The icon may be styled in CSS as other characters.
 * **[Svg icons](https://css-tricks.com/using-svg/)**
   * There are several approaches: [symbols](http://tutorials.jenkov.com/svg/symbol-element.html), [fragment identifiers](https://css-tricks.com/svg-fragment-identifiers-work/), [inline SVG in CSS](https://ricostacruz.com/til/inline-svg-in-css), ...
-  * The icon may be styled in CSS even **per partes** (SVG in HTML).
+  * The icon may be styled in CSS even **per partes** (SVG directly in HTML).
 
 This project prefers [SVG symbols](#svg-symbols) and secondary uses [Inline SVG in CSS](#inline-svg-in-css).
 
