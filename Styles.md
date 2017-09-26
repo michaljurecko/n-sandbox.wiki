@@ -193,6 +193,10 @@ SCSS code:
     $fill: blue;   // optional
     $stroke: gray; // optional
     content: svg-icon-inline("check", $fill, $stroke);
+    // OR as background
+    // content: ' ';
+    // background-image: svg-icon-inline("check", $fill, $stroke);
+    // background-size: 100% 100%;
   }
 }
 ```
