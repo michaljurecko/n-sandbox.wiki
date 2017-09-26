@@ -11,7 +11,7 @@ Icons are a common part of websites. There are two main approaches:
 
 This project uses primary [SVG symbols](#svg-symbols) and secondary [Inline SVG in CSS](#inline-svg-in-css).
 
-**If you'd rather use icon font see separate page: [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font).**
+**See [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font) page if you'd rather use icon font.**
 
 **Read more**
 * [Seriously, Don’t Use Icon Fonts](https://cloudfour.com/thinks/seriously-dont-use-icon-fonts/)
