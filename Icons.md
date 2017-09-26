@@ -39,7 +39,18 @@ These symbols can be **independently used and [CSS styled](https://tympanus.net/
 
 SVG symbol is referenced in HTML code using `<svg><use.../></svg>`.
 
-### SVG compilation
+### Gulp task (SVG compilation)
+
+Gulp task `icons` compiles individual SVG icons to one SVG file using symbols.
+
+#### Configuration
+
+* **iconsGlobs** *(array)*
+  Paths to SVG icons.
+* **iconsOutput** *(string)*
+  Output path for generated files.
+* **iconsList** *(array)*
+  List of used icons. Array of filenames without the `.svg` extension.
 
 
 
