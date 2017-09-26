@@ -39,13 +39,13 @@ These symbols can be **independently used and [CSS styled](https://tympanus.net/
 
 SVG symbol is referenced in HTML code using `<svg><use.../></svg>`.
 
-## Gulp task (SVG compilation)
+### Gulp task (SVG compilation)
 
 Gulp task `icons` compiles individual SVG icons to one SVG file using [symbols](https://github.com/webrouse/n-sandbox/wiki/Icons#svg-symbols).
 
 For compilation is used [svg-sprite](https://github.com/jkphl/svg-sprite) library in [symbol mode](https://github.com/jkphl/svg-sprite/blob/master/docs/configuration.md#defs--symbol-mode).
 
-### Configuration
+#### Configuration
 
 * **iconsGlobs** *(array)*  
   Paths to SVG icons.
