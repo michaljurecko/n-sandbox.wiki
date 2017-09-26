@@ -15,6 +15,12 @@ See [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font) page if yo
 
 **Read more**
 * [Seriously, Don’t Use Icon Fonts](https://cloudfour.com/thinks/seriously-dont-use-icon-fonts/)
+* [Inline SVG vs Icon Fonts](https://css-tricks.com/icon-fonts-vs-svg)
+* [Align SVG Icons to Text and Say Goodbye to Font Icons](https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4)
+* [SVG 'symbol' a Good Choice for Icons](https://css-tricks.com/svg-symbol-good-choice-icons)
+* [Using an external SVG sprite from HTML](https://fvsch.com/code/svg-icons/symbol-sprite)
+* [Svg4everybody](https://github.com/jonathantneal/svg4everybody)
+* [Can you use both internal and external SVG sprites in icon systems?](http://andrewdc.com/svg-icon-system-wtfs/)
 
 ## SVG symbols
 
@@ -81,7 +87,7 @@ Output:
 * Faster, there is no need to load an external file.
 * Shorter code (without an URL).
 * Can be [styled using CSS](https://tympanus.net/codrops/2015/07/16/styling-svg-use-content-css/) (even parts).
-* Widely supported in browsers.
+* [Widely supported in browsers](http://caniuse.com/#feat=svg-html5).
 
 ### External reference
 
@@ -150,27 +156,12 @@ Output CSS code:
 }
 ```
 
+**Read more**
+* [Coloring SVGs in CSS Background Images](https://codepen.io/noahblon/post/coloring-svgs-in-css-background-images)
+* [Optimizing SVGs in data URIs](https://codepen.io/tigt/post/optimizing-svgs-in-data-uris)
+
 
 ## Other methods
 
 * [SVG fragment identifiers](http://caniuse.com/#feat=svg-fragment) `<img src="views.svg#check">`. It isn't supported in the Safari.
 * See other [output modes](https://github.com/jkphl/svg-sprite/blob/master/docs/configuration.md#output-modes) in [svg-sprite](https://github.com/jkphl/svg-sprite) library, only `«symbol»` mode is used in this project. 
-
-##x
-
-* [Icon font](https://github.com/webrouse/n-sandbox/wiki/Icon-font)
-
-SVG browsers support:
-* [Inline SVG in HTML5](http://caniuse.com/#feat=svg-html5)
-* [SVG in CSS backgrounds](http://caniuse.com/#feat=svg-css)
-
-**Read more**
-* [Align SVG Icons to Text and Say Goodbye to Font Icons](https://blog.prototypr.io/align-svg-icons-to-text-and-say-goodbye-to-font-icons-d44b3d7b26b4)
-* [Inline SVG vs Icon Fonts](https://css-tricks.com/icon-fonts-vs-svg)
-* [SVG 'symbol' a Good Choice for Icons](https://css-tricks.com/svg-symbol-good-choice-icons)
-* [Coloring SVGs in CSS Background Images](https://codepen.io/noahblon/post/coloring-svgs-in-css-background-images)
-* [Using an external SVG sprite from HTML](https://fvsch.com/code/svg-icons/symbol-sprite)
-* [Svg4everybody](https://github.com/jonathantneal/svg4everybody)
-* [Can you use both internal and external SVG sprites in icon systems?](http://andrewdc.com/svg-icon-system-wtfs/)
-* [Optimizing SVGs in data URIs](https://codepen.io/tigt/post/optimizing-svgs-in-data-uris)
-* [gulp-svg-symbols](https://github.com/Hiswe/gulp-svg-symbols)
