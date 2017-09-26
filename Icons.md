@@ -41,7 +41,9 @@ SVG symbol is referenced in HTML code using `<svg><use.../></svg>`.
 
 ### Gulp task (SVG compilation)
 
-Gulp task `icons` compiles individual SVG icons to one SVG file using symbols.
+Gulp task `icons` compiles individual SVG icons to one SVG file using [symbols](https://github.com/webrouse/n-sandbox/wiki/Icons#svg-symbols).
+
+The [svg-sprite](https://github.com/jkphl/svg-sprite) library (in mode [symbol mode](https://github.com/jkphl/svg-sprite/blob/master/docs/configuration.md#defs--symbol-mode)) is used for compilation.
 
 #### Configuration
 
