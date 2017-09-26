@@ -122,6 +122,7 @@ SVG can be embedded as content in a pseudo element `::before` or `::after`.
 
 It's useful if you cannot insert SVG icon directly into HTML code using [symbols](#svg-symbols).
 
+You can also change `fill` and `stroke` of icon ([it cannot be set in CSS](https://stackoverflow.com/questions/21509982/change-svg-fill-color-in-before-or-after-css)).
 
 **Example usage**
 
