@@ -12,15 +12,19 @@ Source maps are disabled in `--production` mode to keep your source codes secret
 
 ## Usage in browsers
 
-**Debug source SCSS rules**
+Source-mapping in the browsers is enabled by default (check for sure).
+
+Sometimes it's needed to reload the page after opening the debugger.
+
+### Debug source SCSS rules
 
 ![sourcemap SCSS](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/sourcemap-scss.png)
 
-**Debug source JavaScript (ES6+)**
+### Debug source JavaScript (ES6+)
 
 ![sourcemap JS](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/sourcemap-js.png)
 
-**You can set breakpoints in the source code**
+### Set breakpoints in the source code
 
 ![sourcemap JS](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/sourcemap-js2.png)
 
