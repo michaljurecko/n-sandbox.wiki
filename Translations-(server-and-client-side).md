@@ -7,3 +7,5 @@ Read [documentation](https://github.com/Kdyby/Translation/blob/master/docs/en/in
 ## Client side
 
 The client side uses [BazingaTranslator](https://github.com/willdurand/BazingaJsTranslationBundle/blob/master/Resources/js/translator.js) that is compatible with Kdyby/Translation.
+
+Read more in [Scripts: Locales extraction](https://github.com/webrouse/n-sandbox/wiki/Scripts#locales-extraction).
