@@ -8,4 +8,4 @@ Append `--fix` flag  to automatically fix issues.
 
 **How does it work?**
 * Configuration is stored in [coding-standard.neon](https://github.com/webrouse/n-sandbox/blob/master/coding-standard.neon).
-* Rules are from [nette/coding-standard](https://github.com/nette/coding-standard) (3k+ stars).
+* Rules are from [nette/coding-standard](https://github.com/nette/coding-standard) repository.
