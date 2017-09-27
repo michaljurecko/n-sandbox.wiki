@@ -20,7 +20,7 @@ Source maps are disabled in `--production` mode to keep your source codes secret
 
 ![sourcemap JS](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/sourcemap-js.png)
 
-**Xou can set breakpoints in the source code**
+**You can set breakpoints in the source code**
 
 ![sourcemap JS](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/sourcemap-js2.png)
 
