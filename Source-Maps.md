@@ -4,7 +4,7 @@
 
 It's used to debug JS and CSS code in browsers.
 
-The browser uses the compiled code, but the developer sees and debugs the source code.
+Browser uses the compiled code, but the developer sees and debugs the source code.
 
 **Source maps are generated for all scripts and styles using [gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps).**
 
