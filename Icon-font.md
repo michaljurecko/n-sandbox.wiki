@@ -1,12 +1,10 @@
-* [Introduction](#introduction)
-  * [Icon font](icon-font)
-  * [Direct use of SVG icons](direct-use-of-svg-icons)
-
 ## Introduction
 
-### Icon font
+This project prefers [SVG symbols](https://github.com/webrouse/n-sandbox/wiki/Icons#svg-symbols) to draw icons. Secondary is used [Inline SVG in CSS](https://github.com/webrouse/n-sandbox/wiki/Icons#inline-svg-in-css).
 
-### Direct use of SVG icons
+This page describes how to integrate drawing icons with **icon font**. 
+
+Icon font method is still widely used, but it is receding.
 
 ## Add icon font support
 
