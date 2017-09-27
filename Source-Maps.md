@@ -6,7 +6,7 @@ It's used to debug JS and CSS code in browsers.
 
 Browsers use the compiled code, but the developer sees and debugs the source code.
 
-**Source maps are generated for all scripts and styles using [gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps).**
+**In this project are source maps generated for all scripts and styles using [gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps).**
 
 Source maps are disabled in `--production` mode to keep your source codes secret.
 
