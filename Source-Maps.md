@@ -10,9 +10,17 @@ Browser uses the compiled code, but the developer sees and debugs the source cod
 
 Source maps are disabled in `--production` mode to keep your source codes secret.
 
+## Usage in browsers
+
+**Debug source SCSS rules**
+
 ![sourcemap SCSS](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/sourcemap-scss.png)
 
+**Debug source JavaScript (ES6+)**
+
 ![sourcemap JS](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/sourcemap-js.png)
+
+**Xou can set breakpoints in the source code**
 
 ![sourcemap JS](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/sourcemap-js2.png)
 
