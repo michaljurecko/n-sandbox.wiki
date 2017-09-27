@@ -1,3 +1,12 @@
+* [Introduction](#introduction)
+* [SVG symbols](#svg-symbols)
+  * [Gulp task (SVG compilation)](#gulp-task-svg-compilation)
+* [Using SVG symbols in HTML](using-svg-symbols-in-html) 
+  * [Internal reference (preferable)](#internal-reference-preferable)
+  * [External reference](#external-reference)
+* [Inline SVG in CSS](#inline-svg-in-css)
+* [Other methods](#other-methods)
+
 ## Introduction
 
 Icons are a common part of websites. There are two main approaches:
