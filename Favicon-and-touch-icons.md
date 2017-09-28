@@ -9,13 +9,27 @@
 
 ### Which icons are needed?
 
-There are various generators ([online](https://realfavicongenerator.net/)/[offline](https://www.npmjs.com/package/gulp-favicons)) that allow you to generate a large number of icons for different platforms.
+There are various generators ([online](https://realfavicongenerator.net/)/[offline](https://www.npmjs.com/package/gulp-favicons)) that can generate a large number of icons for different platforms.
 
-**A common website (or application) probably needs a lot less icons:**
-  * `favicon.ico` 
-    * in document root, [useful for non-HTML content](https://stackoverflow.com/questions/21359342/is-putting-your-favicon-ico-file-in-a-non-root-path-a-bad-idea)
-    * referenced with  `<!--[if IE]><link rel="shortcut icon" ...` for [IE < 11](https://stackoverflow.com/questions/16943609/which-versions-of-ie-support-png-favicons)
-  * `favicon.png` 
-    * referenced with `<link rel="icon" type="image/png" ...` for normal browsers
+A wide range of icons and platforms is usually unnecessary.
 
-Gulp task `favicon` generates favicon and touch icons from 
+**Icons needed for a common website (or application):**
+  * **`favicon.ico`**
+    * A set of `16x16`, `32x32` and `48x48` sizes in one file.
+    * Stored in document root, [useful for non-HTML content](https://stackoverflow.com/questions/21359342/is-putting-your-favicon-ico-file-in-a-non-root-path-a-bad-idea).
+    * Referenced in HTML with  `<!--[if IE]><link rel="shortcut icon" ...` for [IE < 11](https://stackoverflow.com/questions/16943609/which-versions-of-ie-support-png-favicons).
+  * **`favicon.png`**
+    * Referenced in HTML with `<link rel="icon" type="image/png" ...` for normal browsers.
+    * Size `192x192` is enough for all uses.
+  * **`apple.png`**
+    * Referenced in HTML with `<link rel="apple-touch-icon" ...` for touch devices.
+    * One high-resolution icon `180x180`, [this is how Apple does it](http://www.apple.com/apple-touch-icon.png).
+    * Devices with smaller screens automatically resize the icon.
+
+**Windows tile icons (pinned website):**
+  * You probably won't need it. Will be it useful for your users?
+  * [gulp-favicons](https://www.npmjs.com/package/gulp-favicons) can be used to generate `browserconfig.xml` and icon set.
+
+## Gulp task
+
+Task `favicon` generates favicons and touch icon from one SVG file.
