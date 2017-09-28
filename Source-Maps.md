@@ -12,7 +12,7 @@ Source maps are disabled in `--production` mode to keep your source codes secret
 
 ## Usage in browsers
 
-Source-mapping in the browsers is enabled by default (check for sure).
+Source-mapping is in the browsers enabled by default (check for sure).
 
 Sometimes it's needed to reload the page after opening the debugger.
 
