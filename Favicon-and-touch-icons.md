@@ -54,7 +54,7 @@ Example of HTML output:
 
 ## Gulp task
 
-Task `favicon` generates favicons and touch icon from the source SVG icon [resources/graphic/favicon.svg](https://github.com/webrouse/n-sandbox/blob/master/resources/graphic/favicon.svg)
+Task `favicon` generates favicons and touch icon from the [source SVG icon](https://github.com/webrouse/n-sandbox/blob/master/resources/graphic/favicon.svg).
 
 ### Configuration
 
