@@ -11,6 +11,7 @@ Welcome to the n-sandbox wiki!
 * [Source Maps](https://github.com/webrouse/n-sandbox/wiki/Source-Maps)
 * [PHP coding standards](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards)
 * [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side))
+* [Logs](https://github.com/webrouse/n-sandbox/wiki/Logs)
 * [Favicon and touch icons](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons)
 * [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync)
 * [Flashes (Nittro)](https://github.com/webrouse/n-sandbox/wiki/Flashes)
