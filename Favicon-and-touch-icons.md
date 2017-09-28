@@ -16,7 +16,7 @@ A wide range of icons and platforms is usually unnecessary.
 **Icons needed for a common website (or application):**
   * **`favicon.ico`**
     * A set of `16x16`, `32x32` and `48x48` sizes in one file.
-    * Stored in document root, [useful for non-HTML content](https://stackoverflow.com/questions/21359342/is-putting-your-favicon-ico-file-in-a-non-root-path-a-bad-idea).
+    * Stored in document root, default location, [useful for non-HTML content](https://stackoverflow.com/questions/21359342/is-putting-your-favicon-ico-file-in-a-non-root-path-a-bad-idea).
     * Referenced in HTML with  `<!--[if IE]><link rel="shortcut icon" ...` for [IE < 11](https://stackoverflow.com/questions/16943609/which-versions-of-ie-support-png-favicons).
   * **`favicon.png`**
     * Referenced in HTML with `<link rel="icon" type="image/png" ...` for normal browsers.
