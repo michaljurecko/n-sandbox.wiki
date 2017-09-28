@@ -91,7 +91,6 @@ Template:
 ```latte
 {* app/modules/Front/templates/@layout.latte *}
 
-{cache "assets-$locale", if => !$debugMode}
 <!-- Icons -->
 <!--[if IE]><link rel="shortcut icon" href="{asset build/favicon/favicon.ico}"><![endif]-->
 <link rel="icon" type="image/png" href="{asset build/favicon/favicon.png}">
@@ -101,7 +100,6 @@ Template:
 <link rel="stylesheet" href="{asset build/css/app.css}">
 <script src="{asset build/js/app.js}" defer></script>
 <script src="{asset build/js/locales/$locale.js}" defer></script>
-{/cache}
 ```
 
 Example of HTML output:
