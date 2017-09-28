@@ -32,20 +32,7 @@ Less is more in this case. A few files can cover all common cases.
   * You probably won't need it. Will be it useful for your users?
   * [gulp-favicons](https://www.npmjs.com/package/gulp-favicons) can be used to generate `browserconfig.xml` and icon set.
 
-## Gulp task
-
-Task `favicon` generates favicons and touch icon from the source SVG icon [resources/graphic/favicon.svg](https://github.com/webrouse/n-sandbox/blob/master/resources/graphic/favicon.svg)
-
-### Configuration
-
-* **faviconPath** *(string)*  
-  The path to the source SVG icon.  
-  Default: `./resources/graphic/favicon.svg`
-* **faviconOutput** *(string)*  
-  Output path.  
-  Default: `favicon/*`
-
-## References in HTML
+### References in HTML
 
 Template:
 ```latte
@@ -64,3 +51,16 @@ Example of HTML output:
 <link rel="icon" type="image/png" href="/build/favicon/favicon.7e15c133a3.png">
 <link rel="apple-touch-icon" href="/build/favicon/apple.05955644a5.png">
 ```
+
+## Gulp task
+
+Task `favicon` generates favicons and touch icon from the source SVG icon [resources/graphic/favicon.svg](https://github.com/webrouse/n-sandbox/blob/master/resources/graphic/favicon.svg)
+
+### Configuration
+
+* **faviconPath** *(string)*  
+  The path to the source SVG icon.  
+  Default: `./resources/graphic/favicon.svg`
+* **faviconOutput** *(string)*  
+  Output path.  
+  Default: `favicon/*`
