@@ -2,9 +2,13 @@
 
 Flash messages are implemented in [Nette](https://nette.org) ([Presenters: Flash messages](https://doc.nette.org/en/2.4/presenters#toc-flash-messages)).
 
-On client side is used [Nittro](https://github.com/nittro/nittro) ([Nittro: Flash-messages](https://github.com/nittro/nittro/wiki/Flash-messages)).
+On client side is used [Nittro](https://github.com/nittro/nittro) ([Nittro: Flash messages](https://github.com/nittro/nittro/wiki/Flash-messages)).
 
 Styles are defined in [_flashes.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/components/_flashes.scss) (and in [_variables.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/abstracts/_variables.scss)).
+
+SVG icons are embedded in CSS using [svg-icon-inline](https://github.com/webrouse/n-sandbox/wiki/Styles#sass-function-for-embedding-svg-icons) function.
+
+**Client and server side messages have uniform look and behavior.**
 
 ## Examples
 
