@@ -14,6 +14,8 @@ Browsersync server starts with Gulp task `serve`.
 
 Task includes [default](https://github.com/webrouse/n-sandbox/wiki/Gulp#gulp-or-gulp-default) and [watch](https://github.com/webrouse/n-sandbox/wiki/Gulp#gulp-watch) tasks.
 
+**Browsersync proxy all request to [build-in PHP server](http://php.net/manual/en/features.commandline.webserver.php) (port `8000`).**
+
 After running, Browsersync lists the application URLs: 
 * on local machine, eg. `http://localhost:3000`
 * on the local network, eg. `http://192.168.1.12:3000`
