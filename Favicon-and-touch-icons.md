@@ -17,12 +17,12 @@ A wide range of icons and platforms is usually unnecessary.
   * **`favicon.ico`**
     * A set of `16x16`, `32x32` and `48x48` sizes in one file.
     * Stored in document root, default location, [useful for non-HTML content](https://stackoverflow.com/questions/21359342/is-putting-your-favicon-ico-file-in-a-non-root-path-a-bad-idea).
-    * Referenced in HTML with  `<!--[if IE]><link rel="shortcut icon" ...` for [IE < 11](https://stackoverflow.com/questions/16943609/which-versions-of-ie-support-png-favicons).
+    * Referenced in HTML with  `<!--[if IE]><link rel="shortcut icon" ` for [IE < 11](https://stackoverflow.com/questions/16943609/which-versions-of-ie-support-png-favicons).
   * **`favicon.png`**
-    * Referenced in HTML with `<link rel="icon" type="image/png" ...` for normal browsers.
+    * Referenced in HTML with `<link rel="icon" type="image/png" ` for normal browsers.
     * Size `192x192` is enough for all uses.
   * **`apple.png`**
-    * Referenced in HTML with `<link rel="apple-touch-icon" ...` for touch devices.
+    * Referenced in HTML with `<link rel="apple-touch-icon" ` for touch devices.
     * One high-resolution icon `180x180`, [this is how Apple does it](http://www.apple.com/apple-touch-icon.png).
     * Devices with smaller screens automatically resize the icon.
 
