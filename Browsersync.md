@@ -14,9 +14,9 @@ Browsersync server starts with Gulp task `serve`.
 
 Task includes [default](https://github.com/webrouse/n-sandbox/wiki/Gulp#gulp-or-gulp-default) and [watch](https://github.com/webrouse/n-sandbox/wiki/Gulp#gulp-watch) tasks.
 
-After start, task lists application url (port `3000`) and url for Browsersync UI (port `3002`).
-
-Browsersync server is available on `localhost` and on the local network.
+After running, Browsersync lists the application URLs: 
+* on local machine, eg. `http://localhost:3000`
+* on the local network, eg. `http://192.168.1.12:3000`
 
 ## Browsersync UI
 
