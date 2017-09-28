@@ -24,7 +24,7 @@ Sometimes you need to reload the page after opening the debugger.
 
 ![sourcemap JS](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/sourcemap-js.png)
 
-### Breakpoints in the source code
+### Breakpoints in the original source code
 
 ![sourcemap JS](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/sourcemap-js2.png)
 
