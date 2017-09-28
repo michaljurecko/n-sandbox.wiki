@@ -1,6 +1,6 @@
 Welcome to the n-sandbox wiki!
 
-**[Tutorial](https://github.com/webrouse/n-sandbox/wiki/Tutorial)**
+**Start here: [Tutorial](https://github.com/webrouse/n-sandbox/wiki/Tutorial)**
 
 **How does it work?**
 * [Directory structure](https://github.com/webrouse/n-sandbox/wiki/Directory-structure)
