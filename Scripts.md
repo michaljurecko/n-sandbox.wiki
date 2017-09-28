@@ -6,7 +6,7 @@
   * [Rollup & node modules](#rollup--node-modules)
 * [Gulp task](#gulp-task)
   * [Configuration](#configuration)
-* [Translation in JavaScript](#translation-in-javascript)
+  * [Translation in JavaScript](#translation-in-javascript)
 
 ## Introduction
 [ECMAScript](https://stackoverflow.com/questions/4269150/what-is-ecmascript) (ES) is JavaScript standard followed by [implementations](https://en.wikipedia.org/wiki/List_of_ECMAScript_engines) in specific browsers. 
@@ -248,9 +248,9 @@ Generated file `www/build/js/C.e5857826b1.js` contains:
 2. content of `node_modules/underscore/underscore.min.js`
 3. output of `resources/scripts/bootstrap.js` compiled with Rollup
 
-## Translation in JavaScript
+### Translation in JavaScript
 
-Task `compile-scripts` extracts used translation messages from scripts compiled with Rollup.
+Task `compile-scripts` also extracts used translation messages from Rollup output.
 
 List of used messages and resources (in `neon` format) are then transformed to JavaScript resources.
 
