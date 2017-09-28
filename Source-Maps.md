@@ -14,7 +14,7 @@ Source maps are disabled in `--production` mode to keep your source codes secret
 
 Source-mapping is in the browsers enabled by default (check for sure).
 
-Sometimes it's needed to reload the page after opening the debugger.
+Sometimes you need to reload the page after opening the debugger.
 
 ### SCSS styles
 
