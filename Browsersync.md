@@ -8,4 +8,10 @@ Browsersync is used also to reload browsers on asset change.
 
 ![output: gulp serve](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/serve.png)
 
+## Browsersync UI
+
+Browsersync UI is accessible on a port listed in console (usually `3002`).
+
+It has many features: remote debug, network throttling, sync options, ...
+
 ![output: gulp serve](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/browsersync-ui.png)
