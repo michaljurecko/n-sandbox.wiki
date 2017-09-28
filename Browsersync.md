@@ -6,6 +6,8 @@ Scroll and click actions are mirrored between browsers on all devices.
 
 Browsersync is also used to reload browsers on asset change / recompilation.
 
+See more in [Browsersync demo video](https://www.youtube.com/watch?v=907K7nqYesg)
+
 ## Gulp task
 
 Browsersync server starts with Gulp task `serve`.
