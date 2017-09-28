@@ -1,6 +1,6 @@
 ## Introduction
 
-Trasnlation resources use [neon](https://ne-on.org/) format and are stored in [resources/translations](https://github.com/webrouse/n-sandbox/tree/master/resources/translations).
+Translation resources use [neon](https://ne-on.org/) format and are stored in [resources/translations](https://github.com/webrouse/n-sandbox/tree/master/resources/translations).
 
 ## Server side
 
