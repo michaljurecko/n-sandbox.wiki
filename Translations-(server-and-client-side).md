@@ -80,3 +80,17 @@ Hello John
 There is one apple
 There are 10 apples
 ```
+
+## Missing translation key
+
+**Server side**
+
+Missing translations for keys in PHP code appear in Tracy bar.
+
+![missing key client](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/missing-key-server.png)
+
+**Client side**
+
+Missing translations for keys in JS code appear in console.
+
+![missing key client](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/missing-key-client.png)
