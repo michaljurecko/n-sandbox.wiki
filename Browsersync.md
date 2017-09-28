@@ -4,7 +4,7 @@
 
 Scroll and click actions are mirrored between browsers on all devices.
 
-Browsersync is used also to reload browsers on asset change / recompilation.
+Browsersync is also used to reload browsers on asset change / recompilation.
 
 ## Gulp task
 
