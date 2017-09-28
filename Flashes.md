@@ -1,8 +1,12 @@
+## Introduction
+
+## Usage
+
+## Examples
+
 **Example with disabled or not working JavaScript**
 
 ![Flashes - disabled JavaScript](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/flashes-nojs.png)
-
-----------------------------------------------
 
 **Example with enabled and working JavaScript**
 
