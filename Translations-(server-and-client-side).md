@@ -38,7 +38,7 @@ Default `['translator', 't']`.
 
 ### Example
 
-English resource, `translations/en/messages.en.neon`:
+English `messages` resource, `translations/en/messages.en.neon`:
 ```yaml
 app:
     started: Application successfully launched.
