@@ -35,3 +35,12 @@ A wide range of icons and platforms is usually unnecessary.
 ## Gulp task
 
 Task `favicon` generates favicons and touch icon from one SVG file.
+
+### Configuration
+
+* **faviconPath** *(string)*  
+  The path to the source SVG icon.  
+  Default: `./resources/graphic/favicon.svg`
+* **faviconOutput** *(string)*  
+  Output path.  
+  Default: `favicon/*`
