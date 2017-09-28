@@ -7,7 +7,7 @@
 * [Apple touch icon](https://realfavicongenerator.net/blog/apple-touch-icon-the-good-the-bad-the-ugly/)
   * Icon for Apple devices.
   * Often supported by other manufacturers (Android, smart TVs, ...).
-* [Icon for Windows tiles](https://www.hanselman.com/blog/MakeAWindows81PinnedLiveTileForYOURWebsiteInMinutes.aspx)
+* [Icon for Windows tiles (Metro UI)](https://www.hanselman.com/blog/MakeAWindows81PinnedLiveTileForYOURWebsiteInMinutes.aspx)
 
 ### Which icons are needed?
 
