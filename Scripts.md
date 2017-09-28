@@ -6,7 +6,7 @@
   * [Rollup & node modules](#rollup--node-modules)
 * [Gulp task](#gulp-task)
   * [Configuration](#configuration)
-* [Locales extraction](#locales-extraction)
+* [Translations in JavaScript](#translations-in-javascript)
   * [Configuration](#configuration-1)
   * [Example](#example)
 
@@ -250,7 +250,7 @@ Generated file `www/build/js/C.e5857826b1.js` contains:
 2. content of `node_modules/underscore/underscore.min.js`
 3. output of `resources/scripts/bootstrap.js` compiled with Rollup
 
-## Locales extraction
+## Translations in JavaScript
 
 Task `compile-scripts` extracts used translation messages from scripts compiled with Rollup.
 
