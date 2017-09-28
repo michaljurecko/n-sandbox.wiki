@@ -254,10 +254,6 @@ Generated file `www/build/js/C.e5857826b1.js` contains:
 
 Task `compile-scripts` extracts used translation messages from scripts compiled with Rollup.
 
-List of used messages and locales (in `neon` format) are then transformed to JavaScript locales.
-
-**Translator calls are searched only in the Rollup output, not in the `libs`.**
-
-On client side is used [BazingaTranslator](https://github.com/willdurand/BazingaJsTranslationBundle/blob/master/Resources/js/translator.js) that is compatible with [Kdyby/Translation](https://github.com/Kdyby/Translation).
+List of used messages and resources (in `neon` format) are then transformed to JavaScript resources.
 
 **Read more in [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side)) page.**
