@@ -13,7 +13,7 @@
 
 There are various [online](https://realfavicongenerator.net/) / [offline](https://www.npmjs.com/package/gulp-favicons) icons generators.
 
-A large number of icons and platforms is usually unnecessary.
+Less is more in this case. A few files can cover all common cases.
 
 **Icons needed for a common website (or application)**
   * **`favicon.ico`**
