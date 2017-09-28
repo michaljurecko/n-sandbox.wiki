@@ -1,6 +1,6 @@
 ## Introduction
 
-[Browsersync](https://www.browsersync.io/) is useful to synchronised manual browser testing.
+**[Browsersync](https://www.browsersync.io/) is very useful to synchronised manual browser testing.**
 
 Scroll and click actions are mirrored between browsers on all devices.
 
