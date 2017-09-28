@@ -1,6 +1,6 @@
 ## Introduction
 
-Flash messages are implemented in [Nette](https://nette.org) ([Presenters: Flash messages](https://doc.nette.org/en/2.4/presenters#toc-flash-messages)).
+Flash messages are part of [Nette](https://nette.org) ([Presenters: Flash messages](https://doc.nette.org/en/2.4/presenters#toc-flash-messages)).
 
 On client side is used [Nittro](https://github.com/nittro/nittro) ([Nittro: Flash messages](https://github.com/nittro/nittro/wiki/Flash-messages)).
 
