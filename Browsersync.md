@@ -18,6 +18,13 @@ After running, Browsersync lists the application URLs:
 * on local machine, eg. `http://localhost:3000`
 * on the local network, eg. `http://192.168.1.12:3000`
 
+On asset change, [gulp-watch](https://www.npmjs.com/package/gulp-watch) recompiles assets and [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) reloads browsers.
+
+If an error occurs, you will be notified:
+* in console
+* in your desktop via [node-notifier](https://www.npmjs.com/package/node-notifier)
+* in the browsers via [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync)
+
 ## Browsersync UI
 
 Browsersync UI is accessible on a port listed in console (usually `3002`).
