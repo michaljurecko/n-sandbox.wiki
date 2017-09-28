@@ -20,21 +20,17 @@ List of used messages and resources (in `neon` format) are transformed to JavaSc
 
 **Translator calls are searched only in the Rollup output, not in the `libs`.**
 
-On client side is used [BazingaTranslator](https://github.com/willdurand/BazingaJsTranslationBundle/blob/master/Resources/js/translator.js) that is compatible with [Kdyby/Translation](https://github.com/Kdyby/Translation).
-
-**For more information, see:**
-* `LocalizationPlugin` in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js)
-* page [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side))
+This feature is provided with `LocalizationPlugin` in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js)
 
 ### Configuration
 
-* **localeGlobs** *(string or array)*  
-Location of locales in `neon` format for each language.  
-Default `resources/locales/*/*.*.neon`.
+* **translationsGlobs** *(string or array)*  
+Location of translation resources in `neon` format for each language.  
+Default `resources/translations/*/*.*.neon`.
 
-* **localeOutput** *(string)*  
-Output for JavaScript locales.  
-Default `js/locales/*`.
+* **translationsOutput** *(string)*  
+Output for JavaScript translation resources.  
+Default `js/translations/*`.
 
 * **translatorVars** *(string)*  
 Allowed names of translator variables for message extraction.  
@@ -42,7 +38,7 @@ Default `['translator', 't']`.
 
 ### Example
 
-Locale, `locales/en/messages.en.neon`:
+English resource, `translations/en/messages.en.neon`:
 ```yaml
 app:
     started: Application successfully launched.
