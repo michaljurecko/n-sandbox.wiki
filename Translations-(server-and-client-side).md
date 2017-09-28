@@ -6,6 +6,8 @@ Translation resources use [neon](https://ne-on.org/) format and are stored in [r
 
 The server side uses [Kdyby/Translation](https://github.com/Kdyby/Translation).
 
+Configuration is stored in [app/config/extensions/translation.neon](https://github.com/webrouse/n-sandbox/blob/master/app/config/extensions/translation.neon).
+
 Read [documentation](https://github.com/Kdyby/Translation/blob/master/docs/en/index.md) for more information.
 
 ## Client side
