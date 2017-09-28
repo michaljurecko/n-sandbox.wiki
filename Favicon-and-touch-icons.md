@@ -56,6 +56,8 @@ Example of HTML output:
 
 Task `favicon` generates favicons and touch icon from the [source SVG icon](https://github.com/webrouse/n-sandbox/blob/master/resources/graphic/favicon.svg).
 
+![output: gulp favicon](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/favicon.png)
+
 ### Configuration
 
 * **faviconPath** *(string)*  
