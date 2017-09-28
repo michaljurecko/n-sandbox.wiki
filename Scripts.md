@@ -6,7 +6,7 @@
   * [Rollup & node modules](#rollup--node-modules)
 * [Gulp task](#gulp-task)
   * [Configuration](#configuration)
-* [Translations in JavaScript](#translations-in-javascript)
+* [Translation in JavaScript](#translation-in-javascript)
   * [Configuration](#configuration-1)
   * [Example](#example)
 
@@ -250,7 +250,7 @@ Generated file `www/build/js/C.e5857826b1.js` contains:
 2. content of `node_modules/underscore/underscore.min.js`
 3. output of `resources/scripts/bootstrap.js` compiled with Rollup
 
-## Translations in JavaScript
+## Translation in JavaScript
 
 Task `compile-scripts` extracts used translation messages from scripts compiled with Rollup.
 
@@ -260,65 +260,4 @@ List of used messages and locales (in `neon` format) are then transformed to Jav
 
 On client side is used [BazingaTranslator](https://github.com/willdurand/BazingaJsTranslationBundle/blob/master/Resources/js/translator.js) that is compatible with [Kdyby/Translation](https://github.com/Kdyby/Translation).
 
-**For more information, see:**
-* `LocalizationPlugin` in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js)
-* page [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side))
-
-### Configuration
-
-* **localeGlobs** *(string or array)*  
-Location of locales in `neon` format for each language.  
-Default `resources/locales/*/*.*.neon`.
-
-* **localeOutput** *(string)*  
-Output for JavaScript locales.  
-Default `js/locales/*`.
-
-* **translatorVars** *(string)*  
-Allowed names of translator variables for message extraction.  
-Default `['translator', 't']`.
-
-### Example
-
-Locale, `locales/en/messages.en.neon`:
-```yaml
-app:
-    started: Application successfully launched.
-hello: Hello %name%
-applesCount: There is one apple|There are %count% apples
-serverSide: This message is used only on the server side.
-```
-
-Script, `resources/scripts/bootstrap.js`:
-```js
-/* global Translator */
-
-console.log(Translator.trans('app.started'));
-console.log(Translator.trans('hello', { name: "John" }));
-console.log(Translator.transChoice('applesCount', 1));
-console.log(Translator.transChoice('applesCount', 10));
-```
-
-Generated JavaScript locale, `www/build/js/locales/en.624a3ae1f2.js`:
-```js
-Translator.fromJSON({
-  "locale": "en",
-  "translations": {
-    "en": {
-      "messages": {
-        "app.started": "Application successfully launched.",
-        "hello": "Hello %name%",
-        "applesCount": "There is one apple|There are %count% apples"
-      }
-    }
-  }
-});
-```
-
-Browser output:
-```
-Application successfully launched.
-Hello John
-There is one apple
-There are 10 apples
-```
+**Read more in [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side)) page.**
