@@ -45,7 +45,7 @@ Task `favicon` generates favicons and touch icon from one SVG file.
   Output path.  
   Default: `favicon/*`
 
-### Usage in HTML
+## References in HTML
 
 Template:
 ```latte
