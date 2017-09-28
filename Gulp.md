@@ -41,7 +41,7 @@ Can you ask, is not enough PHP tools?
 * [WebLoader](https://github.com/janmarek/WebLoader)
 * [Assetic](https://github.com/kriswallsmith/assetic)
 
-**The reasons why not to use PHP tools**
+**Why not to use PHP tools?**
 * Using Node.js in the background cannot be often avoided.  
   They are unnecessary extra layer.
 * They are slower.
