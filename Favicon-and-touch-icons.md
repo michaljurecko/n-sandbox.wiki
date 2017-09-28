@@ -11,7 +11,8 @@
 
 ### Which icons are needed?
 
-There are various generators ([online](https://realfavicongenerator.net/)/[offline](https://www.npmjs.com/package/gulp-favicons)) that can generate a large number of icons for different platforms.
+There are various generators ([online](https://realfavicongenerator.net/)/[offline](https://www.npmjs.com/package/gulp-favicons)) that can generate  
+a large number of icons for different platforms.
 
 A wide range of icons and platforms is usually unnecessary.
 
@@ -34,7 +35,7 @@ A wide range of icons and platforms is usually unnecessary.
 
 ## Gulp task
 
-Task `favicon` generates favicons and touch icon from one SVG file.
+Task `favicon` generates favicons and touch icon from the source SVG icon [resources/graphic/favicon.svg](https://github.com/webrouse/n-sandbox/blob/master/resources/graphic/favicon.svg)
 
 ### Configuration
 
