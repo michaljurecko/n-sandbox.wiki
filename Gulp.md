@@ -157,7 +157,7 @@ The task compiles SVG icons to one file using [symbols](https://github.com/webro
 
 #### `gulp favicon`
 
-The task generates favicon and touch icons - [read more](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons).
+The task generates favicons and touch icon - [read more](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons).
 
 ![output: gulp favicon](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/favicon.png)
 
