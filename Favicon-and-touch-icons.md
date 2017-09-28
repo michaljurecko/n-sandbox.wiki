@@ -44,3 +44,23 @@ Task `favicon` generates favicons and touch icon from one SVG file.
 * **faviconOutput** *(string)*  
   Output path.  
   Default: `favicon/*`
+
+### Usage in HTML
+
+Template:
+```latte
+{* app/modules/Front/templates/@layout.latte *}
+
+<!-- Icons -->
+<!--[if IE]><link rel="shortcut icon" href="{asset build/favicon/favicon.ico}"><![endif]-->
+<link rel="icon" type="image/png" href="{asset build/favicon/favicon.png}">
+<link rel="apple-touch-icon" href="{asset build/favicon/apple.png}">
+```
+
+Example of HTML output:
+```html
+<!-- Icons -->
+<!--[if IE]><link rel="shortcut icon" href="/build/favicon/favicon.e5857826b1.ico"><![endif]-->
+<link rel="icon" type="image/png" href="/build/favicon/favicon.7e15c133a3.png">
+<link rel="apple-touch-icon" href="/build/favicon/apple.05955644a5.png">
+```
