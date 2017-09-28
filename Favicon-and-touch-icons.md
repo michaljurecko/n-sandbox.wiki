@@ -1,11 +1,13 @@
 ## Introduction
 
+**Ways to define page icon**
 * [Favicon](https://www.w3.org/2005/10/howto-favicon) 
   * Icon for web browsers used in shorcut, tab, bookmark, ...
   * The oldest but still used method.
 * [Apple touch icon](https://realfavicongenerator.net/blog/apple-touch-icon-the-good-the-bad-the-ugly/)
   * Icon for Apple devices.
   * Often supported by other manufacturers (Android, smart TVs, ...).
+* [Icon for Windows tile](https://www.hanselman.com/blog/MakeAWindows81PinnedLiveTileForYOURWebsiteInMinutes.aspx)
 
 ### Which icons are needed?
 
@@ -13,7 +15,7 @@ There are various generators ([online](https://realfavicongenerator.net/)/[offli
 
 A wide range of icons and platforms is usually unnecessary.
 
-**Icons needed for a common website (or application):**
+**Icons needed for a common website (or application)**
   * **`favicon.ico`**
     * A set of `16x16`, `32x32` and `48x48` sizes in one file.
     * Stored in document root, default location, [useful for non-HTML content](https://stackoverflow.com/questions/21359342/is-putting-your-favicon-ico-file-in-a-non-root-path-a-bad-idea).
@@ -26,7 +28,7 @@ A wide range of icons and platforms is usually unnecessary.
     * One high-resolution icon `180x180`, [this is how Apple does it](http://www.apple.com/apple-touch-icon.png).
     * Devices with smaller screens automatically resize the icon.
 
-**Windows tile icons (pinned website):**
+**Windows tile icons (pinned website)**
   * You probably won't need it. Will be it useful for your users?
   * [gulp-favicons](https://www.npmjs.com/package/gulp-favicons) can be used to generate `browserconfig.xml` and icon set.
 
