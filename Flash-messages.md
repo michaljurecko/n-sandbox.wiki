@@ -1,6 +1,6 @@
 ## Introduction
 
-## Usage
+[Nittro](https://github.com/nittro/nittro/wiki/Flash-messages)
 
 ## Examples
 
