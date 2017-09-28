@@ -4,6 +4,8 @@ Flash messages are implemented in [Nette](https://nette.org) ([Presenters: Flash
 
 On client side is used [Nittro](https://github.com/nittro/nittro) ([Nittro: Flash-messages](https://github.com/nittro/nittro/wiki/Flash-messages)).
 
+Styles are defined in [_flashes.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/components/_flashes.scss) (and in [_variables.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/abstracts/_variables.scss)).
+
 ## Examples
 
 **Example with disabled or not working JavaScript**
