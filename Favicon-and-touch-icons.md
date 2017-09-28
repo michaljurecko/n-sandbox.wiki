@@ -11,10 +11,9 @@
 
 ### Which icons are needed?
 
-There are various generators ([online](https://realfavicongenerator.net/)/[offline](https://www.npmjs.com/package/gulp-favicons)) that can generate  
-a large number of icons for different platforms.
+There are various [online](https://realfavicongenerator.net/) / [offline](https://www.npmjs.com/package/gulp-favicons) icons generators.
 
-A wide range of icons and platforms is usually unnecessary.
+A large number of icons and platforms is usually unnecessary.
 
 **Icons needed for a common website (or application)**
   * **`favicon.ico`**
