@@ -14,4 +14,4 @@ Welcome to the n-sandbox wiki!
 * [Logs](https://github.com/webrouse/n-sandbox/wiki/Logs)
 * [Favicon and touch icons](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons)
 * [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync)
-* [Flashes (Nittro)](https://github.com/webrouse/n-sandbox/wiki/Flashes)
+* [Flash messages (Nittro)](https://github.com/webrouse/n-sandbox/wiki/Flash-messages)
