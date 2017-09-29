@@ -8,6 +8,7 @@ For a better understanding of a specific area, read pages [listed in the Home pa
 * [Start of development](#start-of-development)
 * [Create a favicon](#create-a-favicon)
 * [Create a JavaScript service](#create-a-javascript-service)
+* [Let's change the color]
 
 ## Create a new project
 
@@ -149,3 +150,5 @@ Modify `app/modules/Front/templates/Homepage/default.latte`
 **Scripts are compiled and browsers are reloaded with `gulp serve` in the background.**
 
 Read more in [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts), [Scripts coding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards) and [Translations](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side)).
+
+## Let's change the color
