@@ -133,3 +133,4 @@ Modify `app/modules/Front/templates/Homepage/default.latte`
 <div class="mouse-ran"></div>
 ```
 
+Scripts are automatically compiled and browsers reloaded with background `gulp serve`.
