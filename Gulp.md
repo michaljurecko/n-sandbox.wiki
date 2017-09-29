@@ -28,7 +28,7 @@ or in `gulpfile.js` when the ES6 syntax is not used.
 * [Gulp API](https://github.com/gulpjs/gulp/blob/master/docs/API.md)
 * [Gulp for beginners](https://css-tricks.com/gulp-for-beginners/)
 * [Comparison of build tools](https://da-14.com/blog/gulp-vs-grunt-vs-webpack-comparison-build-tools-task-runners)
-* [NPMCompare: webpack,broccoli,grunt,gulp](https://npmcompare.com/compare/webpack,broccoli,grunt,gulp)
+* [NPMCompare: webpack, broccoli, grunt, gulp](https://npmcompare.com/compare/webpack,broccoli,grunt,gulp)
 * [Linux bash on Windows](https://www.howtogeek.com/265900/everything-you-can-do-with-windows-10s-new-bash-shell)
 
 ### Why Node.js tools?
