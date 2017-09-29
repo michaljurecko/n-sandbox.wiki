@@ -1,6 +1,6 @@
 ## Introduction
 
-**Ways to define page icon**
+**There are several ways to define page icon**
 * [Favicon](https://www.w3.org/2005/10/howto-favicon) 
   * Icon for web browsers used in shorcut, tab, bookmark, ...
   * The oldest but still used method.
