@@ -78,9 +78,9 @@ The output is displayed in `<div class="mouse-ran"></div>`.
 
 In the example is used Nittro [DI](https://github.com/nittro/nittro/wiki/Dependency-Injection-%26-Bootstrap) and [Routing](https://github.com/nittro/nittro/wiki/Routing).
 
-Create service file `resources/scripts/app/MouseDist.js`
+Create service file `resources/scripts/app/MouseRan.js`
 ```js
-export default class MouseDist {
+export default class MouseRan {
   constructor(router) {
     this.router = router;
     this.x = null;
@@ -117,12 +117,12 @@ export default class MouseDist {
 Register service in [resources/scripts/bootstrap.js](https://github.com/webrouse/n-sandbox/blob/master/resources/scripts/bootstrap.js):
 ```js
 // ....
-import MouseDist from './app/MouseDist';
+import MouseRan from './app/MouseRan';
 
 const builder = new Nittro.DI.ContainerBuilder({{
   // ...
   services: {
-    mouseDist: { factory: MouseDist, run: true},
+    mouseRan: { factory: MouseRan, run: true},
   },
   // ...
 })
