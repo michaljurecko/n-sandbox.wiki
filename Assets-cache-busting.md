@@ -109,9 +109,9 @@ Template:
 Example of HTML output:
 ```html
 <!-- Icons -->
-<!--[if IE]><link rel="shortcut icon" href="/build/favicon/favicon.e5857826b1.ico"><![endif]-->
-<link rel="icon" type="image/png" href="/build/favicon/favicon.7e15c133a3.png">
-<link rel="apple-touch-icon" href="/build/favicon/apple.05955644a5.png">
+<!--[if IE]><link rel="shortcut icon" href="/build/icons/favicon.e5857826b1.ico"><![endif]-->
+<link rel="icon" type="image/png" href="/build/icons/favicon.7e15c133a3.png">
+<link rel="apple-touch-icon" href="/build/icons/apple.05955644a5.png">
 
 <!-- CSS & JS -->
 <link rel="stylesheet" href="/build/css/app.8781994e37.css">
