@@ -50,4 +50,4 @@ The `serve` task
 
 The `gulp serve` process needs to be restarted only if you modify [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
 
-Learn more about tasks in [Gulp: List of all project tasks](https://github.com/webrouse/n-sandbox/wiki/Gulp#list-of-all-project-tasks).
+See all tasks in [Gulp: List of all project tasks](https://github.com/webrouse/n-sandbox/wiki/Gulp#list-of-all-project-tasks).
