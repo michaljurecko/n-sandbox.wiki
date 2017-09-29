@@ -2,6 +2,11 @@ This tutorial is a **practical introduction** to working with this sandbox.
 
 For a better understanding of a specific area, read pages [listed in the Home page](https://github.com/webrouse/n-sandbox/wiki).
 
+**Content**
+* [Create a new project](https://github.com/webrouse/n-sandbox/wiki/Tutorial#create-a-new-project)
+* [Install dependencies](https://github.com/webrouse/n-sandbox/wiki/Tutorial#install-dependencies)
+* [Start of development](https://github.com/webrouse/n-sandbox/wiki/Tutorial#start-of-development)
+
 ## Create a new project
 
 **Create a new project using [composer](https://getcomposer.org/)**
