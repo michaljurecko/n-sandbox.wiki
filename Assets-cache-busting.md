@@ -96,9 +96,9 @@ Template:
 {* app/modules/Front/templates/@layout.latte *}
 
 <!-- Icons -->
-<!--[if IE]><link rel="shortcut icon" href="{asset build/favicon/favicon.ico}"><![endif]-->
-<link rel="icon" type="image/png" href="{asset build/favicon/favicon.png}">
-<link rel="apple-touch-icon" href="{asset build/favicon/apple.png}">
+<!--[if IE]><link rel="shortcut icon" href="{asset build/icons/favicon.ico}"><![endif]-->
+<link rel="icon" type="image/png" href="{asset build/icons/favicon.png}">
+<link rel="apple-touch-icon" href="{asset build/icons/apple.png}">
 
 <!-- CSS & JS -->
 <link rel="stylesheet" href="{asset build/css/app.css}">
