@@ -159,6 +159,6 @@ Try change the `$brand-color` in [resources/styles/abstracts/_variables.scss](ht
 $brand-color: rgb(215, 0, 62) !default;
 ```
 
-The colors on the page are automatically [derived](https://robots.thoughtbot.com/controlling-color-with-sass-color-functions) from the specified color.
+Page colors are automatically [derived](https://robots.thoughtbot.com/controlling-color-with-sass-color-functions) from the specified color.
 
 Read more in [Styles](https://github.com/webrouse/n-sandbox/wiki/Styles) and [Styles coding standards](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards).
