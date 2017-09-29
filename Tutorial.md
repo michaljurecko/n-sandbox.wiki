@@ -153,7 +153,7 @@ Read more in [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts), [Scr
 
 ## Let's change the color
 
-Try change `$brand-color` in [resources/styles/abstracts/_variables.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/abstracts/_variables.scss).
+Try change the `$brand-color` in [resources/styles/abstracts/_variables.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/abstracts/_variables.scss).
 ```scss
 // Main brand color
 $brand-color: rgb(215, 0, 62) !default;
