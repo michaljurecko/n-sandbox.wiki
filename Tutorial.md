@@ -46,7 +46,7 @@ gulp serve
 
 The `serve` task
 * compiles assets (it includes [default](https://github.com/webrouse/n-sandbox/wiki/Gulp#gulp-or-gulp-default) task)
-* runs [PHP built-in server](http://php.net/manual/en/features.commandline.webserver.php) on `localhost:8000` 
+* runs [PHP built-in server](http://php.net/manual/en/features.commandline.webserver.php) on `localhost:8000`  using project [php.ini](https://github.com/webrouse/n-sandbox/blob/master/php.ini)
 * runs [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) server on `localhost:3000` (it proxy request to PHP server). 
 * watches for changes and recompile assets + reload browsers
 
