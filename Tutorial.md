@@ -129,6 +129,17 @@ const builder = new Nittro.DI.ContainerBuilder({{
   // ...
 })
 ```
+Add translations to `resources/translations/*/messages.*.neon`
+```yaml
+# resources/translations/en/messages.en.neon
+mouseRan: Mouse ran one pixel.|Mouse ran %count% pixels.
+
+# resources/translations/cs/messages.cs.neon
+mouseRan: Myš prošla jeden pixel.|Myš prošla %count% pixely.|Myš prošla %count% pixelov.
+
+# resources/translations/sk/messages.sk.neon
+mouseRan: Myš prešla jeden pixel.|Myš prešla %count% pixely.|Myš prešla %count% pixelov.
+```
 
 Modify `app/modules/Front/templates/Homepage/default.latte`
 ```html
@@ -137,4 +148,4 @@ Modify `app/modules/Front/templates/Homepage/default.latte`
 
 **Scripts are automatically compiled and browsers reloaded with background `gulp serve`.**
 
-Read more in [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts) and [Scripts coding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
+Read more in [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts), [Scripts coding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards) and [Translations](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side)).
