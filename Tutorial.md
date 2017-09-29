@@ -3,9 +3,11 @@ This tutorial is a **practical introduction** to working with this sandbox.
 For a better understanding of a specific area, read pages [listed in the Home page](https://github.com/webrouse/n-sandbox/wiki).
 
 **Content**
-* [Create a new project](https://github.com/webrouse/n-sandbox/wiki/Tutorial#create-a-new-project)
-* [Install dependencies](https://github.com/webrouse/n-sandbox/wiki/Tutorial#install-dependencies)
-* [Start of development](https://github.com/webrouse/n-sandbox/wiki/Tutorial#start-of-development)
+* [Create a new project](#create-a-new-project)
+* [Install dependencies](#install-dependencies)
+* [Start of development](#start-of-development)
+* [Create a favicon](#create-a-favicon)
+* [Create a JavaScript service](#create-a-javascript-service)
 
 ## Create a new project
 
@@ -133,4 +135,6 @@ Modify `app/modules/Front/templates/Homepage/default.latte`
 <div class="mouse-ran"></div>
 ```
 
-Scripts are automatically compiled and browsers reloaded with background `gulp serve`.
+**Scripts are automatically compiled and browsers reloaded with background `gulp serve`.**
+
+Read more in [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts) and [Scripts coding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards).
