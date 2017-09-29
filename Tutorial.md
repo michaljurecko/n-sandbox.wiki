@@ -41,5 +41,7 @@ The `serve` task
 * Check minimal requirements.
 * If some issues, install the missing PHP extensions.
 
-*Visit `http://localhost:3000` in your browser to see the welcome page.*
+**Visit `http://localhost:3000` in your browser to see the welcome page.**
+
+The `gulp serve` process needs to be restarted only if you modify [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
 
