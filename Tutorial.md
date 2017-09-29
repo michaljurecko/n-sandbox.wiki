@@ -83,8 +83,8 @@ In the example is used Nittro [DI](https://github.com/nittro/nittro/wiki/Depende
 Create service file `resources/scripts/app/MouseRan.js`
 ```js
 export default class MouseRan {
-  constructor(router) {
-    this.router = router;
+  constructor(router, translator) {
+    this._ = { router, translator };
     this.x = null;
     this.y = null;
     this.distance = 0;
@@ -93,7 +93,7 @@ export default class MouseRan {
   }
 
   attachEvents() {
-    this.router.getDOMRoute('.mouse-ran').on('match', (evt) => {
+    this._.router.getDOMRoute('.mouse-ran').on('match', (evt) => {
       this.element = evt.data[0];
       this.update();
     });
@@ -110,7 +110,7 @@ export default class MouseRan {
 
   update() {
     if (this.element) {
-      this.element.innerHTML = `<b>Mouse ran</b> ${Math.round(this.distance)} pixels`;
+      this.element.innerHTML = this._.translator.transChoice('mouseRan', Math.round(this.distance));
     }
   }
 }
