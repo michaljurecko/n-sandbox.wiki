@@ -8,7 +8,7 @@ For a better understanding of a specific area, read pages [listed in the Home pa
 * [Start of development](#start-of-development)
 * [Create a favicon](#create-a-favicon)
 * [Create a JavaScript service](#create-a-javascript-service)
-* [Let's change the color]
+* [Let's change the color](#lets-change-the-color)
 
 ## Create a new project
 
@@ -152,3 +152,13 @@ Modify `app/modules/Front/templates/Homepage/default.latte`
 Read more in [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts), [Scripts coding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards) and [Translations](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side)).
 
 ## Let's change the color
+
+Try change `$brand-color` in [resources/styles/abstracts/_variables.scss](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/abstracts/_variables.scss).
+```scss
+// Main brand color
+$brand-color: rgb(215, 0, 62) !default;
+```
+
+The colors on the page are automatically derived from the specified color.
+
+Read more in [Styles](https://github.com/webrouse/n-sandbox/wiki/Styles) and [Styles coding standards](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards).
