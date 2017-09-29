@@ -49,10 +49,11 @@ location ~* \.(?:js|css)$ {
 
 ## Usage in the [Gulp](https://github.com/webrouse/n-sandbox/wiki/Gulp)
 
-**The `storeRev(destination, stream)` function**
+**The `storeRev(destination)` function**
 * Is defined in the [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
 * **Is helper function for storing files** from `stream` to unique paths,  based on their content.
 * **Can be safely used in concurrent tasks.**
+* Is replacement for `gulp.dest`.
 * First, it renames files according `destination`.
 * Replaces optional `*` in `destination` with the file basename.
 * Adds the revision (content hash, eg. `2f2e02028d`) to filename.
@@ -66,7 +67,11 @@ as the root directory.
 ### Example
 
 ```javascript
-storeRev('js/lib-*', stream);
+gulp.src(options.entrypoint)
+  .pipe(plumber(onError))
+  .pipe(sass())
+  .pipe(postcss(plugins))
+  .pipe(storeRev(output));
 ``` 
 
 The above function call returns a new stream  that stores `example.js`  
