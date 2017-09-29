@@ -68,7 +68,6 @@ as the root directory.
 
 ```javascript
 gulp.src(options.entrypoint)
-  .pipe(plumber(onError))
   .pipe(concat('example.scss'))
   .pipe(sass())
   .pipe(postcss(plugins))
