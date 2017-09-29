@@ -68,4 +68,64 @@ Modify [resources/graphic/favicon.svg](https://github.com/webrouse/n-sandbox/blo
 * It also reloads your browsers to make changes visible.
 * `#` in filenames is content has for [Cache busting](https://github.com/webrouse/n-sandbox/wiki/Assets-cache-busting).
 
+Read more in [Favicon and touch icons](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons).
+
+## Create a JavaScript service
+
+`<div class="mouse-dist"></div>`
+
+Create service file `resources/scripts/app/MouseDist.js`
+```js
+export default class MouseDist {
+  constructor(router) {
+    this.router = router;
+    this.x = null;
+    this.y = null;
+    this.distance = 0;
+    this.element = null;
+    this.attachEvents();
+  }
+
+  attachEvents() {
+    this.router.getDOMRoute('.mouse-dist').on('match', (evt) => {
+      this.element = evt.data[0];
+      this.update();
+    });
+
+    document.addEventListener('mousemove', (evt) => {
+      if (this.x && this.y) {
+        this.distance += Math.sqrt(((this.x - evt.clientX) ** 2) + ((this.y - evt.clientY) ** 2));
+        this.update();
+      }
+      this.x = evt.clientX;
+      this.y = evt.clientY;
+    });
+  }
+
+  update() {
+    if (this.element) {
+      this.element.innerHTML = `<b>Mouse distance:</b> ${Math.round(this.distance)}`;
+    }
+  }
+}
+```
+
+Register service in [resources/scripts/bootstrap.js](https://github.com/webrouse/n-sandbox/blob/master/resources/scripts/bootstrap.js):
+```js
+// ....
+import MouseDist from './app/MouseDist';
+
+const builder = new Nittro.DI.ContainerBuilder({{
+  // ...
+  services: {
+    application: Application,
+    mouseDist: { factory: MouseDist, run: true},
+  },
+  // ...
+})
+```
+
+```
+import MouseDist from './app/MouseDist';
+```
 
