@@ -29,7 +29,7 @@
 ├── <b>resources</b>/
 │   ├── <b>graphic</b>/           ← graphic files
 │   │   └── <b>favicon.svg</b>
-│   ├── <b>locales</b>/           ← translation locales
+│   ├── <b>translations</b>/      ← translation resources
 │   │   ├── <b>cs</b>
 │   │   ├── <b>en</b>
 │   │   └── <b>sk</b>
