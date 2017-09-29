@@ -130,6 +130,6 @@ const builder = new Nittro.DI.ContainerBuilder({{
 
 Modify `app/modules/Front/templates/Homepage/default.latte`
 ```html
-`<div class="mouse-ran"></div>`
+<div class="mouse-ran"></div>
 ```
 
