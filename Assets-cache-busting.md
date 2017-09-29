@@ -61,7 +61,7 @@ location ~* \.(?:js|css)$ {
 * Stores files using `{config.publicDir}/{config.buildDir}` (see [configuration](https://github.com/webrouse/n-sandbox/wiki/Gulp#configuration))  
 as the root directory.
 * Displays the [size](https://www.npmjs.com/search?q=gulp-size) of saved files.
-* **After successfully writing, stores paths to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest).**
+* **After successfully writing, path is stored to the [revision manifest](https://github.com/webrouse/n-asset-macro#revision-manifest).**
 * Returns a stream of revisioned files.
 
 ### Example
