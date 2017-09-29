@@ -72,7 +72,7 @@ Read more in [Favicon and touch icons](https://github.com/webrouse/n-sandbox/wik
 
 ## Create a JavaScript service
 
-A simple service counts how much pixels mouse traveled across the screen.
+**A simple service counts how much pixels mouse traveled across the screen.**
 
 The output is displayed in `<div class="mouse-ran"></div>`.
 
