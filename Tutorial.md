@@ -72,7 +72,9 @@ Read more in [Favicon and touch icons](https://github.com/webrouse/n-sandbox/wik
 
 ## Create a JavaScript service
 
-`<div class="mouse-dist"></div>`
+In this example, a simple service shows how much pixels mouse traveled across the screen.
+
+The output is displayed in `<div class="mouse-ran"></div>`.
 
 Create service file `resources/scripts/app/MouseDist.js`
 ```js
@@ -87,7 +89,7 @@ export default class MouseDist {
   }
 
   attachEvents() {
-    this.router.getDOMRoute('.mouse-dist').on('match', (evt) => {
+    this.router.getDOMRoute('.mouse-ran').on('match', (evt) => {
       this.element = evt.data[0];
       this.update();
     });
@@ -104,7 +106,7 @@ export default class MouseDist {
 
   update() {
     if (this.element) {
-      this.element.innerHTML = `<b>Mouse distance:</b> ${Math.round(this.distance)}`;
+      this.element.innerHTML = `<b>Mouse ran</b> ${Math.round(this.distance)} pixels`;
     }
   }
 }
@@ -118,14 +120,14 @@ import MouseDist from './app/MouseDist';
 const builder = new Nittro.DI.ContainerBuilder({{
   // ...
   services: {
-    application: Application,
     mouseDist: { factory: MouseDist, run: true},
   },
   // ...
 })
 ```
 
-```
-import MouseDist from './app/MouseDist';
+Modify `app/modules/Front/templates/Homepage/default.latte`
+```html
+`<div class="mouse-ran"></div>`
 ```
 
