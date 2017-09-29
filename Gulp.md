@@ -308,7 +308,7 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
 
 ## Suggestions for other tasks
 
-Here are examples of some tasks that can be useful and you can add them to your project.
+Here are examples of some tasks that can be useful.
 
 ### Deployment
 
