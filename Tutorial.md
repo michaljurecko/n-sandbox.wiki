@@ -78,7 +78,7 @@ Read more in [Favicon and touch icons](https://github.com/webrouse/n-sandbox/wik
 
 The output is displayed in `<div class="mouse-ran"></div>`.
 
-In the example is used Nittro [DI](https://github.com/nittro/nittro/wiki/Dependency-Injection-%26-Bootstrap) and [Routing](https://github.com/nittro/nittro/wiki/Routing).
+In this example is used Nittro [DI](https://github.com/nittro/nittro/wiki/Dependency-Injection-%26-Bootstrap) and [Routing](https://github.com/nittro/nittro/wiki/Routing).
 
 Create service file `resources/scripts/app/MouseRan.js`
 ```js
