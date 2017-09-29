@@ -6,7 +6,7 @@ For a better understanding of a specific area, read pages [listed in the Home pa
 * [Create a new project](#create-a-new-project)
 * [Install dependencies](#install-dependencies)
 * [Start of development](#start-of-development)
-* [Create a favicon](#create-a-favicon)
+* [Custom favicon](#custom-favicon)
 * [Create a JavaScript service](#create-a-javascript-service)
 * [Let's change the brand color](#lets-change-the-brand-color)
 
@@ -60,7 +60,7 @@ The `gulp serve` process needs to be restarted only if you modify [gulpfile.babe
 
 See all tasks in [Gulp: List of all project tasks](https://github.com/webrouse/n-sandbox/wiki/Gulp#list-of-all-project-tasks).
 
-## Create a favicon
+## Custom favicon
 
 Modify [resources/graphic/favicon.svg](https://github.com/webrouse/n-sandbox/blob/master/resources/graphic/favicon.svg) in your favorite vector graphics editor.
 
