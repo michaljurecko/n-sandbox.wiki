@@ -4,7 +4,7 @@ For a better understanding of a specific area, read pages [listed in the Home pa
 
 ## Create a new project
 
-**Create a new project using `composer`**
+**Create a new project using [composer](https://getcomposer.org/)**
 ```
 composer create-project webrouse/n-sandbox path/to/install
 cd path/to/install
@@ -17,7 +17,7 @@ cd path/to/install
 sudo npm install --global gulp-cli
 ```
 
-**Install JavaScript dependencies using `npm`**
+**Install JavaScript dependencies using [npm](https://www.npmjs.com/get-npm)**
 ```
 npm install
 ```
