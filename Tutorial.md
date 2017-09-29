@@ -146,6 +146,6 @@ Modify `app/modules/Front/templates/Homepage/default.latte`
 <div class="mouse-ran"></div>
 ```
 
-**Scripts are automatically compiled and browsers reloaded with background `gulp serve`.**
+**Scripts are compiled and browsers are reloaded with background `gulp serve`.**
 
 Read more in [Scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts), [Scripts coding standards](https://github.com/webrouse/n-sandbox/wiki/Scripts-coding-standards) and [Translations](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side)).
