@@ -61,3 +61,11 @@ See all tasks in [Gulp: List of all project tasks](https://github.com/webrouse/n
 
 Modify [resources/graphic/favicon.svg](https://github.com/webrouse/n-sandbox/blob/master/resources/graphic/favicon.svg) in your favorite vector graphics editor.
 
+Process `gulp serve` that runs you in the background will do all the work.
+* It generates `ico` favicon in `www/favicon.icon` and `www/build/icons/favicon.xxxxxxxxxx.ico`.
+* It generates `png` favicon in `www/build/icons/favicon.xxxxxxxxxx.png`.
+* It generates `png` touch icon in `www/build/icons/apple.xxxxxxxxxx.png`.
+* It also reloads your browsers to make changes visible.
+* `xxxxxxxxxx` in filenames is content has for [Cache busting](https://github.com/webrouse/n-sandbox/wiki/Assets-cache-busting).
+
+
