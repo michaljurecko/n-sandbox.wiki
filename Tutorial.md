@@ -26,6 +26,11 @@ npm install
 
 ## Start of development
 
+**Set project name, license, authors, ...**
+* [composer.json](https://github.com/webrouse/n-sandbox/blob/master/composer.json)
+* [package.json](https://github.com/webrouse/n-sandbox/blob/master/package.json)
+* [app/config/extensions/monolog.neon](https://github.com/webrouse/n-sandbox/blob/master/app/config/extensions/monolog.neon) (for logs)
+
 **Run development server with Gulp `serve` task**
 ```
 gulp serve
@@ -45,4 +50,4 @@ The `serve` task
 
 The `gulp serve` process needs to be restarted only if you modify [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
 
-Learn more about available tasks in [Gulp: List of all project tasks](https://github.com/webrouse/n-sandbox/wiki/Gulp#list-of-all-project-tasks).
+Learn more about tasks in [Gulp: List of all project tasks](https://github.com/webrouse/n-sandbox/wiki/Gulp#list-of-all-project-tasks).
