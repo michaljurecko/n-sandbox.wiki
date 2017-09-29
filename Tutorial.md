@@ -72,9 +72,11 @@ Read more in [Favicon and touch icons](https://github.com/webrouse/n-sandbox/wik
 
 ## Create a JavaScript service
 
-In this example, a simple service shows how much pixels mouse traveled across the screen.
+A simple service counts how much pixels mouse traveled across the screen.
 
 The output is displayed in `<div class="mouse-ran"></div>`.
+
+In the example is used Nittro [DI](https://github.com/nittro/nittro/wiki/Dependency-Injection-%26-Bootstrap) and [Routing](https://github.com/nittro/nittro/wiki/Routing).
 
 Create service file `resources/scripts/app/MouseDist.js`
 ```js
