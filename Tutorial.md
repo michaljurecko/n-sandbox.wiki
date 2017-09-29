@@ -4,7 +4,7 @@ For a better understanding of a specific area, read pages [listed in the Home pa
 
 ## Create a new project
 
-**Create a new project using `composer`**
+Create a new project using `composer`
 ```
 composer create-project webrouse/n-sandbox path/to/install
 cd path/to/install
@@ -12,19 +12,19 @@ cd path/to/install
 
 ## Install dependencies
 
-**Install the `gulp` command**
+Install the `gulp` command
 ```
 sudo npm install --global gulp-cli
 ```
 
-**Install JavaScript dependencies using `npm`**
+Install JavaScript dependencies using `npm`
 ```
 npm install
 ```
 
 ## Start of development
 
-**Run `serve` task using `gulp` and profit**
+Run `serve` task using `gulp` and profit
 ```
 gulp serve
 ```
