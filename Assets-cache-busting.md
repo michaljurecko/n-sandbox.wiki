@@ -69,18 +69,18 @@ as the root directory.
 ```javascript
 gulp.src(options.entrypoint)
   .pipe(plumber(onError))
+  .pipe(concat('example.scss'))
   .pipe(sass())
   .pipe(postcss(plugins))
-  .pipe(storeRev(output));
+  .pipe(storeRev('css/front-*'));
 ``` 
 
-The above function call returns a new stream  that stores `example.js`  
-from `stream` as `www/build/js/lib-example.<hash>.js`.
+The above code stores output to `www/build/css/front-example.<hash>.css`.
 
 After the file is successfully written, the record is added to `build/manifest.json`:
 ```json
 {
-  "build/js/lib-example.js": "build/js/lib-example.<hash>.js"
+  "build/css/front-example.css": "build/css/front-example.<hash>.css"
 }
 ```
 
