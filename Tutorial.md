@@ -10,6 +10,8 @@ composer create-project webrouse/n-sandbox path/to/install
 cd path/to/install
 ```
 
+You might be interested in [Directory structure](https://github.com/webrouse/n-sandbox/wiki/Directory-structure).
+
 ## Install dependencies
 
 **Install the `gulp` command**
@@ -24,37 +26,20 @@ npm install
 
 ## Start of development
 
-**Run `serve` task using `gulp` and profit**
+**Run development server with Gulp `serve` task**
 ```
 gulp serve
 ```
 
-*Visit `http://localhost:3000/checker` to check minimal requirements, if some issues, install the missing extensions.*
+The `serve` task
+* compiles assets (it includes [default](https://github.com/webrouse/n-sandbox/wiki/Gulp#gulp-or-gulp-default) task)
+* runs [PHP built-in server](http://php.net/manual/en/features.commandline.webserver.php) on `localhost:8000` 
+* runs [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync) server on `localhost:3000` (it proxy request to PHP server). 
+* watches for changes and recompile assets + reload browsers
+
+**Visit `http://localhost:3000/checker`**
+* Check minimal requirements.
+* If some issues, install the missing PHP extensions.
 
 *Visit `http://localhost:3000` in your browser to see the welcome page.*
 
-The `serve` task:
- * includes `default` and `watch` tasks
- * checks coding standards for `php`, `js` and `scss` files
- * compiles `js`, `scss` files and other assets
- * runs the [PHP built-in webserver](http://php.net/manual/en/features.commandline.webserver.php) on `localhost:8000` using project [php.ini](https://github.com/webrouse/n-sandbox/blob/master/php.ini)
- * runs [Browsersync](https://www.browsersync.io) server on `localhost:3000` that proxy requests to the PHP server
- * watches for changes and then check + recompile assets
-
-
-You can append`--silent` to suppress unnecessary output
-```
-gulp serve --silent
-```
-
-You can append `--fix` flag to automatically fix coding standards issues:
-```
-gulp --fix
-gulp lint --fix
-gulp serve --fix
-```
-
-To one-shot assets check and compilation run the `default` task:
-```
-gulp
-```
