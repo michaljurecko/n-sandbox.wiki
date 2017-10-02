@@ -10,6 +10,7 @@
 * [Configuration](#configuration)
 * [Functions](#functions)
 * [Suggestions for other tasks](#suggestions-for-other-tasks)
+* [FAQ](#faq)
 
 ## Introduction
 
