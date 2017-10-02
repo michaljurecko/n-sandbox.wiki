@@ -110,7 +110,7 @@ Missing translations for keys in JS code appear in console.
 
 If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
 
-### What if I have a one-language page and do not want translations?
+### What if I have a one-language page and don't want translations?
 
 It is only necessary to set the language in the configuration:
 ```yaml
