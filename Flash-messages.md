@@ -22,3 +22,9 @@ SVG icons are embedded in CSS using [svg-icon-inline](https://github.com/webrous
 **Example with enabled and working JavaScript**
 
 ![Flashes - enabled JavaScript](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/flashes-js.png)
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
