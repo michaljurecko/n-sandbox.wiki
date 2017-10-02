@@ -202,4 +202,10 @@ Output CSS code:
 ## Other methods
 
 * [SVG fragment identifiers](http://caniuse.com/#feat=svg-fragment) `<img src="views.svg#check">`. It isn't supported in the Safari.
-* See [output modes](https://github.com/jkphl/svg-sprite/blob/master/docs/configuration.md#output-modes) in [svg-sprite](https://github.com/jkphl/svg-sprite) library, only `«symbol»` mode was described in this page. 
+* See [output modes](https://github.com/jkphl/svg-sprite/blob/master/docs/configuration.md#output-modes) in [svg-sprite](https://github.com/jkphl/svg-sprite) library, only `«symbol»` mode was described in this page.
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues). 
