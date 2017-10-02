@@ -7,6 +7,7 @@
 * [Gulp task](#gulp-task)
   * [Configuration](#configuration)
   * [Translation in JavaScript](#translation-in-javascript)
+* [FAQ](#faq)
 
 ## Introduction
 [ECMAScript](https://stackoverflow.com/questions/4269150/what-is-ecmascript) (ES) is JavaScript standard followed by [implementations](https://en.wikipedia.org/wiki/List_of_ECMAScript_engines) in specific browsers. 
