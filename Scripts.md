@@ -213,7 +213,7 @@ const config = {
       compress: false, // eg. scripts are already minified
       libs: [
         () => gulp.src(...).pipe(...), // stream factory
-        './node_modules/underscore/underscore.min.js',
+        './node_modules/underscore/underscore.min.js', // file path
       ],
     },
 
