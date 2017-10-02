@@ -1,5 +1,6 @@
 * [Gulp task](#gulp-task)
 * [How does it work?](#how-does-it-work)
+* [FAQ](#faq)
 
 ## Gulp task
 
