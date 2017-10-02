@@ -20,3 +20,9 @@ Append `--fix` flag  to automatically fix issues.
 * In this way, you can learn JavaScript best practices and prevent errors.
 * Feel free to add additional rules or turn off the ones that annoy you.
 * You can configure rules inside of a file using [configuration comments](https://eslint.org/docs/user-guide/configuring#configuring-rules).
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
