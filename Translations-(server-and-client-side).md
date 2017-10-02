@@ -104,3 +104,9 @@ Missing translations for keys in PHP code appear in Tracy bar.
 Missing translations for keys in JS code appear in console.
 
 ![missing key client](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/missing-key-client.png)
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
