@@ -70,3 +70,9 @@
 ├── <b>package.json</b>           ← npm dependencies
 └── <b>gulpfile.babel.js</b>      ← gulp tasks
 </pre>
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
