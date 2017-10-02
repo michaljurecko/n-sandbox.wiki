@@ -192,7 +192,7 @@ Definition of scripts for compilation.
     * **mangle** *(boolean)*  
        Mangle? Overrides global *mangleJs*.
     * **libs** *(array)*  
-        Libraries inserted at the output beginning (path or stream factory).
+        Libraries inserted at the beginning. Library is defined as file path or stream factory.
     * **entrypoint** *(string)*  
         Path to Rollup entrypoint script.
 
