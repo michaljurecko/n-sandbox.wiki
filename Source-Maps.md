@@ -3,6 +3,7 @@
   * [SCSS styles](#scss-styles)
   * [Next-generation JavaScript (ES6+)](#next-generation-javascript-es6)
   * [Breakpoints in the original source code](#breakpoints-in-the-original-source-code)
+* [FAQ](#faq)
 
 ## Introduction
 
