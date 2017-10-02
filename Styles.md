@@ -137,7 +137,7 @@ For compilation of optimized CSS for production use `--production` flag.
 ### Configuration
 
 * **compressCss** *(boolean)*  
-Compress output with <a href="https://www.npmjs.com/package/cssnano">cssnano</a>? Global option, can be overridden, see *styles*.
+Compress output with <a href="https://www.npmjs.com/package/cssnano">Cssnano</a>? Global option, can be overridden, see *styles*.
 * **styles** *(object)*  
 Definition of styles for compilation.
   * **key** *(string)*  
@@ -147,7 +147,7 @@ Definition of styles for compilation.
     * **compress** *(boolean)*   
        Compress? Overrides global *compressCss*.
     * **autoprefixer** *(boolean)*  
-       Use [autoprefixer](#autoprefixer )? Default `true`.
+       Use [Autoprefixer](#autoprefixer )? Default `true`.
     * **entrypoint** *(string)*  
         Path to main SCSS file.
 
