@@ -270,7 +270,7 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
   <dd>Path to source SVG icon.</dd>
 
   <dt>faviconOutput</dt>
-  <dd>Target path for icon favicon files.</dd>
+  <dd>Output path for icons.</dd>
 
   <dt>translationsGlobs</dt>
   <dd>Location of translation resources in neon format for each language.</dd>
