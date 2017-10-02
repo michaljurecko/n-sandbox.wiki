@@ -112,7 +112,11 @@ If you have a question, suggestion or problem to create [issue](https://github.c
 
 ### What if I have a one-language page and do not want translations?
 
-In this case, you need to change the configuration. Other parts of the project may be left unchanged. Even in the case of one language, it is advantageous to **separate the messages from the source code**.
+In this case, you need to change the configuration of extension.
+
+Other parts of the project may be left unchanged.
+
+In case of one language is also good to **separate messages and source code**.
 
 Modify configuration of [Kdyby/Translation](https://github.com/Kdyby/Translation):
 ```yaml
@@ -128,4 +132,8 @@ translation:
     whitelist: [cs]
     fallback: [cs]
 ```
+
+If you decide to add another language in the future, it will be very easy.
+
+By separating messages from code, you can simply check the spelling.
 
