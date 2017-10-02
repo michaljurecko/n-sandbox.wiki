@@ -88,7 +88,7 @@ Source stylesheets are stored in [resources/styles](https://github.com/webrouse/
 
 You can easily import files from `node_modules` using `~` (tilde) prefix.
 
-This functionality is ensured by [node-sass-tilde-importer](https://www.npmjs.com/package/node-sass-tilde-importer). It's widely supported in IDEs.
+This functionality is provided by [node-sass-tilde-importer](https://www.npmjs.com/package/node-sass-tilde-importer). It's widely supported in IDEs.
 
 ```sass
 // main.scss
