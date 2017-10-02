@@ -1,6 +1,7 @@
 * [Introduction](#introduction)
 * [Gulp task](#gulp-task)
 * [Browsersync UI](#browsersync-ui)
+* [FAQ](#faq)
 
 ## Introduction
 
