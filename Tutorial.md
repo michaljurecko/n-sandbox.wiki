@@ -162,3 +162,9 @@ $brand-color: rgb(215, 0, 62) !default;
 Page colors are automatically [derived](https://robots.thoughtbot.com/controlling-color-with-sass-color-functions) from the specified color.
 
 Read more in [Styles](https://github.com/webrouse/n-sandbox/wiki/Styles) and [Styles coding standards](https://github.com/webrouse/n-sandbox/wiki/Styles-coding-standards).
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
