@@ -384,3 +384,9 @@ This project doesn't contain any Javascript testing, as there are many different
 * [Jasmine](https://jasmine.github.io/) &ndash; [gulp-jasmine](https://www.npmjs.com/package/gulp-jasmine)
 * [Mocha](https://mochajs.org/) &ndash; [gulp-mocha](https://www.npmjs.com/package/gulp-mocha)
 * [Karma](https://karma-runner.github.io/1.0/index.html) &ndash; [gulp-karma](https://github.com/karma-runner/gulp-karma)
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
