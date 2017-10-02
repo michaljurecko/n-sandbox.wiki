@@ -156,6 +156,9 @@ You can also change `fill` and `stroke` of icon ([it cannot be set in CSS](https
 
 ### Configuration
 
+* **iconsSassTemplate** *(string)*  
+  SASS function template file for inline SVG icons in CSS.
+
 ### Example usage
 
 SCSS code:
