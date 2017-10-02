@@ -108,7 +108,7 @@ Missing translations for keys in JS code appear in console.
 
 ## FAQ
 
-If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
+If you have a question, suggestion or problem, create a [issue](https://github.com/webrouse/n-sandbox/issues).
 
 ### What if I have a one-language page and don't want translations?
 
