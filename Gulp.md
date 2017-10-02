@@ -255,19 +255,16 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
   <dd>Path to <a href="https://www.npmjs.com/package/eslint">eslint</a> configuration file.</dd>
 
   <dt>iconsGlobs</dt>
-  <dd>SVG icons paths for icon font generation.</dd>
+  <dd>Paths to SVG icons.</dd>
 
-  <dt>iconsFontName</dt>
-  <dd>Name of generated icon font.</dd>
-
-  <dt>iconsFontOutput</dt>
-  <dd>Target path for icon font files.</dd>
-
-  <dt>iconsFontStylesTemplate</dt>
-  <dd>SCSS template of icon font stylesheets.</dd>
+  <dt>iconsOutput</dt>
+  <dd>Output path for generated files.</dd>
 
   <dt>iconsList</dt>
-  <dd>List of icons included in icon font.</dd>
+  <dd>List of used icons. Array of filenames without the `.svg` extension.</dd>
+
+  <dt>iconsSassTemplate</dt>
+  <dd>Template file for SASS function that embeds SVG into CSS.</dd>
 
   <dt>faviconPath</dt>
   <dd>Path to source SVG icon.</dd>
