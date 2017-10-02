@@ -1,3 +1,9 @@
+* [Introduction](#introduction)
+  * [Which icons are needed?](#which-icons-are-needed)
+  * [References in HTML](#references-in-html)
+* [Gulp task](#gulp-task)
+  * [Configuration](#configuration)
+
 ## Introduction
 
 **There are several ways to define page icon**
