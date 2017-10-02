@@ -59,7 +59,7 @@ console.log(Translator.transChoice('applesCount', 1));
 console.log(Translator.transChoice('applesCount', 10));
 ```
 
-Generated JavaScript locale, `www/build/js/locales/en.<hash>.js`:
+Generated JavaScript locale, `www/build/js/translations/en.<hash>.js`:
 ```js
 Translator.fromJSON({
   "locale": "en",
