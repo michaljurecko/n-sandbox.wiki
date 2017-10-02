@@ -46,4 +46,4 @@ It has many features: remote debug, network throttling, sync options, ...
 
 *No questions.*
 
-If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
+If you have a question, suggestion or problem, create a [issue](https://github.com/webrouse/n-sandbox/issues).
