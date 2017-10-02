@@ -5,8 +5,8 @@
   * [Internal reference (preferable)](#internal-reference-preferable)
   * [External reference](#external-reference)
 * [Inline SVG in CSS](#inline-svg-in-css)
-  * [Configuration]()
-  * [Example usage]()
+  * [Configuration](#configuration-1)
+  * [Example usage](#example-usage)
 * [Other methods](#other-methods)
 
 ## Introduction
