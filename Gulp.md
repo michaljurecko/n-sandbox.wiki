@@ -225,10 +225,10 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
   <dd>Boolean. Fix fixable issues in coding standards checks?</dd>
 
   <dt>compressJs</dt>
-  <dd>Boolean. Compress output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.compress</a> option.</dd>
+  <dd>Boolean. Compress scripts with <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify</a>? Global option, can be overridden, see *scripts*.</dd>
 
   <dt>mangleJs</dt>
-  <dd>Boolean. Mangle output JavaScript? See <a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.mangle</a> option.</dd>
+  <dd>Boolean. Mangle scripts (<a href="https://github.com/mishoo/UglifyJS2#api-reference">uglify.mangle</a>)? Global option, can be overridden, see *scripts*.</dd>
 
   <dt>compressCss</dt>
   <dd>Boolean. Use <a href="https://www.npmjs.com/package/cssnano">cssnano</a> to compress output CSS styles?</dd>
