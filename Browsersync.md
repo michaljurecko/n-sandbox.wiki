@@ -1,5 +1,6 @@
 * [Introduction](#introduction)
 * [Gulp task](#gulp-task)
+  * [Configuration](#configuration)
 * [Browsersync UI](#browsersync-ui)
 * [FAQ](#faq)
 
@@ -33,6 +34,13 @@ If an error occurs, you will be notified:
 * in console
 * in your desktop via [node-notifier](https://www.npmjs.com/package/node-notifier)
 * in the browsers via [Browsersync](https://github.com/webrouse/n-sandbox/wiki/Browsersync)
+
+### Configuration
+
+* **browsersyncPort** *(number)*  
+  Browsersync listen port.
+* **browsersyncWatch** *(array)*  
+  Files that change will cause reload of browsers connected via Browsersync.
 
 ## Browsersync UI
 
