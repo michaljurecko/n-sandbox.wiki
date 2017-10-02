@@ -108,6 +108,24 @@ Missing translations for keys in JS code appear in console.
 
 ## FAQ
 
-*No questions.*
-
 If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
+
+### What if I have a one-language page and do not want translations?
+
+In this case, you need to change the configuration. Other parts of the project may be left unchanged. Even in the case of one language, it is advantageous to **separate the messages from the source code**.
+
+Modify configuration of [Kdyby/Translation](https://github.com/Kdyby/Translation):
+```yaml
+# app/config/extensions/tranlsation.neon
+
+extensions:
+    translation: Kdyby\Translation\DI\TranslationExtension
+
+translation:
+    dirs:
+        - %appDir%/../resources/translations
+    default: cs
+    whitelist: [cs]
+    fallback: [cs]
+```
+
