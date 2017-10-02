@@ -8,6 +8,7 @@
   * [Configuration](#configuration-1)
   * [Example usage](#example-usage)
 * [Other methods](#other-methods)
+* [FAQ](#faq)
 
 ## Introduction
 
