@@ -1,5 +1,6 @@
 * [Introduction](#introduction)
 * [Server side](#server-side)
+  * [Router](#router)
 * [Client side](#client-side)
   * [JavaScript resources](#javascript-resources)
   * [Configuration](#configuration)
@@ -18,6 +19,31 @@ The server side uses [Kdyby/Translation](https://github.com/Kdyby/Translation).
 Configuration is stored in [app/config/extensions/translation.neon](https://github.com/webrouse/n-sandbox/blob/master/app/config/extensions/translation.neon).
 
 Read [documentation](https://github.com/Kdyby/Translation/blob/master/docs/en/index.md) for more information.
+
+### Router
+
+Locale is first parameter of URL: `[<locale>/]<presenter>/<action>`.
+
+It's optional, and if not defined, default locale is used.
+
+Corresponding code:
+```php
+// app/router/RouterFactory.php
+
+$routes[] = new Route('[<locale>/]<presenter>/<action>',
+    [
+        'module' => 'Front',
+        'presenter' => 'Homepage',
+        'action' => 'default',
+        'locale' => [
+            // default locale, eg. "cs"
+            Route::VALUE => $translator->getDefaultLocale(),
+            // pattern from on available locales, eg. "cs|sk|en"
+            Route::PATTERN => implode('|', $translator->getAvailableLocales()),
+        ],
+    ]
+);
+```
 
 ## Client side
 
