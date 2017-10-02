@@ -157,7 +157,8 @@ You can also change `fill` and `stroke` of icon ([it cannot be set in CSS](https
 ### Configuration
 
 * **iconsSassTemplate** *(string)*  
-  SASS function template file for inline SVG icons in CSS.
+  SASS function template file for inline SVG icons in CSS.  
+  Default: [resources/styles/vendor/icons/_icons.scss.tmpl](https://github.com/webrouse/n-sandbox/blob/master/resources/styles/vendor/icons/_icons.scss.tmpl)
 
 ### Example usage
 
