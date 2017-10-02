@@ -9,3 +9,9 @@ For logging is used [Kdyby/Monolog](https://github.com/Kdyby/Monolog).
 Configuration is stored in [app/config/extensions/monolog.neon](https://github.com/webrouse/n-sandbox/blob/master/app/config/extensions/monolog.neon).
 
 Read [documentation](https://github.com/Kdyby/Monolog/blob/master/docs/en/index.md) for more information.
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
