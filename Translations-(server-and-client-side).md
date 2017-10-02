@@ -18,7 +18,7 @@ The client side uses [BazingaTranslator](https://github.com/willdurand/BazingaJs
 
 Task `compile-scripts` extracts used translation messages from scripts compiled with Rollup.
 
-List of used messages and resources (in `neon` format) are transformed to JavaScript resources.
+List of used messages and resources in `neon` format are transformed to JavaScript resources.
 
 **Translator calls are searched only in the Rollup output, not in the `libs`.**
 
