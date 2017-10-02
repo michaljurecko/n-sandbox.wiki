@@ -390,4 +390,4 @@ This project doesn't contain any Javascript testing, as there are many different
 
 *No questions.*
 
-If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
+If you have a question, suggestion or problem, create a [issue](https://github.com/webrouse/n-sandbox/issues).
