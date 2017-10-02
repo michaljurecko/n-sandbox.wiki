@@ -255,3 +255,9 @@ Task `compile-scripts` also extracts used translation messages from Rollup outpu
 List of used messages and resources in `neon` format are transformed to JavaScript resources.
 
 **Read more in [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side)) page.**
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
