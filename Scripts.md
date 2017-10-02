@@ -217,13 +217,13 @@ const config = {
       ],
     },
 
-    // Example B: compile app script with Rollup
+    // Example B: compile app script with Rollup + Babel
     'js/B.js': {
       mangle: false, // disable mangle, if scripts depends on names
       entrypoint: 'resources/scripts/bootstrap.js',
     },
 
-    // Example C: merge vendor libs AND compile app script with Rollup
+    // Example C: merge vendor libs AND compile app script with Rollup + Babel
     'js/C.js': {
       libs: [
         () => gulp.src(...).pipe(...), // stream factory
