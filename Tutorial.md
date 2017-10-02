@@ -126,7 +126,7 @@ import MouseRan from './app/MouseRan';
 const builder = new Nittro.DI.ContainerBuilder({{
   // ...
   services: {
-    mouseRan: { factory: MouseRan, run: true},
+    mouseRan: { factory: MouseRan, run: true },
   },
   // ...
 })
