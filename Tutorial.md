@@ -9,6 +9,7 @@ For a better understanding of a specific area, read pages [listed in the Home pa
 * [Custom favicon](#custom-favicon)
 * [Create a JavaScript service](#create-a-javascript-service)
 * [Let's change the brand color](#lets-change-the-brand-color)
+* [FAQ](#faq)
 
 ## Create a new project
 
