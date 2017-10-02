@@ -5,6 +5,8 @@
   * [Internal reference (preferable)](#internal-reference-preferable)
   * [External reference](#external-reference)
 * [Inline SVG in CSS](#inline-svg-in-css)
+  * [Configuration]()
+  * [Example usage]()
 * [Other methods](#other-methods)
 
 ## Introduction
@@ -152,9 +154,9 @@ It's useful if you cannot insert SVG icon directly into HTML code using [symbols
 
 You can also change `fill` and `stroke` of icon ([it cannot be set in CSS](https://stackoverflow.com/questions/21509982/change-svg-fill-color-in-before-or-after-css)).
 
-## Configuration
+### Configuration
 
-## Example usage
+### Example usage
 
 SCSS code:
 ```scss
