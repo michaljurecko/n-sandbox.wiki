@@ -1,6 +1,10 @@
+* [Introduction](#introduction)
+* [Gulp task](#gulp-task)
+* [Browsersync UI](#browsersync-ui)
+
 ## Introduction
 
-**[Browsersync](https://www.browsersync.io/) is very useful to synchronised manual browser testing.**
+**[Browsersync](https://www.browsersync.io/) is very useful to synchronised manual testing in browsers.**
 
 Scroll and click actions are mirrored between browsers on all devices.
 
