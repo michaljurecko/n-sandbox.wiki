@@ -1,6 +1,7 @@
 * [Introduction](#introduction)
 * [Usage in the Gulp](#usage-in-the-gulp)
 * [Usage in the Latte](#usage-in-the-latte)
+* [FAQ](#faq)
 
 ## Introduction
 
