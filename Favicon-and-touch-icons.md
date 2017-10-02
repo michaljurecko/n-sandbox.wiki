@@ -72,3 +72,9 @@ Task `favicon` generates favicons and touch icon from the [source SVG icon](http
 * **faviconOutput** *(string)*  
   Output path.  
   Default: `favicon/*`
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
