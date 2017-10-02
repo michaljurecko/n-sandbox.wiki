@@ -6,6 +6,7 @@
 * [Gulp task](#gulp-task)
   * [Configuration](#configuration)
   * [Icon font styles](#icon-font-styles)
+* [FAQ](#faq)
 
 ## Introduction
 
