@@ -5,6 +5,7 @@
   * [Configuration](#configuration)
   * [Example](#example)
 * [Missing translation key](#missing-translation-key)
+* [FAQ](#faq)
 
 ## Introduction
 
