@@ -1,5 +1,6 @@
 * [Introduction](#introduction)
 * [Examples](#examples)
+* [FAQ](#faq)
 
 ## Introduction
 
