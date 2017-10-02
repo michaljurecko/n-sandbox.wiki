@@ -112,15 +112,9 @@ If you have a question, suggestion or problem to create [issue](https://github.c
 
 ### What if I have a one-language page and do not want translations?
 
-In this case, you need to change the configuration of extension.
-
-Other parts of the project may be left unchanged.
-
-In case of one language is also good to **separate messages and source code**.
-
-Modify configuration of [Kdyby/Translation](https://github.com/Kdyby/Translation):
+It is only necessary to set the language in the configuration:
 ```yaml
-# app/config/extensions/tranlsation.neon
+# app/config/extensions/translation.neon
 
 extensions:
     translation: Kdyby\Translation\DI\TranslationExtension
@@ -132,6 +126,8 @@ translation:
     whitelist: [cs]
     fallback: [cs]
 ```
+
+It is good to **leave messages and source code separate**.
 
 If you decide to add another language in the future, it will be very easy.
 
