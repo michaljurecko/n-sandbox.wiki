@@ -1,8 +1,8 @@
 * [Introduction](#introduction)
 * [Usage in browsers](#usage-in-browsers)
   * [SCSS styles](#scss-styles)
-  * [Next-generation JavaScript (ES6+)](#usage-in-browsers)
-  * [Breakpoints in the original source code](#usage-in-browsers)
+  * [Next-generation JavaScript (ES6+)](#next-generation-javascript-es6)
+  * [Breakpoints in the original source code](#breakpoints-in-the-original-source-code)
 
 ## Introduction
 
