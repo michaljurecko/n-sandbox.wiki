@@ -17,3 +17,9 @@ Append `--fix` flag  to automatically fix issues.
 * Feel free to add more rules from:
   * [Symplify/CodingStandard](https://github.com/Symplify/CodingStandard)
   * [slevomat/coding-standard](https://github.com/slevomat/coding-standard)
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
