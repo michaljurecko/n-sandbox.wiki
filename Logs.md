@@ -1,4 +1,5 @@
 * [Introduction](#introduction)
+* [FAQ](#faq)
 
 ## Introduction
 
