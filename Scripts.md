@@ -252,6 +252,6 @@ Generated file `www/build/js/C.<hash>.js` contains:
 
 Task `compile-scripts` also extracts used translation messages from Rollup output.
 
-List of used messages and resources (in `neon` format) are transformed to JavaScript resources.
+List of used messages and resources in `neon` format are transformed to JavaScript resources.
 
 **Read more in [Translations (server and client side)](https://github.com/webrouse/n-sandbox/wiki/Translations-(server-and-client-side)) page.**
