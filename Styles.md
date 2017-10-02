@@ -216,3 +216,9 @@ Output CSS code:
   content: url("data:image/svg+xml,..."); 
 }
 ```
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
