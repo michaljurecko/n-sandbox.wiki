@@ -119,4 +119,9 @@ Example of HTML output:
 <script src="/build/js/locales/en.2f2e02028d.js" defer></script>
 ```
 
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
 
