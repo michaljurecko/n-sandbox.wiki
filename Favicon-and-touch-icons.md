@@ -3,6 +3,7 @@
   * [References in HTML](#references-in-html)
 * [Gulp task](#gulp-task)
   * [Configuration](#configuration)
+* [FAQ](#faq)
 
 ## Introduction
 
