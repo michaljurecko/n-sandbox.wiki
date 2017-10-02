@@ -1,6 +1,8 @@
+* [Introduction](#introduction)
+
 ## Introduction
 
-This project uses [Kdyby/Monolog](https://github.com/Kdyby/Monolog) for logging.
+For logging is used [Kdyby/Monolog](https://github.com/Kdyby/Monolog).
 
 **It allows send logs to [various targets](https://github.com/Seldaek/monolog/blob/master/doc/02-handlers-formatters-processors.md#handlers).**
 
