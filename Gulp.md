@@ -272,14 +272,14 @@ At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbo
   <dt>faviconOutput</dt>
   <dd>Target path for icon favicon files.</dd>
 
-  <dt>localeGlobs</dt>
-  <dd>Path to locales.</dd>
+  <dt>translationsGlobs</dt>
+  <dd>Location of translation resources in neon format for each language.</dd>
 
-  <dt>localeOutput</dt>
-  <dd>Target path for generated JavaScript locales.</dd>
+  <dt>translationsOutput</dt>
+  <dd>Output for JavaScript translation resources.</dd>
 
   <dt>translatorVars</dt>
-  <dd>Allowed names of translator variable in JavaScript code.</dd>
+  <dd>Allowed names of translator variables for message extraction from JavaScript.</dd>
 
   <dt>phpBin</dt>
   <dd>PHP binnary used for build-in server and tests.</dd>
