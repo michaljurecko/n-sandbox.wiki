@@ -18,3 +18,9 @@ Sass-lint currently [not support --fix flag](https://github.com/sasstools/sass-l
 * In this way, you can learn SCSS best practices and prevent errors.
 * Feel free to add additional rules or turn off the ones that annoy you.
 * You can configure rules inside of a file using [configuration comments](https://github.com/sasstools/sass-lint#disabling-linters-via-source).
+
+## FAQ
+
+*No questions.*
+
+If you have a question, suggestion or problem to create [issue](https://github.com/webrouse/n-sandbox/issues).
