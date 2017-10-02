@@ -3,7 +3,7 @@
 
 ## Gulp task
 
-The Gulp task `lint-scripts` checks scripts coding standards using [ESlint](https://eslint.org). 
+The task `lint-scripts` checks scripts coding standards using [ESlint](https://eslint.org). 
 
 It is included in the `scripts` task, which also [compile scripts](https://github.com/webrouse/n-sandbox/wiki/Scripts).
 
