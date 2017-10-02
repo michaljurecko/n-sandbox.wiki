@@ -1,3 +1,9 @@
+* [Introduction](#introduction)
+* [Usage in browsers](#usage-in-browsers)
+  * [SCSS styles](#scss-styles)
+  * [Next-generation JavaScript (ES6+)](#usage-in-browsers)
+  * [Breakpoints in the original source code](#usage-in-browsers)
+
 ## Introduction
 
 [Source map](https://developer.mozilla.org/en-US/docs/Tools/Debugger/How_to/Use_a_source_map) is file (or part of compiled file) used to map compiled code back to source code. 
