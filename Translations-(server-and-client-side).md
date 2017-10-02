@@ -1,3 +1,11 @@
+* [Introduction](#introduction)
+* [Server side](#server-side)
+* [Client side](#client-side)
+  * [JavaScript resources](#javascript-resources)
+  * [Configuration](#configuration)
+  * [Example](#example)
+* [Missing translation key](#missing-translation-key)
+
 ## Introduction
 
 Translation resources use [neon](https://ne-on.org/) format and are stored in [resources/translations](https://github.com/webrouse/n-sandbox/tree/master/resources/translations).
