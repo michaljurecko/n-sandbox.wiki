@@ -157,5 +157,5 @@ It is good to **leave messages and source code separate**.
 
 If you decide to add another language in the future, it will be very easy.
 
-By separating messages from code, you can simply check the spelling in needed.
+By separating messages from code, you can simply check the spelling if needed.
 
