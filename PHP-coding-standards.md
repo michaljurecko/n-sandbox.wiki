@@ -2,22 +2,38 @@
 * [How does it work?](#how-does-it-work)
 * [FAQ](#faq)
 
-## Gulp task
+## Gulp tasks
 
-The task `lint-php` checks PHP coding standards using [easy-coding-standard](https://packagist.org/packages/symplify/easy-coding-standard).
+### `gulp lint-php`
 
-![output: gulp lint-php](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php.png)
+The task `lint-php` runs the tasks `ecs` and `phpstan` sequentially.
+
+### `gulp ecs`
+
+The task `ecs` checks PHP coding standards using [easy-coding-standard](https://packagist.org/packages/symplify/easy-coding-standard).
+
+![output: gulp ecs](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/ecs.png)
 
 Append `--fix` flag  to automatically fix issues.
 
-![output: gulp lint-php --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php-fix.png)
+![output: gulp ecs --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/ecs-fix.png)
 
-## How does it work?
+### How does it work?
 * Configuration is stored in [coding-standard.neon](https://github.com/webrouse/n-sandbox/blob/master/coding-standard.neon).
 * Rules are from [nette/coding-standard](https://github.com/nette/coding-standard) repository.
 * Feel free to add more rules from:
   * [Symplify/CodingStandard](https://github.com/Symplify/CodingStandard)
   * [slevomat/coding-standard](https://github.com/slevomat/coding-standard)
+
+### `gulp phpstan`
+
+The task `phpstan` checks PHP coding standards using [phpstan](https://packagist.org/packages/phpstan/phpstan).
+
+![output: gulp phpstan](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/phpstan.png)
+
+### How does it work?
+* Configuration is stored in [phpstan.neon](https://github.com/webrouse/n-sandbox/blob/master/phpstan.neon).
+* Rules are from [phpstan](https://github.com/phpstan/phpstan) and [phpstan-nette](https://github.com/phpstan/phpstan-nette) repository.
 
 ## FAQ
 
