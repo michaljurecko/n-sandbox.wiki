@@ -94,13 +94,23 @@ The task runs all linters: `lint-php`, `lint-scripts`, `lint-styles`.
 
 #### `gulp lint-php`
 
+The task `lint-php` runs the tasks `ecs` and `phpstan` sequentially.
+
+#### `gulp ecs`
+
 The task checks PHP coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards).
 
-![output: gulp lint-php](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php.png)
+![output: gulp ecs](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/ecs.png)
 
-Append `--fix` flag  to automatically fix issues.
+Append `--fix` flag to automatically fix issues.
 
-![output: gulp lint-php --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/lint-php-fix.png)
+![output: gulp ecs --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/ecs-fix.png)
+
+#### `gulp phpstan`
+
+The task checks PHP code using Phpstan - [read more](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards).
+
+![output: gulp phpstan](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/phpstan.png)
 
 #### `gulp lint-scripts`
 
