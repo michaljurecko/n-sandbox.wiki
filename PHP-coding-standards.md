@@ -1,5 +1,7 @@
 * [Gulp task](#gulp-task)
-* [How does it work?](#how-does-it-work)
+  * [gulp lint-php](#gulp-lint-php)
+  * [gulp ecs](#gulp-ecs)
+  * [gulp phpstan](#gulp-phpstan)
 * [FAQ](#faq)
 
 ## Gulp tasks
