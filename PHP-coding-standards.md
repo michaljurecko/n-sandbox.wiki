@@ -29,7 +29,9 @@ Append `--fix` flag  to automatically fix issues.
 
 ### `gulp phpstan`
 
-The task `phpstan` checks PHP coding standards using [phpstan](https://packagist.org/packages/phpstan/phpstan).
+The task `phpstan` checks PHP code using [phpstan](https://packagist.org/packages/phpstan/phpstan).
+
+Phpstan statically analyzes your code and finds bugs in types, variables, ...
 
 ![output: gulp phpstan](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/phpstan.png)
 
