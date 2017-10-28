@@ -98,7 +98,7 @@ The task `lint-php` runs the tasks `ecs` and `phpstan` sequentially.
 
 #### `gulp ecs`
 
-The task checks PHP coding standards - [read more](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards).
+The task checks PHP coding standards using Easy coding standard - [read more](https://github.com/webrouse/n-sandbox/wiki/PHP-coding-standards).
 
 ![output: gulp ecs](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/ecs.png)
 
