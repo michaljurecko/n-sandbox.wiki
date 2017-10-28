@@ -18,7 +18,7 @@ Append `--fix` flag  to automatically fix issues.
 
 ![output: gulp ecs --fix](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/ecs-fix.png)
 
-### How does it work?
+#### How does it work?
 * Configuration is stored in [coding-standard.neon](https://github.com/webrouse/n-sandbox/blob/master/coding-standard.neon).
 * Rules are from [nette/coding-standard](https://github.com/nette/coding-standard) repository.
 * Feel free to add more rules from:
@@ -31,7 +31,7 @@ The task `phpstan` checks PHP coding standards using [phpstan](https://packagist
 
 ![output: gulp phpstan](https://raw.githubusercontent.com/webrouse/n-sandbox/docs-images/gulp/phpstan.png)
 
-### How does it work?
+#### How does it work?
 * Configuration is stored in [phpstan.neon](https://github.com/webrouse/n-sandbox/blob/master/phpstan.neon).
 * Rules are from [phpstan](https://github.com/phpstan/phpstan) and [phpstan-nette](https://github.com/phpstan/phpstan-nette) repository.
 
