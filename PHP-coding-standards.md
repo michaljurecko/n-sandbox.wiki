@@ -1,4 +1,4 @@
-* [Gulp task](#gulp-task)
+* [Gulp tasks](#gulp-tasks)
   * [gulp lint-php](#gulp-lint-php)
   * [gulp ecs](#gulp-ecs)
   * [gulp phpstan](#gulp-phpstan)
