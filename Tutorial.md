@@ -33,6 +33,28 @@ sudo npm install --global gulp-cli
 npm install
 ```
 
+## Test your environment
+
+The following commands should give you some similar output. Run them in the project directory!
+
+**`nodejs -v`**
+```
+v8.9.3
+```
+
+**`npm -v`**
+```
+5.6.0
+```
+
+**`gulp -v`**
+```
+[12:43:06] Failed to load external module @babel/register
+[12:43:06] Requiring external module babel-register
+[12:43:06] CLI version 2.0.1
+[12:43:06] Local version 4.0.0
+```
+
 ## Start of development
 
 **Set project name, license, authors, ...**
