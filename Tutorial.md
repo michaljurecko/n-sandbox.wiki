@@ -70,7 +70,7 @@ Modify [resources/graphic/favicon.svg](https://github.com/webrouse/n-sandbox/blo
 * It generates `png` favicon in `www/build/icons/favicon.#.png`.
 * It generates `png` touch icon in `www/build/icons/apple.#.png`.
 * It also reloads your browsers to make changes visible.
-* `#` in filenames is content has for [Cache busting](https://github.com/webrouse/n-sandbox/wiki/Assets-cache-busting).
+* `#` in filenames is content hash for [Cache busting](https://github.com/webrouse/n-sandbox/wiki/Assets-cache-busting).
 
 Read more in [Favicon and touch icons](https://github.com/webrouse/n-sandbox/wiki/Favicon-and-touch-icons).
 
