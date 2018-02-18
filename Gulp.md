@@ -214,7 +214,9 @@ To skip these checks, use: `git commit --no-verify`
 
 ## Configuration
 
-Configuration is stored in [build/gulp/config.js](https://github.com/webrouse/n-sandbox/blob/master/build/gulp/config.js). Itallows you to make some changes without modifing the code.
+Configuration is stored in [build/gulp/config.js](https://github.com/webrouse/n-sandbox/blob/master/build/gulp/config.js). 
+
+It allows you to make some changes without modifing the code.
 
 <dl>
   <dt>publicDir</dt>
