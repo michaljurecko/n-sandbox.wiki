@@ -82,7 +82,7 @@ If you want to compile optimized assets for production, run `gulp --production`.
 
 ## List of all project tasks
 
-All tasks are defined in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js).
+All tasks are defined in [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js) and imported files `build/gulp/tasks/*.js`.
 
 Here is their brief description with example output.
 
