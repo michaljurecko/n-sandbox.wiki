@@ -214,7 +214,7 @@ To skip these checks, use: `git commit --no-verify`
 
 ## Configuration
 
-At the beginning of the [gulpfile.babel.js](https://github.com/webrouse/n-sandbox/blob/master/gulpfile.babel.js) is configuration that allows you to make some changes without modifing the code.
+Configuration is stored in [build/gulp/config.js](https://github.com/webrouse/n-sandbox/blob/master/build/gulp/config.js). Itallows you to make some changes without modifing the code.
 
 <dl>
   <dt>publicDir</dt>
